@@ -61,13 +61,13 @@
     {
       "id": "0x000000C6",
       "name": "Sensus UICommon Scan",
-      "version": "1.4.0",
-      "versionCode": 5,
-      "summary": "File-on-disk export parse + file-vs-memory comparison",
+      "version": "1.4.1",
+      "versionCode": 6,
+      "summary": "File-on-disk export parse + file-vs-memory comparison (hardened bounds)",
       "author": "",
-      "url": "packages/0x000000C6-1.4.0.zip",
-      "size": 20551,
-      "sha256": "7438d0f8ba80a3eee0651f999351aec1cecdb2a0078e00b672bd885d56f987f8",
+      "url": "packages/0x000000C6-1.4.1.zip",
+      "size": 21111,
+      "sha256": "53910ca59277f08d7ff2b7a53bb50e2e54ed201deab7153b20396c783669b705",
       "ihu": [
         "3.0"
       ]
