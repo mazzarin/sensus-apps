@@ -49,11 +49,11 @@
       "name": "Sensus Receiver",
       "version": "1.3.0",
       "versionCode": 4,
-      "summary": "Manual 748x480 and 748x856 client tests, keyframe timing and H.264 stream geometry",
+      "summary": "Direct client, DiPOAdapter and experimental playback tests at 748x480 and 748x856",
       "author": "",
       "url": "packages/0x000000C3-1.3.0.zip",
-      "size": 26745,
-      "sha256": "19b05b167583f63ff37f334dca00c5d3431b6e20164b525d382ee07cc18d5d27",
+      "size": 30164,
+      "sha256": "28bb96ae65c82e5b5a5ec874999df5c94ff0874c0730073cf1b3a807b1c90a41",
       "ihu": [
         "3.0"
       ],
