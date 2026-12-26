@@ -121,15 +121,27 @@
     {
       "id": "0x000000C6",
       "name": "Sensus UICommon Scan",
-      "version": "1.6.0",
-      "versionCode": 8,
-      "summary": "Read UICommonLib.dll from disk or copy and verify it on USB",
+      "version": "1.7.0",
+      "versionCode": 9,
+      "summary": "Check 8 system DLLs and a control, resolve selected exports and verify readable copies on USB",
       "author": "",
-      "url": "packages/0x000000C6-1.6.0.zip",
-      "size": 20628,
-      "sha256": "b242479f3c4ccb7d1dc670f67e47cf5aadfb3d08c0b0ec361d6129a66a0849a7",
+      "url": "packages/0x000000C6-1.7.0.zip",
+      "size": 24818,
+      "sha256": "66816fbf70c582b3e82b389e9c9d22f8391ce11332f5014ddf4d77ec887a2ea5",
       "ihu": [
         "3.0"
+      ],
+      "versions": [
+        {
+          "version": "1.6.0",
+          "versionCode": 8,
+          "url": "packages/0x000000C6-1.6.0.zip",
+          "size": 20628,
+          "sha256": "b242479f3c4ccb7d1dc670f67e47cf5aadfb3d08c0b0ec361d6129a66a0849a7",
+          "ihu": [
+            "3.0"
+          ]
+        }
       ]
     }
   ]
