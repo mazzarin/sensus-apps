@@ -47,15 +47,27 @@
     {
       "id": "0x000000C3",
       "name": "Sensus Receiver",
-      "version": "1.2.0",
-      "versionCode": 3,
-      "summary": "Real dipo_initialize handshake (§7a-2 contract)",
+      "version": "1.3.0",
+      "versionCode": 4,
+      "summary": "Manual 748x480 and 748x856 client tests, keyframe timing and H.264 stream geometry",
       "author": "",
-      "url": "packages/0x000000C3-1.2.0.zip",
-      "size": 18344,
-      "sha256": "25f9d3da1f698abb6532dcc7819af4fc8c629f3c091342d64cb7b2520e5124f3",
+      "url": "packages/0x000000C3-1.3.0.zip",
+      "size": 26745,
+      "sha256": "19b05b167583f63ff37f334dca00c5d3431b6e20164b525d382ee07cc18d5d27",
       "ihu": [
         "3.0"
+      ],
+      "versions": [
+        {
+          "version": "1.2.0",
+          "versionCode": 3,
+          "url": "packages/0x000000C3-1.2.0.zip",
+          "size": 18344,
+          "sha256": "25f9d3da1f698abb6532dcc7819af4fc8c629f3c091342d64cb7b2520e5124f3",
+          "ihu": [
+            "3.0"
+          ]
+        }
       ]
     },
     {
