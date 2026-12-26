@@ -33,13 +33,13 @@
     {
       "id": "0x000000C7",
       "name": "Sensus Log Grabber",
-      "version": "1.2.0",
-      "versionCode": 3,
+      "version": "1.4.0",
+      "versionCode": 5,
       "summary": "Copy the unit's logs to a USB stick",
       "author": "",
-      "url": "packages/0x000000C7-1.2.0.zip",
-      "size": 16635,
-      "sha256": "8bf20f85f4c4b5e1844a5b92e58d83ef5679c2c4109762877a281e3edd792e7e",
+      "url": "packages/0x000000C7-1.4.0.zip",
+      "size": 16916,
+      "sha256": "d8a4a37d18ffd4f07e6ec14e8a97a68264f7ed1c4a587f2ac858325bc9c71190",
       "ihu": [
         "3.0"
       ]
