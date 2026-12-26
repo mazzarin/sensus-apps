@@ -47,13 +47,13 @@
     {
       "id": "0x000000C3",
       "name": "Sensus Receiver",
-      "version": "1.1.0",
-      "versionCode": 2,
-      "summary": "Transparent-hole CarPlay receiver A/B probe",
-      "author": "mazzarin",
-      "url": "packages/0x000000C3-1.1.0.zip",
-      "size": 16880,
-      "sha256": "177592128f63b8cf32678f4066738e60ecd25c26f5258fb2bf021d6c9b0f803b",
+      "version": "1.2.0",
+      "versionCode": 3,
+      "summary": "Real dipo_initialize handshake (§7a-2 contract)",
+      "author": "",
+      "url": "packages/0x000000C3-1.2.0.zip",
+      "size": 18344,
+      "sha256": "25f9d3da1f698abb6532dcc7819af4fc8c629f3c091342d64cb7b2520e5124f3",
       "ihu": [
         "3.0"
       ]
