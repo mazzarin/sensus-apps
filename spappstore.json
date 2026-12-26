@@ -15,6 +15,34 @@
       "ihu": [
         "3.0"
       ]
+    },
+    {
+      "id": "0x000000C3",
+      "name": "Sensus Receiver",
+      "version": "1.1.0",
+      "versionCode": 2,
+      "summary": "Transparent-hole CarPlay receiver A/B probe",
+      "author": "mazzarin",
+      "url": "packages/0x000000C3-1.1.0.zip",
+      "size": 16803,
+      "sha256": "307f874d584e6e39d10f70b9e6792a95eefdb65fa9d6431f0a2d8d1118b0801e",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C4",
+      "name": "Sensus Receiver UICommon",
+      "version": "1.1.0",
+      "versionCode": 2,
+      "summary": "UICommonLib export scanner and surface A/B probe",
+      "author": "mazzarin",
+      "url": "packages/0x000000C4-1.1.0.zip",
+      "size": 18937,
+      "sha256": "e9dd72bbae8d8ae32aab8df75ff285af0d44df217a967af1cce5b6f3a33841e1",
+      "ihu": [
+        "3.0"
+      ]
     }
   ]
 }
