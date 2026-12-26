@@ -48,12 +48,12 @@
       "id": "0x000000C3",
       "name": "Sensus Receiver",
       "version": "1.5.0",
-      "versionCode": 7,
-      "summary": "Build 7. Check local ID and FNCMVA1, start the receiver and request the UI. 480/840/856 tests, decoder and OpenGL. Experimental, parked use only.",
+      "versionCode": 8,
+      "summary": "Build 8. Factory interface, receiver info callback, UI and lighting requests, session diagnostics and 480/840/856 tests. Experimental, parked use only.",
       "author": "",
-      "url": "packages/0x000000C3-1.5.0-7.zip",
-      "size": 52184,
-      "sha256": "426ab590e351331712f20954959e7e65059d3379ec18d6d2a81c19eb270affcb",
+      "url": "packages/0x000000C3-1.5.0-8.zip",
+      "size": 54706,
+      "sha256": "5324d45f9918c8f99a5db107ea6658130c54cacf710709f72ab85a2704b70467",
       "ihu": [
         "3.0"
       ],
