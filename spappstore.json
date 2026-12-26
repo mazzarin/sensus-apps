@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "name": "Hello Sensus",
+  "apps": [
+    {
+      "id": "0x000000C2",
+      "name": "Hello Sensus",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "summary": "My first app, delivered from my own GitHub repo via Homebrew",
+      "author": "me",
+      "url": "packages/0x000000C2-1.0.0.zip",
+      "size": 71576,
+      "sha256": "5e70da2b016d0c8603cae4de568e505e90643642ee36e790edc27a11f3aa50e3",
+      "ihu": [
+        "3.0"
+      ]
+    }
+  ]
+}
