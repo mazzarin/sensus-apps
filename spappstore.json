@@ -61,13 +61,13 @@
     {
       "id": "0x000000C6",
       "name": "Sensus UICommon Scan",
-      "version": "1.0.0",
-      "versionCode": 1,
-      "summary": "Export-inventory scan without native calls (crash isolation + first real UICommonLib export list)",
+      "version": "1.1.0",
+      "versionCode": 2,
+      "summary": "Export-inventory scan without native calls (flood-guarded logging)",
       "author": "",
-      "url": "packages/0x000000C6-1.0.0.zip",
-      "size": 19067,
-      "sha256": "b2ae4ee634f1d0b2d70d8675de81cfac44b6c60641748981f1b5efa6589e44c2",
+      "url": "packages/0x000000C6-1.1.0.zip",
+      "size": 19128,
+      "sha256": "3baf05f18be2a811cd483d123a8ba59060675ba8a4ee761e4e53f3ad7aab81e5",
       "ihu": [
         "3.0"
       ]
