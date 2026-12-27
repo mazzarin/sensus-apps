@@ -100,8 +100,8 @@
       "summary": "Full-view CarPlay on IHU 3.0 - the borrowed thread's context is now read back after the write: if the unit's CtxFlags take the PC but drop R0, the thread is put back and it is said so, so the state machine never runs on a stale argument",
       "author": "",
       "url": "packages/0x000000B9-0.2.12.zip",
-      "size": 328837,
-      "sha256": "4674d47da34d5f8397e73955ed0f92caced569745386bcd934e07f85a8c8a814",
+      "size": 328836,
+      "sha256": "2ec88a217e792b53c394fa17f81fcee358a5744f07e816b5d6910730ad0766d0",
       "ihu": [
         "3.0"
       ],
