@@ -95,17 +95,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.14",
-      "versionCode": 16,
-      "summary": "Full-view CarPlay on IHU 3.0 - run 17's fix: the borrowed thread lands on a bx lr spin word in DiPO's own code (no write, no allocation, no address-space trap); and AudioOutputPriority is 1 (other) like every car-verified app, so opening QwenPlay no longer claims the car's sound and ducks the tuner",
+      "version": "0.2.15",
+      "versionCode": 17,
+      "summary": "Full-view CarPlay on IHU 3.0 - the busy-word safety: a take that got nothing puts the session handle back, so the unit's own handlers stop restarting the session under the open factory page (the black-CarPlay leftover); the spin-word landing and the audio fix are unchanged",
       "author": "",
-      "url": "packages/0x000000B9-0.2.14.zip",
-      "size": 328782,
-      "sha256": "0d536323574a8c3f8315b5e4cf56f54613a0bbdb230ac48a43e1c70e8625eed6",
+      "url": "packages/0x000000B9-0.2.15.zip",
+      "size": 329019,
+      "sha256": "07a5ce0cb1b82c05a9a6c3ff60c266965c93798014c8f14b573b90bf13e3a81e",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.14",
+          "versionCode": 16,
+          "url": "packages/0x000000B9-0.2.14.zip",
+          "size": 328782,
+          "sha256": "0d536323574a8c3f8315b5e4cf56f54613a0bbdb230ac48a43e1c70e8625eed6",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.13",
           "versionCode": 15,
@@ -212,16 +222,6 @@
           "url": "packages/0x000000B9-0.2.3.zip",
           "size": 325368,
           "sha256": "7bccf45278de02d3bb0241c79fa2334902fa8f017c1a43f87df41e51ddcbf190",
-          "ihu": [
-            "3.0"
-          ]
-        },
-        {
-          "version": "0.2.2",
-          "versionCode": 4,
-          "url": "packages/0x000000B9-0.2.2.zip",
-          "size": 323545,
-          "sha256": "59e37a83d0733473e9ef3ea2a64c218e7b97857e6d905581fd0042c0be8f6d8b",
           "ihu": [
             "3.0"
           ]
