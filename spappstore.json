@@ -55,17 +55,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.3",
-      "versionCode": 5,
-      "summary": "Full-view CarPlay on IHU 3.0 - every run's log now lands in the shared homebrew folder, so the log server sees it (crash lines included)",
+      "version": "0.2.4",
+      "versionCode": 6,
+      "summary": "Full-view CarPlay on IHU 3.0 - diagnostics: the log now shows DiPO's phone-state global beside the touch gate, to pin down why a connected iPhone is not seen",
       "author": "",
-      "url": "packages/0x000000B9-0.2.3.zip",
-      "size": 325368,
-      "sha256": "7bccf45278de02d3bb0241c79fa2334902fa8f017c1a43f87df41e51ddcbf190",
+      "url": "packages/0x000000B9-0.2.4.zip",
+      "size": 325489,
+      "sha256": "d7c3271a1cf64abf95521a88a9f59ad73b076a71ff11ccc6c64b977b4311f4f8",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.3",
+          "versionCode": 5,
+          "url": "packages/0x000000B9-0.2.3.zip",
+          "size": 325368,
+          "sha256": "7bccf45278de02d3bb0241c79fa2334902fa8f017c1a43f87df41e51ddcbf190",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.2",
           "versionCode": 4,
