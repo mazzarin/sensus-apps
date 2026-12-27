@@ -405,6 +405,20 @@
           ]
         }
       ]
+    },
+    {
+      "id": "0x000000CB",
+      "name": "Nemoplay",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "CarPlay in full view with hardware (DirectShow) decode: kaamo5's car-proven data-poke trigger (Lysview, GPLv2) over Nemoview's hardware video path. Experimental - the IHU 3.0 hardware decoder is unverified; if it can't decode you'll see repeated 'waits for a whole picture' restarts in the log, not a crash. Credits: Lystic317, kaamo5, Zephyre195/aaayd, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.0.zip",
+      "author": "mazzarin",
+      "url": "packages/0x000000CB-0.1.0.zip",
+      "size": 336442,
+      "sha256": "6e407964950b829c6520b771a0260269b085342ad8fd20d19d5177e484ac17bf",
+      "ihu": [
+        "3.0"
+      ]
     }
   ]
 }
