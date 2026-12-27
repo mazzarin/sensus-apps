@@ -85,17 +85,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.8",
-      "versionCode": 10,
-      "summary": "Full-view CarPlay on IHU 3.0 - thread borrowing completed: CE's 36-byte thread struct (the probe found it) and an OpenThread access-mask ladder for the unit's strict CE",
+      "version": "0.2.9",
+      "versionCode": 11,
+      "summary": "Full-view CarPlay on IHU 3.0 - the thread sweep: if the unit's OpenThread rejects one of DiPO's threads, the next is tried (quietest first), with every refusal logged",
       "author": "",
-      "url": "packages/0x000000B9-0.2.8.zip",
-      "size": 328327,
-      "sha256": "56a1c7c04def001caab32ca88f347cc08fe641422b939f2ecf2c16b3b246881a",
+      "url": "packages/0x000000B9-0.2.9.zip",
+      "size": 328331,
+      "sha256": "23d5ae534f1a95c3ea1cfa0f74b84dc251f898adbbeda37937279e06f788ab65",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.8",
+          "versionCode": 10,
+          "url": "packages/0x000000B9-0.2.8.zip",
+          "size": 328327,
+          "sha256": "56a1c7c04def001caab32ca88f347cc08fe641422b939f2ecf2c16b3b246881a",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.7",
           "versionCode": 9,
