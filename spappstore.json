@@ -65,17 +65,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.4",
-      "versionCode": 6,
-      "summary": "Full-view CarPlay on IHU 3.0 - diagnostics: the log now shows DiPO's phone-state global beside the touch gate, to pin down why a connected iPhone is not seen",
+      "version": "0.2.5",
+      "versionCode": 7,
+      "summary": "Full-view CarPlay on IHU 3.0 - the trigger now runs without CreateRemoteThread (the unit's coredll has none): it borrows one of DiPO's threads, runs the state machine, and puts the thread back",
       "author": "",
-      "url": "packages/0x000000B9-0.2.4.zip",
-      "size": 325489,
-      "sha256": "d7c3271a1cf64abf95521a88a9f59ad73b076a71ff11ccc6c64b977b4311f4f8",
+      "url": "packages/0x000000B9-0.2.5.zip",
+      "size": 327338,
+      "sha256": "23bff55208bea8c96f2e3a6b54c6bb45ad544a10a886eaf1f96bc5d8375527db",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.4",
+          "versionCode": 6,
+          "url": "packages/0x000000B9-0.2.4.zip",
+          "size": 325489,
+          "sha256": "d7c3271a1cf64abf95521a88a9f59ad73b076a71ff11ccc6c64b977b4311f4f8",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.3",
           "versionCode": 5,
