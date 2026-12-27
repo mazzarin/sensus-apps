@@ -95,17 +95,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.10",
-      "versionCode": 12,
-      "summary": "Full-view CarPlay on IHU 3.0 - the last unit-side gap: the context read now probes CE's CtxFlags word (run 12: the thread opened and suspended, but a zeroed buffer reads back empty)",
+      "version": "0.2.11",
+      "versionCode": 13,
+      "summary": "Full-view CarPlay on IHU 3.0 - the CtxFlags probe for the context read, plus the zombie cure: after the page gives up on a silent session, DiPO is killed and the unit starts it again, fresh and asked for the full size",
       "author": "",
-      "url": "packages/0x000000B9-0.2.10.zip",
-      "size": 328430,
-      "sha256": "b8ea75ffb1611ed07d612def575fac60c28eeefbb2e4fd15ddc8b6db5373d501",
+      "url": "packages/0x000000B9-0.2.11.zip",
+      "size": 328753,
+      "sha256": "847318a9c5da7028134112de08413211d30e890bb3711aadec7987197be9ae00",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.10",
+          "versionCode": 12,
+          "url": "packages/0x000000B9-0.2.10.zip",
+          "size": 328430,
+          "sha256": "b8ea75ffb1611ed07d612def575fac60c28eeefbb2e4fd15ddc8b6db5373d501",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.9",
           "versionCode": 11,
