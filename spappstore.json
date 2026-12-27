@@ -211,17 +211,27 @@
     {
       "id": "0x00000081",
       "name": "Sensus Capture",
-      "version": "2.1.0",
-      "versionCode": 3,
-      "summary": "Lightweight USB log copy; now also carries the OS files the unit's quirks hide (coredll, toolhelp, UICommonLib, IPILib)",
+      "version": "2.1.1",
+      "versionCode": 4,
+      "summary": "Lightweight USB copy; the new OS-files button takes just coredll, toolhelp, UICommonLib and IPILib - no trees, the quick ride home",
       "author": "",
-      "url": "packages/0x00000081-2.1.0.zip",
-      "size": 96341,
-      "sha256": "494d1b06f652896a69b613564ed8b5b1c4de3ff934b1e13932292ceb7b26e7c2",
+      "url": "packages/0x00000081-2.1.1.zip",
+      "size": 96723,
+      "sha256": "0e6193297ca1f64596c25db2888dcb32740adf81cba737f8e87e48d69438f1a4",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "2.1.0",
+          "versionCode": 3,
+          "url": "packages/0x00000081-2.1.0.zip",
+          "size": 96341,
+          "sha256": "494d1b06f652896a69b613564ed8b5b1c4de3ff934b1e13932292ceb7b26e7c2",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "2.0.0",
           "versionCode": 2,
