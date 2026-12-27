@@ -211,15 +211,27 @@
     {
       "id": "0x00000081",
       "name": "Sensus Capture",
-      "version": "2.0.0",
-      "versionCode": 2,
-      "summary": "Lightweight USB log copy; no full-disk capture",
+      "version": "2.1.0",
+      "versionCode": 3,
+      "summary": "Lightweight USB log copy; now also carries the OS files the unit's quirks hide (coredll, toolhelp, UICommonLib, IPILib)",
       "author": "",
-      "url": "packages/0x00000081-2.0.0.zip",
-      "size": 96006,
-      "sha256": "96f2e19b23644ed5a63765664c82965aaf0909a719133a7fce3510100b64c5e4",
+      "url": "packages/0x00000081-2.1.0.zip",
+      "size": 96341,
+      "sha256": "494d1b06f652896a69b613564ed8b5b1c4de3ff934b1e13932292ceb7b26e7c2",
       "ihu": [
         "3.0"
+      ],
+      "versions": [
+        {
+          "version": "2.0.0",
+          "versionCode": 2,
+          "url": "packages/0x00000081-2.0.0.zip",
+          "size": 96006,
+          "sha256": "96f2e19b23644ed5a63765664c82965aaf0909a719133a7fce3510100b64c5e4",
+          "ihu": [
+            "3.0"
+          ]
+        }
       ]
     },
     {
