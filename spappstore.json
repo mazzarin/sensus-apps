@@ -1,204 +1,216 @@
 {
-    "format": 1,
-    "name": "Hello Sensus",
-    "apps": [
+  "format": 1,
+  "name": "Hello Sensus",
+  "apps": [
+    {
+      "id": "0x000000C2",
+      "name": "Hello Sensus",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "summary": "My first app, delivered from my own GitHub repo via Homebrew",
+      "author": "me",
+      "url": "packages/0x000000C2-1.0.0.zip",
+      "size": 71576,
+      "sha256": "5e70da2b016d0c8603cae4de568e505e90643642ee36e790edc27a11f3aa50e3",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C9",
+      "name": "Lysview A9",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Standalone dashboard, local film, browser and puzzle. Parked use only. No CarPlay. Source in sources/LysviewA9-0.1.0.zip",
+      "author": "",
+      "url": "packages/0x000000C9-0.1.0.zip",
+      "size": 684163,
+      "sha256": "4ad2cf37b16030ed3a17fcff227d2f9d8f1c61b1b324e283fa6629d8e6244b15",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000CA",
+      "name": "Nemoview",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Fullscreen CarPlay dashboard for IHU 3.0 with DirectShow video, browser and touch. Car validation pending. Source in sources/Nemoview-0.1.0.zip",
+      "author": "",
+      "url": "packages/0x000000CA-0.1.0.zip",
+      "size": 333670,
+      "sha256": "91ee389b30ab1b4b1df02d87bfe6165c4204cd6307ab43947d91d1fe576023d3",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000B9",
+      "name": "QwenPlay",
+      "version": "0.2.2",
+      "versionCode": 4,
+      "summary": "Full-view CarPlay on IHU 3.0 - checksum gate fixed for the DiPO.exe build the unit actually runs (A/B slot); touch-rect hardening; longer decoder close wait",
+      "author": "",
+      "url": "packages/0x000000B9-0.2.2.zip",
+      "size": 323545,
+      "sha256": "59e37a83d0733473e9ef3ea2a64c218e7b97857e6d905581fd0042c0be8f6d8b",
+      "ihu": [
+        "3.0"
+      ],
+      "versions": [
         {
-            "id": "0x000000C2",
-            "name": "Hello Sensus",
-            "version": "1.0.0",
-            "versionCode": 1,
-            "summary": "My first app, delivered from my own GitHub repo via Homebrew",
-            "author": "me",
-            "url": "packages/0x000000C2-1.0.0.zip",
-            "size": 71576,
-            "sha256": "5e70da2b016d0c8603cae4de568e505e90643642ee36e790edc27a11f3aa50e3",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000C9",
-            "name": "Lysview A9",
-            "version": "0.1.0",
-            "versionCode": 1,
-            "summary": "Standalone dashboard, local film, browser and puzzle. Parked use only. No CarPlay. Source in sources/LysviewA9-0.1.0.zip",
-            "author": "",
-            "url": "packages/0x000000C9-0.1.0.zip",
-            "size": 684163,
-            "sha256": "4ad2cf37b16030ed3a17fcff227d2f9d8f1c61b1b324e283fa6629d8e6244b15",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x00000081",
-            "name": "Sensus Capture",
-            "version": "2.0.0",
-            "versionCode": 2,
-            "summary": "Lightweight USB log copy; no full-disk capture",
-            "author": "",
-            "url": "packages/0x00000081-2.0.0.zip",
-            "size": 96006,
-            "sha256": "96f2e19b23644ed5a63765664c82965aaf0909a719133a7fce3510100b64c5e4",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000C8",
-            "name": "Sensus CarPlay",
-            "version": "0.1.0",
-            "versionCode": 1,
-            "summary": "Experimental wired video and touch. Parked use only. No audio. Phone connection unverified. Source in sources/SensusCarPlay-0.1.0.zip",
-            "author": "",
-            "url": "packages/0x000000C8-0.1.0.zip",
-            "size": 57195,
-            "sha256": "9aefee68e3720f009d27956e0dbb3f7652fde63a15e629bc61ee3a60819833b6",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000C7",
-            "name": "Sensus Log Grabber",
-            "version": "1.4.0",
-            "versionCode": 5,
-            "summary": "Copy the unit's logs to a USB stick",
-            "author": "",
-            "url": "packages/0x000000C7-1.4.0.zip",
-            "size": 16916,
-            "sha256": "d8a4a37d18ffd4f07e6ec14e8a97a68264f7ed1c4a587f2ac858325bc9c71190",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000C3",
-            "name": "Sensus Receiver",
-            "version": "1.5.0",
-            "versionCode": 8,
-            "summary": "Build 8. Factory interface, receiver info callback, UI and lighting requests, session diagnostics and 480/840/856 tests. Experimental, parked use only.",
-            "author": "",
-            "url": "packages/0x000000C3-1.5.0-8.zip",
-            "size": 54706,
-            "sha256": "5324d45f9918c8f99a5db107ea6658130c54cacf710709f72ab85a2704b70467",
-            "ihu": [
-                "3.0"
-            ],
-            "versions": [
-                {
-                    "version": "1.4.0",
-                    "versionCode": 5,
-                    "url": "packages/0x000000C3-1.4.0.zip",
-                    "size": 42425,
-                    "sha256": "5fb58a849c7c7f8eaf952a87493abd235b2cc2023b3a140b791a306dc6bf50c6",
-                    "ihu": [
-                        "3.0"
-                    ]
-                },
-                {
-                    "version": "1.3.0",
-                    "versionCode": 4,
-                    "url": "packages/0x000000C3-1.3.0.zip",
-                    "size": 30164,
-                    "sha256": "28bb96ae65c82e5b5a5ec874999df5c94ff0874c0730073cf1b3a807b1c90a41",
-                    "ihu": [
-                        "3.0"
-                    ]
-                },
-                {
-                    "version": "1.2.0",
-                    "versionCode": 3,
-                    "url": "packages/0x000000C3-1.2.0.zip",
-                    "size": 18344,
-                    "sha256": "25f9d3da1f698abb6532dcc7819af4fc8c629f3c091342d64cb7b2520e5124f3",
-                    "ihu": [
-                        "3.0"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "0x000000C4",
-            "name": "Sensus Receiver UICommon",
-            "version": "1.1.0",
-            "versionCode": 2,
-            "summary": "UICommonLib surface A/B probe",
-            "author": "mazzarin",
-            "url": "packages/0x000000C4-1.1.0.zip",
-            "size": 19010,
-            "sha256": "86d9370980d2fc8e87bbfa0f2f64c2f272f9870e195ace3946e24073d7017cbd",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000C5",
-            "name": "Sensus UICommon Probe",
-            "version": "1.0.0",
-            "versionCode": 1,
-            "summary": "Export-only UICommonLib diagnostic; no native surface calls",
-            "author": "mazzarin",
-            "url": "packages/0x000000C5-1.0.0.zip",
-            "size": 18462,
-            "sha256": "5eb29c2051efd0027ea473afce7452045e116a6ed52cadda887e95504429c4a0",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000C6",
-            "name": "Sensus UICommon Scan",
-            "version": "1.7.0",
-            "versionCode": 9,
-            "summary": "Check 8 system DLLs and a control, resolve selected exports and verify readable copies on USB",
-            "author": "",
-            "url": "packages/0x000000C6-1.7.0.zip",
-            "size": 24818,
-            "sha256": "66816fbf70c582b3e82b389e9c9d22f8391ce11332f5014ddf4d77ec887a2ea5",
-            "ihu": [
-                "3.0"
-            ],
-            "versions": [
-                {
-                    "version": "1.6.0",
-                    "versionCode": 8,
-                    "url": "packages/0x000000C6-1.6.0.zip",
-                    "size": 20628,
-                    "sha256": "b242479f3c4ccb7d1dc670f67e47cf5aadfb3d08c0b0ec361d6129a66a0849a7",
-                    "ihu": [
-                        "3.0"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "0x000000B9",
-            "name": "QwenPlay",
-            "version": "0.2.1",
-            "versionCode": 3,
-            "summary": "Full-view CarPlay on IHU 3.0 (lysview port: unit's own decoder + video plane)",
-            "author": "",
-            "url": "packages/0x000000B9-0.2.1.zip",
-            "size": 310570,
-            "sha256": "7afb7e8efa20048712e20e4d0974cea603aaed3f37a489880f4f4d0d4a04bd1e",
-            "ihu": [
-                "3.0"
-            ]
-        },
-        {
-            "id": "0x000000CA",
-            "name": "Nemoview",
-            "version": "0.1.0",
-            "versionCode": 1,
-            "summary": "Fullscreen CarPlay dashboard for IHU 3.0 with DirectShow video, browser and touch. Car validation pending. Source in sources/Nemoview-0.1.0.zip",
-            "author": "",
-            "url": "packages/0x000000CA-0.1.0.zip",
-            "size": 333670,
-            "sha256": "91ee389b30ab1b4b1df02d87bfe6165c4204cd6307ab43947d91d1fe576023d3",
-            "ihu": [
-                "3.0"
-            ]
+          "version": "0.2.1",
+          "versionCode": 3,
+          "url": "packages/0x000000B9-0.2.1.zip",
+          "size": 310570,
+          "sha256": "7afb7e8efa20048712e20e4d0974cea603aaed3f37a489880f4f4d0d4a04bd1e",
+          "ihu": [
+            "3.0"
+          ]
         }
-    ]
+      ]
+    },
+    {
+      "id": "0x00000081",
+      "name": "Sensus Capture",
+      "version": "2.0.0",
+      "versionCode": 2,
+      "summary": "Lightweight USB log copy; no full-disk capture",
+      "author": "",
+      "url": "packages/0x00000081-2.0.0.zip",
+      "size": 96006,
+      "sha256": "96f2e19b23644ed5a63765664c82965aaf0909a719133a7fce3510100b64c5e4",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C8",
+      "name": "Sensus CarPlay",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Experimental wired video and touch. Parked use only. No audio. Phone connection unverified. Source in sources/SensusCarPlay-0.1.0.zip",
+      "author": "",
+      "url": "packages/0x000000C8-0.1.0.zip",
+      "size": 57195,
+      "sha256": "9aefee68e3720f009d27956e0dbb3f7652fde63a15e629bc61ee3a60819833b6",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C7",
+      "name": "Sensus Log Grabber",
+      "version": "1.4.0",
+      "versionCode": 5,
+      "summary": "Copy the unit's logs to a USB stick",
+      "author": "",
+      "url": "packages/0x000000C7-1.4.0.zip",
+      "size": 16916,
+      "sha256": "d8a4a37d18ffd4f07e6ec14e8a97a68264f7ed1c4a587f2ac858325bc9c71190",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C3",
+      "name": "Sensus Receiver",
+      "version": "1.5.0",
+      "versionCode": 8,
+      "summary": "Build 8. Factory interface, receiver info callback, UI and lighting requests, session diagnostics and 480/840/856 tests. Experimental, parked use only.",
+      "author": "",
+      "url": "packages/0x000000C3-1.5.0-8.zip",
+      "size": 54706,
+      "sha256": "5324d45f9918c8f99a5db107ea6658130c54cacf710709f72ab85a2704b70467",
+      "ihu": [
+        "3.0"
+      ],
+      "versions": [
+        {
+          "version": "1.4.0",
+          "versionCode": 5,
+          "url": "packages/0x000000C3-1.4.0.zip",
+          "size": 42425,
+          "sha256": "5fb58a849c7c7f8eaf952a87493abd235b2cc2023b3a140b791a306dc6bf50c6",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "1.3.0",
+          "versionCode": 4,
+          "url": "packages/0x000000C3-1.3.0.zip",
+          "size": 30164,
+          "sha256": "28bb96ae65c82e5b5a5ec874999df5c94ff0874c0730073cf1b3a807b1c90a41",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "1.2.0",
+          "versionCode": 3,
+          "url": "packages/0x000000C3-1.2.0.zip",
+          "size": 18344,
+          "sha256": "25f9d3da1f698abb6532dcc7819af4fc8c629f3c091342d64cb7b2520e5124f3",
+          "ihu": [
+            "3.0"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0x000000C4",
+      "name": "Sensus Receiver UICommon",
+      "version": "1.1.0",
+      "versionCode": 2,
+      "summary": "UICommonLib surface A/B probe",
+      "author": "mazzarin",
+      "url": "packages/0x000000C4-1.1.0.zip",
+      "size": 19010,
+      "sha256": "86d9370980d2fc8e87bbfa0f2f64c2f272f9870e195ace3946e24073d7017cbd",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C5",
+      "name": "Sensus UICommon Probe",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "summary": "Export-only UICommonLib diagnostic; no native surface calls",
+      "author": "mazzarin",
+      "url": "packages/0x000000C5-1.0.0.zip",
+      "size": 18462,
+      "sha256": "5eb29c2051efd0027ea473afce7452045e116a6ed52cadda887e95504429c4a0",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
+      "id": "0x000000C6",
+      "name": "Sensus UICommon Scan",
+      "version": "1.7.0",
+      "versionCode": 9,
+      "summary": "Check 8 system DLLs and a control, resolve selected exports and verify readable copies on USB",
+      "author": "",
+      "url": "packages/0x000000C6-1.7.0.zip",
+      "size": 24818,
+      "sha256": "66816fbf70c582b3e82b389e9c9d22f8391ce11332f5014ddf4d77ec887a2ea5",
+      "ihu": [
+        "3.0"
+      ],
+      "versions": [
+        {
+          "version": "1.6.0",
+          "versionCode": 8,
+          "url": "packages/0x000000C6-1.6.0.zip",
+          "size": 20628,
+          "sha256": "b242479f3c4ccb7d1dc670f67e47cf5aadfb3d08c0b0ec361d6129a66a0849a7",
+          "ihu": [
+            "3.0"
+          ]
+        }
+      ]
+    }
+  ]
 }
