@@ -95,17 +95,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.12",
-      "versionCode": 14,
-      "summary": "Full-view CarPlay on IHU 3.0 - the borrowed thread's context is now read back after the write: if the unit's CtxFlags take the PC but drop R0, the thread is put back and it is said so, so the state machine never runs on a stale argument",
+      "version": "0.2.13",
+      "versionCode": 15,
+      "summary": "Full-view CarPlay on IHU 3.0 - the context probe now leads with the CE header's real flags (0x43 = CONTROL|INTEGER, from w32api's winnt.h ARM branch) instead of guesses; the read-back proof and the zombie cure are unchanged",
       "author": "",
-      "url": "packages/0x000000B9-0.2.12.zip",
-      "size": 328836,
-      "sha256": "2ec88a217e792b53c394fa17f81fcee358a5744f07e816b5d6910730ad0766d0",
+      "url": "packages/0x000000B9-0.2.13.zip",
+      "size": 328841,
+      "sha256": "794065a3bac266dc190a8a2d1edfc06b542bdf49739d709c80da7da3f5dd2c6f",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.12",
+          "versionCode": 14,
+          "url": "packages/0x000000B9-0.2.12.zip",
+          "size": 328836,
+          "sha256": "2ec88a217e792b53c394fa17f81fcee358a5744f07e816b5d6910730ad0766d0",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.11",
           "versionCode": 13,
