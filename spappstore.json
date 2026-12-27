@@ -97,11 +97,11 @@
       "name": "QwenPlay",
       "version": "0.2.14",
       "versionCode": 16,
-      "summary": "Full-view CarPlay on IHU 3.0 - run 17's fix: the borrowed thread lands on a bx lr spin word in DiPO's own code (no write, no allocation, no address-space trap), and SP stays the thread's own; the CtxFlags 43 probe is unchanged",
+      "summary": "Full-view CarPlay on IHU 3.0 - run 17's fix: the borrowed thread lands on a bx lr spin word in DiPO's own code (no write, no allocation, no address-space trap); and AudioOutputPriority is 1 (other) like every car-verified app, so opening QwenPlay no longer claims the car's sound and ducks the tuner",
       "author": "",
       "url": "packages/0x000000B9-0.2.14.zip",
-      "size": 328786,
-      "sha256": "201d576d6159be9d8e2892091f3791c1bf04198ed026034d3df5465331ddda64",
+      "size": 328782,
+      "sha256": "0d536323574a8c3f8315b5e4cf56f54613a0bbdb230ac48a43e1c70e8625eed6",
       "ihu": [
         "3.0"
       ],
