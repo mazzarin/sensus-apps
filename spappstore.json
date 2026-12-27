@@ -31,6 +31,20 @@
       ]
     },
     {
+      "id": "0x000000C8",
+      "name": "Sensus CarPlay",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Experimental wired video and touch. Parked use only. No audio. Phone connection unverified. Source in sources/SensusCarPlay-0.1.0.zip",
+      "author": "",
+      "url": "packages/0x000000C8-0.1.0.zip",
+      "size": 57195,
+      "sha256": "9aefee68e3720f009d27956e0dbb3f7652fde63a15e629bc61ee3a60819833b6",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
       "id": "0x000000C7",
       "name": "Sensus Log Grabber",
       "version": "1.4.0",
