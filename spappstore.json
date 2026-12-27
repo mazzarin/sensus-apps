@@ -19,17 +19,37 @@
     {
       "id": "0x000000CA",
       "name": "Nemoview",
-      "version": "0.1.5",
-      "versionCode": 6,
-      "summary": "Fullscreen CarPlay for IHU 3.0 with DirectShow fallback, both DiPO profiles and RemoteLogger logs. Car validation pending. Source: sources/Nemoview-0.1.5.zip",
+      "version": "0.1.7",
+      "versionCode": 8,
+      "summary": "Fullscreen CarPlay for IHU 3.0 with DirectShow fallback, session/remote CarPlay start/stop, both DiPO profiles and RemoteLogger logs. Car validation pending.",
       "author": "",
-      "url": "packages/0x000000CA-0.1.5.zip",
-      "size": 336430,
-      "sha256": "d7dddbb16158431050c96e16509ff526a16cc7350c8de595c68efce37e89ac7b",
+      "url": "packages/0x000000CA-0.1.7.zip",
+      "size": 337726,
+      "sha256": "b5faa3492ad7c155f49d7d67de4ee8cb38c774e0fbe7d78b2c38d701e2a5b21a",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.1.6",
+          "versionCode": 7,
+          "url": "packages/0x000000CA-0.1.6.zip",
+          "size": 337725,
+          "sha256": "9019dcbcfc2dcd1673f240d8e27d092560379e25753d3d2dde708c84becec8a2",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.5",
+          "versionCode": 6,
+          "url": "packages/0x000000CA-0.1.5.zip",
+          "size": 336430,
+          "sha256": "d7dddbb16158431050c96e16509ff526a16cc7350c8de595c68efce37e89ac7b",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.1.4",
           "versionCode": 5,
@@ -85,17 +105,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.9",
-      "versionCode": 11,
-      "summary": "Full-view CarPlay on IHU 3.0 - the thread sweep: if the unit's OpenThread rejects one of DiPO's threads, the next is tried (quietest first), with every refusal logged",
+      "version": "0.2.10",
+      "versionCode": 12,
+      "summary": "Full-view CarPlay on IHU 3.0 - the last unit-side gap: the context read now probes CE's CtxFlags word (run 12: the thread opened and suspended, but a zeroed buffer reads back empty)",
       "author": "",
-      "url": "packages/0x000000B9-0.2.9.zip",
-      "size": 328331,
-      "sha256": "23d5ae534f1a95c3ea1cfa0f74b84dc251f898adbbeda37937279e06f788ab65",
+      "url": "packages/0x000000B9-0.2.10.zip",
+      "size": 328430,
+      "sha256": "b8ea75ffb1611ed07d612def575fac60c28eeefbb2e4fd15ddc8b6db5373d501",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.9",
+          "versionCode": 11,
+          "url": "packages/0x000000B9-0.2.9.zip",
+          "size": 328331,
+          "sha256": "23d5ae534f1a95c3ea1cfa0f74b84dc251f898adbbeda37937279e06f788ab65",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.8",
           "versionCode": 10,
