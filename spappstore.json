@@ -24,22 +24,12 @@
       "summary": "Fullscreen CarPlay for IHU 3.0 with DirectShow fallback, session/remote CarPlay start/stop, both DiPO profiles and RemoteLogger logs. Car validation pending.",
       "author": "",
       "url": "packages/0x000000CA-0.1.7.zip",
-      "size": 337726,
-      "sha256": "b5faa3492ad7c155f49d7d67de4ee8cb38c774e0fbe7d78b2c38d701e2a5b21a",
+      "size": 338134,
+      "sha256": "c65ce64d8fb191a1d33d242cfe9719a20b8b124d9b66342a2249542fc20c85e7",
       "ihu": [
         "3.0"
       ],
       "versions": [
-        {
-          "version": "0.1.6",
-          "versionCode": 7,
-          "url": "packages/0x000000CA-0.1.6.zip",
-          "size": 337725,
-          "sha256": "9019dcbcfc2dcd1673f240d8e27d092560379e25753d3d2dde708c84becec8a2",
-          "ihu": [
-            "3.0"
-          ]
-        },
         {
           "version": "0.1.5",
           "versionCode": 6,

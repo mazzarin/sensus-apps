@@ -14,11 +14,11 @@ repository's GitHub name, `user/repo`, or the web address of this folder.
 Experimental wired video and touch for parked use only. No audio or microphone.
 The live phone connection and display are unverified. Install through Homebrew.
 
-## Nemoview 0.1.5 for IHU 3.0
+## Nemoview 0.1.7 for IHU 3.0
 
-[App package](packages/0x000000CA-0.1.5.zip) · [Buildable source and licenses](sources/Nemoview-0.1.5.zip)
+[App package](packages/0x000000CA-0.1.7.zip) · [Buildable source and licenses](sources/Nemoview-0.1.7.zip)
 
-Fullscreen CarPlay dashboard with DirectShow fallback, both DiPO profiles, RemoteLogger logs, and told-size fallback; car validation is pending. Install through Homebrew.
+Fullscreen CarPlay dashboard with DirectShow fallback, session/remote CarPlay start/stop, both DiPO profiles and RemoteLogger logs; car validation is pending. Install through Homebrew.
 
 ## For the maintainer
 
