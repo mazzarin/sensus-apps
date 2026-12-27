@@ -185,6 +185,20 @@
             "ihu": [
                 "3.0"
             ]
+        },
+        {
+            "id": "0x000000CA",
+            "name": "Nemoview",
+            "version": "0.1.0",
+            "versionCode": 1,
+            "summary": "Fullscreen CarPlay dashboard for IHU 3.0 with DirectShow video, browser and touch. Car validation pending. Source in sources/Nemoview-0.1.0.zip",
+            "author": "",
+            "url": "packages/0x000000CA-0.1.0.zip",
+            "size": 333670,
+            "sha256": "91ee389b30ab1b4b1df02d87bfe6165c4204cd6307ab43947d91d1fe576023d3",
+            "ihu": [
+                "3.0"
+            ]
         }
     ]
 }

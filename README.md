@@ -22,6 +22,12 @@ browser. Playback and web access have not been verified on a vehicle.
 Experimental wired video and touch for parked use only. No audio or microphone.
 The live phone connection and display are unverified. Install through Homebrew.
 
+## Nemoview 0.1.0 for IHU 3.0
+
+[App package](packages/0x000000CA-0.1.0.zip) · [Buildable source and licenses](sources/Nemoview-0.1.0.zip)
+
+Fullscreen CarPlay dashboard with DirectShow video, browser and touch. Car validation is pending; install through Homebrew.
+
 ## For the maintainer
 
 `repo-tool.py` is in the `tools` folder of SPAppstore; `docs/repositories.md` there explains it.
