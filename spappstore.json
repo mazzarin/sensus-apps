@@ -95,17 +95,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.13",
-      "versionCode": 15,
-      "summary": "Full-view CarPlay on IHU 3.0 - the context probe now leads with the CE header's real flags (0x43 = CONTROL|INTEGER, from w32api's winnt.h ARM branch) instead of guesses; the read-back proof and the zombie cure are unchanged",
+      "version": "0.2.14",
+      "versionCode": 16,
+      "summary": "Full-view CarPlay on IHU 3.0 - run 17's fix: the borrowed thread lands on a bx lr spin word in DiPO's own code (no write, no allocation, no address-space trap), and SP stays the thread's own; the CtxFlags 43 probe is unchanged",
       "author": "",
-      "url": "packages/0x000000B9-0.2.13.zip",
-      "size": 328841,
-      "sha256": "794065a3bac266dc190a8a2d1edfc06b542bdf49739d709c80da7da3f5dd2c6f",
+      "url": "packages/0x000000B9-0.2.14.zip",
+      "size": 328786,
+      "sha256": "201d576d6159be9d8e2892091f3791c1bf04198ed026034d3df5465331ddda64",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.13",
+          "versionCode": 15,
+          "url": "packages/0x000000B9-0.2.13.zip",
+          "size": 328841,
+          "sha256": "794065a3bac266dc190a8a2d1edfc06b542bdf49739d709c80da7da3f5dd2c6f",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.12",
           "versionCode": 14,
@@ -212,16 +222,6 @@
           "url": "packages/0x000000B9-0.2.2.zip",
           "size": 323545,
           "sha256": "59e37a83d0733473e9ef3ea2a64c218e7b97857e6d905581fd0042c0be8f6d8b",
-          "ihu": [
-            "3.0"
-          ]
-        },
-        {
-          "version": "0.2.1",
-          "versionCode": 3,
-          "url": "packages/0x000000B9-0.2.1.zip",
-          "size": 310570,
-          "sha256": "7afb7e8efa20048712e20e4d0974cea603aaed3f37a489880f4f4d0d4a04bd1e",
           "ihu": [
             "3.0"
           ]
