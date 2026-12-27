@@ -19,17 +19,27 @@
     {
       "id": "0x000000CA",
       "name": "Nemoview",
-      "version": "0.1.3",
-      "versionCode": 4,
-      "summary": "Fullscreen CarPlay dashboard for IHU 3.0 with DirectShow fallback, browser and touch. Supports both captured DiPO profiles. Car validation pending. Source in sources/Nemoview-0.1.3.zip",
+      "version": "0.1.4",
+      "versionCode": 5,
+      "summary": "Fullscreen CarPlay for IHU 3.0 with DirectShow fallback, both DiPO profiles and RemoteLogger logs. Car validation pending. Source: sources/Nemoview-0.1.4.zip",
       "author": "",
-      "url": "packages/0x000000CA-0.1.3.zip",
-      "size": 334238,
-      "sha256": "c0af494d1325795695e210367082a503c9f883b5aa273382d4fe073bed80d005",
+      "url": "packages/0x000000CA-0.1.4.zip",
+      "size": 336298,
+      "sha256": "dd75226e1955abd6b27f3c1503203d7529e07339e007f9ffe347d25bfed5903a",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.1.3",
+          "versionCode": 4,
+          "url": "packages/0x000000CA-0.1.3.zip",
+          "size": 334238,
+          "sha256": "c0af494d1325795695e210367082a503c9f883b5aa273382d4fe073bed80d005",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.1.2",
           "versionCode": 3,
