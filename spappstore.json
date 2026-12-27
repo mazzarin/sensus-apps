@@ -85,17 +85,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.6",
-      "versionCode": 8,
-      "summary": "Full-view CarPlay on IHU 3.0 - trigger fixes from the first hijack trial: thread-listing variants with diagnostics, clear the busy word before the restart call, force_keyframe via its verified RVA",
+      "version": "0.2.7",
+      "versionCode": 9,
+      "summary": "Full-view CarPlay on IHU 3.0 - the busy word now clears itself for a silent active session (so a replug restarts it via the unit's own handlers); thread listing probes the struct size; the ring's stop flag is logged",
       "author": "",
-      "url": "packages/0x000000B9-0.2.6.zip",
-      "size": 327710,
-      "sha256": "3bb8048c19b5f242b53353817efcb7d1173c400bb3e0ec509f6279b26263bd10",
+      "url": "packages/0x000000B9-0.2.7.zip",
+      "size": 328213,
+      "sha256": "4a945144f6c8717f228d93d6d29f09b7d3902c98c78eae84c47e78d8524f5952",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.6",
+          "versionCode": 8,
+          "url": "packages/0x000000B9-0.2.6.zip",
+          "size": 327710,
+          "sha256": "3bb8048c19b5f242b53353817efcb7d1173c400bb3e0ec509f6279b26263bd10",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.5",
           "versionCode": 7,
