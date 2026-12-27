@@ -45,17 +45,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.2",
-      "versionCode": 4,
-      "summary": "Full-view CarPlay on IHU 3.0 - checksum gate fixed for the DiPO.exe build the unit actually runs (A/B slot); touch-rect hardening; longer decoder close wait",
+      "version": "0.2.3",
+      "versionCode": 5,
+      "summary": "Full-view CarPlay on IHU 3.0 - every run's log now lands in the shared homebrew folder, so the log server sees it (crash lines included)",
       "author": "",
-      "url": "packages/0x000000B9-0.2.2.zip",
-      "size": 323545,
-      "sha256": "59e37a83d0733473e9ef3ea2a64c218e7b97857e6d905581fd0042c0be8f6d8b",
+      "url": "packages/0x000000B9-0.2.3.zip",
+      "size": 325368,
+      "sha256": "7bccf45278de02d3bb0241c79fa2334902fa8f017c1a43f87df41e51ddcbf190",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.2",
+          "versionCode": 4,
+          "url": "packages/0x000000B9-0.2.2.zip",
+          "size": 323545,
+          "sha256": "59e37a83d0733473e9ef3ea2a64c218e7b97857e6d905581fd0042c0be8f6d8b",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.1",
           "versionCode": 3,
