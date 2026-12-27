@@ -17,6 +17,20 @@
       ]
     },
     {
+      "id": "0x000000C9",
+      "name": "Lysview A9",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Standalone dashboard, local film, browser and puzzle. Parked use only. No CarPlay. Source in sources/LysviewA9-0.1.0.zip",
+      "author": "",
+      "url": "packages/0x000000C9-0.1.0.zip",
+      "size": 684163,
+      "sha256": "4ad2cf37b16030ed3a17fcff227d2f9d8f1c61b1b324e283fa6629d8e6244b15",
+      "ihu": [
+        "3.0"
+      ]
+    },
+    {
       "id": "0x00000081",
       "name": "Sensus Capture",
       "version": "2.0.0",

@@ -7,6 +7,14 @@ Apps for SPAppstore, the app installer for the head unit.
 In SPAppstore, open **Repositories**, press **Add repository** and type this
 repository's GitHub name, `user/repo`, or the web address of this folder.
 
+## Lysview A9 0.1.0 for IHU 3.0
+
+[App package](packages/0x000000C9-0.1.0.zip) · [Buildable source and licenses](sources/LysviewA9-0.1.0.zip)
+
+Standalone dashboard, browser, Lights off and a silent local film. No CarPlay
+integration. Experimental, for parked use only. Avoid signing into the old
+browser. Playback and web access have not been verified on a vehicle.
+
 ## Sensus CarPlay 0.1.0 for IHU 3.0
 
 [App package](packages/0x000000C8-0.1.0.zip) · [Buildable source and licenses](sources/SensusCarPlay-0.1.0.zip)
