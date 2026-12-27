@@ -75,17 +75,27 @@
     {
       "id": "0x000000B9",
       "name": "QwenPlay",
-      "version": "0.2.5",
-      "versionCode": 7,
-      "summary": "Full-view CarPlay on IHU 3.0 - the trigger now runs without CreateRemoteThread (the unit's coredll has none): it borrows one of DiPO's threads, runs the state machine, and puts the thread back",
+      "version": "0.2.6",
+      "versionCode": 8,
+      "summary": "Full-view CarPlay on IHU 3.0 - trigger fixes from the first hijack trial: thread-listing variants with diagnostics, clear the busy word before the restart call, force_keyframe via its verified RVA",
       "author": "",
-      "url": "packages/0x000000B9-0.2.5.zip",
-      "size": 327338,
-      "sha256": "23bff55208bea8c96f2e3a6b54c6bb45ad544a10a886eaf1f96bc5d8375527db",
+      "url": "packages/0x000000B9-0.2.6.zip",
+      "size": 327710,
+      "sha256": "3bb8048c19b5f242b53353817efcb7d1173c400bb3e0ec509f6279b26263bd10",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.2.5",
+          "versionCode": 7,
+          "url": "packages/0x000000B9-0.2.5.zip",
+          "size": 327338,
+          "sha256": "23bff55208bea8c96f2e3a6b54c6bb45ad544a10a886eaf1f96bc5d8375527db",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.2.4",
           "versionCode": 6,
