@@ -22,11 +22,11 @@ browser. Playback and web access have not been verified on a vehicle.
 Experimental wired video and touch for parked use only. No audio or microphone.
 The live phone connection and display are unverified. Install through Homebrew.
 
-## Nemoview 0.1.0 for IHU 3.0
+## Nemoview 0.1.1 for IHU 3.0
 
-[App package](packages/0x000000CA-0.1.0.zip) · [Buildable source and licenses](sources/Nemoview-0.1.0.zip)
+[App package](packages/0x000000CA-0.1.1.zip) · [Buildable source and licenses](sources/Nemoview-0.1.1.zip)
 
-Fullscreen CarPlay dashboard with DirectShow video, browser and touch. Car validation is pending; install through Homebrew.
+Fullscreen CarPlay dashboard with DirectShow fallback, browser and touch. OpenMAX initialization and decoder shutdown hardening; car validation is pending. Install through Homebrew.
 
 ## For the maintainer
 
