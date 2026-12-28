@@ -10,7 +10,7 @@ In SPAppstore, open **Repositories**, press **Add repository** and type `mazzari
 
 Mjolnir shows CarPlay in full view (748x856 pixels). The CarPlay view of your car is only 748x480 pixels. The hardware of your car decodes the picture. FM continues to play.
 
-**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.16 showed CarPlay in full view in one car. Version 0.1.17
+**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.17 showed CarPlay in full view in one car. Version 0.1.18
 has not run in a car yet.
 
 The name of versions 0.1.13 and earlier is Nemoplay. When you install the update, Mjolnir replaces Nemoplay.
@@ -19,14 +19,21 @@ The name of versions 0.1.13 and earlier is Nemoplay. When you install the update
 2. Open Mjolnir.
 3. Connect your iPhone. CarPlay opens in full view automatically.
 
-You can also connect your iPhone first. In most cases, your car then connects it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
+You can also connect your iPhone first. Your car then tries to connect it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
 After the rear camera, CarPlay comes back automatically.
+
+New in 0.1.18:
+
+- The movement stays smooth. Earlier versions went back to the old method to draw the pictures if the display did not show more than 30 pictures each second. Mjolnir does not do this now, and it corrects this change if an
+  earlier version made it.
+- If your iPhone already has the full size from Mjolnir or Stormbreaker, CarPlay opens immediately. Your car does not connect your iPhone again.
+- After you change **High resolution**, your car tries one time to connect your iPhone again. If this is not successful, Mjolnir asks you to disconnect your iPhone from then on.
+- The texts in the app are shorter, and the app has a new icon.
 
 New in 0.1.17:
 
-- Mjolnir does a test while you scroll: it waits for 0 to 10 milliseconds before a picture, and it uses the time that shows the most pictures. The test is complete after approximately 10 to 15 seconds of scrolling.
-  We do not know yet if this helps in a car.
-- When your car connects your iPhone again, it waits for 3.5 seconds first. In the test car, 3.3 seconds were too short.
+- Mjolnir did a test while you scroll: it waited for 0 to 10 milliseconds before a picture. In the test car, this did not help. Thus, 0.1.18 does not contain this test.
+- When your car connects your iPhone again, it waits for 3.5 seconds first.
 
 New in 0.1.16:
 
