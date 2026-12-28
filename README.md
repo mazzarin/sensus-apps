@@ -10,7 +10,7 @@ In SPAppstore, open **Repositories**, press **Add repository** and type `mazzari
 
 Mjolnir shows CarPlay in full view (748x856 pixels). The CarPlay view of your car is only 748x480 pixels. The hardware of your car decodes the picture. FM continues to play.
 
-**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.17 showed CarPlay in full view in one car. Version 0.1.18
+**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.18 showed CarPlay in full view in one car. Version 0.1.19
 has not run in a car yet.
 
 The name of versions 0.1.13 and earlier is Nemoplay. When you install the update, Mjolnir replaces Nemoplay.
@@ -22,12 +22,16 @@ The name of versions 0.1.13 and earlier is Nemoplay. When you install the update
 You can also connect your iPhone first. Your car then tries to connect it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
 After the rear camera, CarPlay comes back automatically.
 
+New in 0.1.19:
+
+- Mjolnir asks your iPhone for a maximum of 30 pictures each second, and not 60. The display of the test car shows 30, and 30 pictures fit into this at regular intervals. We do not know yet if scrolling is smoother in a car.
+- Your iPhone gets this number only when you connect it. After you install this version, disconnect your iPhone one time. Then connect it again.
+
 New in 0.1.18:
 
-- The movement stays smooth. Earlier versions went back to the old method to draw the pictures if the display did not show more than 30 pictures each second. Mjolnir does not do this now, and it corrects this change if an
-  earlier version made it.
+- Earlier versions went back to the old method to draw the pictures if the display did not show more than 30 pictures each second. Mjolnir does not do this now, and it corrects this change if an earlier version made it.
 - If your iPhone already has the full size from Mjolnir or Stormbreaker, CarPlay opens immediately. Your car does not connect your iPhone again.
-- After you change **High resolution**, your car tries one time to connect your iPhone again. If this is not successful, Mjolnir asks you to disconnect your iPhone from then on.
+- After you change **High resolution**, your car tries one time to connect your iPhone again. If this is not successful, Mjolnir asks you to disconnect your iPhone from then on. In the test car, it was not successful.
 - The texts in the app are shorter, and the app has a new icon.
 
 New in 0.1.17:
