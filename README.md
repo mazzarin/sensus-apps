@@ -12,11 +12,12 @@ CarPlay in full view (748x856 instead of 748x480), decoded by the car's own hard
 It is a test build and has run in one car, so try it parked.
 
 - Open it, and CarPlay comes into full view by itself.
-- An iPhone that was plugged in first is connected once more by itself. If CarPlay has already been on the screen since the car was
-  started, it may have to be unplugged and connected again. Nemoplay says so.
+- An iPhone that was plugged in first is connected once more by itself. If it stays silent after that, it has to be unplugged and connected
+  again. Nemoplay says so.
 - After the reversing camera CarPlay comes back by itself.
 
-New in 0.1.12, not seen in a car yet: the display is asked for 60 pictures a second too, and the iPhone is connected once more sooner.
+New in 0.1.13, not seen in a car yet: the iPhone is kept away for only three seconds before it is connected once more. It is asked for 30 pictures a
+second again, as the car's display took no more, also when it was asked for 60.
 
 What was seen in the car and what was not is in `PORT-IHU30.md` in the source.
 
