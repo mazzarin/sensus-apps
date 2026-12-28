@@ -38,28 +38,55 @@ The file `PORT-IHU30.md` in the source tells you which functions we saw in the c
 
 ## Stormbreaker for IHU 3.0 (test app)
 
-Stormbreaker gives the answer to one question: can CarPlay become small, and then large again, while the iPhone stays connected? All other
-functions come from Mjolnir 0.1.14, the next version of Nemoplay.
+Stormbreaker gives the answers to two questions:
 
-**Use it only while the car is parked, and at your own risk.** It has not run in a car yet. All results come from tests on a computer. The app
-writes into the memory of the car's CarPlay program. It does not change the files of the car, and a restart of the head unit removes all changes.
+- **The resize test:** can CarPlay become small, and then large again, while your iPhone stays connected?
+- **The display check:** how does your car show its map on the driver display, between the gauges? The check only reads data. **It does not show the map of your iPhone on the
+  driver display.** The data is necessary before an app can possibly do this.
+
+All other functions come from Mjolnir 0.1.15.
+
+**Use it only while the car is parked, and at your own risk.** It has not run in a car yet. All results come from tests on a computer. For the resize test, the app writes into
+the memory of the CarPlay program of your car. It does not change the files of your car, and a restart of the head unit removes all changes.
+
+Do the first run of Mjolnir 0.1.15 in your car before you use Stormbreaker. The two apps use the same new thread for the pictures. Only one of these apps can operate at a time.
+
+If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
+
+### The resize test
 
 1. Park the car.
-2. Disconnect the iPhone.
-3. Restart the head unit.
-4. Make sure that Nemoplay and Mjolnir are closed. Only one of these apps can operate at a time.
+2. Disconnect your iPhone.
+3. Restart your head unit.
+4. Make sure that Nemoplay and Mjolnir are closed.
 5. Open Stormbreaker.
 6. Tap **Open full view**.
 7. Tap **Start the resize test**.
-8. Connect the iPhone. CarPlay opens in full view.
+8. Connect your iPhone. CarPlay opens in full view.
 9. Tap **Small size**. All of CarPlay must be in the top part of the screen, and the bottom part must be empty.
 10. Tap **Yes** or **No**. The app writes your answer to the log.
 11. Tap **Full size**. CarPlay must fill the full view again.
 12. Tap **Stop test**, or close the app.
 
-If a problem occurs, close the app. Then disconnect the iPhone and restart the head unit.
+### The display check
 
-The log is in `\HDD3\homebrew\logs\Stormbreaker`. The `README.md` in the source tells you what each result means.
+1. Park the car.
+2. Disconnect your iPhone.
+3. Make the map of your car visible between the gauges.
+4. Open Stormbreaker.
+5. Tap **Open full view**.
+6. Tap **Check the driver display**. The result shows after some seconds.
+7. Set the map between the gauges to off. Do not close Stormbreaker.
+8. Wait 15 seconds.
+9. Set the map to on again.
+10. Wait 15 seconds.
+11. Go back to the full view of Stormbreaker.
+12. Tap **Stop the display check**. If you do not tap it, the check stops automatically after 3 minutes.
+
+Steps 7 to 10 are important: they can show which picture is the map. Write down the time of steps 7 and 9. If you cannot set the map to off in your car, ignore these steps.
+
+The log is in `\HDD3\homebrew\logs\Stormbreaker`. The log of the display check does not contain your map or your position. The `README.md` in the source tells you what each
+result means.
 
 Every version is in `packages/`, and its buildable source with the licenses in `sources/`.
 
