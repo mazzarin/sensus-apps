@@ -409,13 +409,13 @@
     {
       "id": "0x000000CB",
       "name": "Nemoplay",
-      "version": "0.1.4",
-      "versionCode": 5,
-      "summary": "Fullscreen CarPlay with hardware (DirectShow) decode: kaamo5's car-proven data-poke trigger (Lysview, GPLv2) over Nemoview's hardware video path. 0.1.4 tries the hardware video plane first (resource hand-back + a scan of the renderer's own media types); if the renderer will not take 748x856, it keeps the working decode and draws the frames itself through the app's GL path (capture fallback, bounds-checked). Experimental. Credits: Lystic317, kaamo5, Zephyre195/aaayd, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.4.zip",
+      "version": "0.1.1",
+      "versionCode": 2,
+      "summary": "CarPlay in full view with hardware (DirectShow) decode: kaamo5's car-proven data-poke trigger (Lysview, GPLv2) over Nemoview's hardware video path. 0.1.1 takes the HW decoder over when its resource event is left behind and nothing is on screen (probe). Experimental. Credits: Lystic317, kaamo5, Zephyre195/aaayd, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.1.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CB-0.1.4.zip",
-      "size": 339497,
-      "sha256": "079885a8e0111ab8eb036f2fea5da3a393225da3d21c32a95dcb904c969c5f3c",
+      "url": "packages/0x000000CB-0.1.1.zip",
+      "size": 336369,
+      "sha256": "d7198ca7f64beee99c7a1d455495445140cf0280d40c1eda2804d569495acf73",
       "ihu": [
         "3.0"
       ]
