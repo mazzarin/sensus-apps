@@ -4,12 +4,21 @@ Apps for SPAppstore, the app installer for the head unit.
 
 ## Add this repository
 
-In SPAppstore, open **Repositories**, press **Add repository** and type this
-repository's GitHub name, `user/repo`, or the web address of this folder.
+In SPAppstore, open **Repositories**, press **Add repository** and type `mazzarin/sensus-apps`.
 
 ## Nemoplay for IHU 3.0
 
-CarPlay in full view (748x856), decoded in hardware. Install it through the Store. For use while parked: it is a test build.
+CarPlay in full view (748x856 instead of 748x480), decoded by the car's own hardware. FM keeps playing. Install it through the Store.
+It is a test build and has run in one car, so try it parked.
+
+- Open it, and CarPlay comes into full view by itself.
+- An iPhone that was plugged in first is connected once more by itself. If CarPlay has already been on the screen since the car was
+  started, it may have to be unplugged and connected again. Nemoplay says so.
+- After the reversing camera CarPlay comes back by itself.
+
+New in 0.1.12, not seen in a car yet: the display is asked for 60 pictures a second too, and the iPhone is connected once more sooner.
+
+What was seen in the car and what was not is in `PORT-IHU30.md` in the source.
 
 Every version is in `packages/`, and its buildable source with the licenses in `sources/`.
 
