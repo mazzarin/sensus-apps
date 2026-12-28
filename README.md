@@ -10,8 +10,8 @@ In SPAppstore, open **Repositories**, press **Add repository** and type `mazzari
 
 Mjolnir shows CarPlay in full view (748x856 pixels). The CarPlay view of your car is only 748x480 pixels. The hardware of your car decodes the picture. FM continues to play.
 
-**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.13 operated correctly in one car. Versions 0.1.14 and 0.1.15
-have not run in a car yet.
+**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.15 showed CarPlay in full view in one car. Version 0.1.16
+has not run in a car yet.
 
 The name of versions 0.1.13 and earlier is Nemoplay. When you install the update, Mjolnir replaces Nemoplay.
 
@@ -21,6 +21,13 @@ The name of versions 0.1.13 and earlier is Nemoplay. When you install the update
 
 You can also connect your iPhone first. In most cases, your car then connects it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
 After the rear camera, CarPlay comes back automatically.
+
+New in 0.1.16:
+
+- High resolution: your iPhone can send a picture of 940x1080 pixels. The head unit makes it smaller for the screen. Text can look sharper. This function is off until you tap **High resolution**
+  in Mjolnir. If it does not operate correctly, Mjolnir goes back to the standard resolution. Thank you to kaamo5 for this size and for the method that keeps touches correct.
+- Mjolnir draws its own window less frequently. This can help the display to show more pictures each second when you scroll. We have not seen this in a car yet.
+- When your car connects your iPhone again, it waits for 3.3 seconds first. In the test car, 3 seconds were sometimes too short.
 
 New in 0.1.15:
 
