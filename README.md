@@ -6,18 +6,18 @@ Apps for SPAppstore, the app installer for the head unit.
 
 In SPAppstore, open **Repositories**, press **Add repository** and type `mazzarin/sensus-apps`.
 
-## Nemoplay for IHU 3.0
+## Mjolnir for IHU 3.0
 
 CarPlay in full view (748x856 instead of 748x480), decoded by the car's own hardware. FM keeps playing. Install it through the Store.
-It is a test build and has run in one car, so try it parked.
+It is a test build and has run in one car, so try it parked. Up to 0.1.13 its name was Nemoplay: the update takes its place.
 
 - Open it, and CarPlay comes into full view by itself.
 - An iPhone that was plugged in first is connected once more by itself. If it stays silent after that, it has to be unplugged and connected
-  again. Nemoplay says so.
+  again. Mjolnir says so.
 - After the reversing camera CarPlay comes back by itself.
 
-New in 0.1.13, not seen in a car yet: the iPhone is kept away for only three seconds before it is connected once more. It is asked for 30 pictures a
-second again, as the car's display took no more, also when it was asked for 60.
+New in 0.1.14, not seen in a car yet: a new name and icon, and only CarPlay: the browser, the news and the game are gone. The iPhone is asked for up to
+60 pictures a second, and the app hands them to the display on a thread of its own. If that does no good or fails, it goes back to 30 by itself.
 
 What was seen in the car and what was not is in `PORT-IHU30.md` in the source.
 
