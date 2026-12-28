@@ -409,13 +409,13 @@
     {
       "id": "0x000000CB",
       "name": "Nemoplay",
-      "version": "0.1.7",
-      "versionCode": 8,
-      "summary": "CarPlay in full view (748x856), decoded in hardware. 0.1.7 (test build): an iPhone that is already connected should get the full size without unplugging, CarPlay opens by itself, FM keeps playing, and the reversing camera's picture is left alone (0.1.6 and earlier could black it out). kaamo5's Lysview (GPLv2) over Nemoview's hardware video path. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.7.zip",
+      "version": "0.1.8",
+      "versionCode": 9,
+      "summary": "CarPlay in full view (748x856), decoded in hardware. 0.1.8 (test build): an iPhone that was plugged in first gets more time to reconnect in full size, and full view should come back by itself after the reversing camera. FM keeps playing. kaamo5's Lysview (GPLv2) over Nemoview's hardware video path. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.8.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CB-0.1.7.zip",
-      "size": 349748,
-      "sha256": "7bac65d13c883862933c31826a278e94d045192dff8dae70a115a67d466b1188",
+      "url": "packages/0x000000CB-0.1.8.zip",
+      "size": 351636,
+      "sha256": "ffee44e655e987db8cd1d8ff41cef19501f66f72e0077e10503a750eb69dc6b0",
       "ihu": [
         "3.0"
       ]
