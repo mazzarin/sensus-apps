@@ -7,18 +7,11 @@ Apps for SPAppstore, the app installer for the head unit.
 In SPAppstore, open **Repositories**, press **Add repository** and type this
 repository's GitHub name, `user/repo`, or the web address of this folder.
 
-## Sensus CarPlay 0.1.0 for IHU 3.0
+## Nemoplay for IHU 3.0
 
-[App package](packages/0x000000C8-0.1.0.zip) · [Buildable source and licenses](sources/SensusCarPlay-0.1.0.zip)
+CarPlay in full view (748x856), decoded in hardware. Install it through the Store. For use while parked: it is a test build.
 
-Experimental wired video and touch for parked use only. No audio or microphone.
-The live phone connection and display are unverified. Install through Homebrew.
-
-## Nemoview 0.1.7 for IHU 3.0
-
-[App package](packages/0x000000CA-0.1.7.zip) · [Buildable source and licenses](sources/Nemoview-0.1.7.zip)
-
-Fullscreen CarPlay dashboard with DirectShow fallback, session/remote CarPlay start/stop, both DiPO profiles and RemoteLogger logs; car validation is pending. Install through Homebrew.
+Every version is in `packages/`, and its buildable source with the licenses in `sources/`.
 
 ## For the maintainer
 
