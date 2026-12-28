@@ -15,6 +15,20 @@
       "ihu": [
         "3.0"
       ]
+    },
+    {
+      "id": "0x000000CC",
+      "name": "Stormbreaker",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Test app. Use it only while parked. It has not run in a car yet. It tests if CarPlay can become small, then large again, while the iPhone stays connected. First read the README of this repository. It includes the functions of Mjolnir 0.1.14, the next version of Nemoplay. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU. Source: sources/Stormbreaker-0.1.0.zip",
+      "author": "mazzarin",
+      "url": "packages/0x000000CC-0.1.0.zip",
+      "size": 237050,
+      "sha256": "78450dabd5b99d5f80553e7c6901146fe1e5464204f9db6596cc991964a8bf2e",
+      "ihu": [
+        "3.0"
+      ]
     }
   ]
 }

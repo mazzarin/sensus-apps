@@ -21,6 +21,31 @@ second again, as the car's display took no more, also when it was asked for 60.
 
 What was seen in the car and what was not is in `PORT-IHU30.md` in the source.
 
+## Stormbreaker for IHU 3.0 (test app)
+
+Stormbreaker gives the answer to one question: can CarPlay become small, and then large again, while the iPhone stays connected? All other
+functions come from Mjolnir 0.1.14, the next version of Nemoplay.
+
+**Use it only while the car is parked, and at your own risk.** It has not run in a car yet. All results come from tests on a computer. The app
+writes into the memory of the car's CarPlay program. It does not change the files of the car, and a restart of the head unit removes all changes.
+
+1. Park the car.
+2. Disconnect the iPhone.
+3. Restart the head unit.
+4. Make sure that Nemoplay and Mjolnir are closed. Only one of these apps can operate at a time.
+5. Open Stormbreaker.
+6. Tap **Open full view**.
+7. Tap **Start the resize test**.
+8. Connect the iPhone. CarPlay opens in full view.
+9. Tap **Small size**. All of CarPlay must be in the top part of the screen, and the bottom part must be empty.
+10. Tap **Yes** or **No**. The app writes your answer to the log.
+11. Tap **Full size**. CarPlay must fill the full view again.
+12. Tap **Stop test**, or close the app.
+
+If a problem occurs, close the app. Then disconnect the iPhone and restart the head unit.
+
+The log is in `\HDD3\homebrew\logs\Stormbreaker`. The `README.md` in the source tells you what each result means.
+
 Every version is in `packages/`, and its buildable source with the licenses in `sources/`.
 
 ## For the maintainer
