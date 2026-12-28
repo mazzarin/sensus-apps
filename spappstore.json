@@ -409,13 +409,13 @@
     {
       "id": "0x000000CB",
       "name": "Nemoplay",
-      "version": "0.1.5",
-      "versionCode": 6,
-      "summary": "CarPlay in full view with hardware (DirectShow) decode: kaamo5's car-proven data-poke trigger (Lysview, GPLv2) over Nemoview's hardware video path. 0.1.5 ends the unit's own CarPlay player before it joins the decoder to the renderer, never runs the decoder beside another player, and writes each risky step to the disk first (test build). Experimental. Credits: Lystic317, kaamo5, Zephyre195/aaayd, sls13n, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.5.zip",
+      "version": "0.1.6",
+      "versionCode": 7,
+      "summary": "CarPlay in full view, decoded in hardware. 0.1.5 showed it in the car at 748x480. 0.1.6: the full 748x856 also after the iPhone was unplugged, and touches (test build). kaamo5's Lysview (GPLv2) over Nemoview's hardware video path. Credits: Lystic317, kaamo5, Zephyre195/aaayd, sls13n, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.6.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CB-0.1.5.zip",
-      "size": 343609,
-      "sha256": "2ac8d2027893cdfb5da572baae506c56294e7b8d8385192bf0d161104463f9f2",
+      "url": "packages/0x000000CB-0.1.6.zip",
+      "size": 343770,
+      "sha256": "cc468f0f8ae199167e0dd1e259e8eb9e777b2accda3dcc8db385f9e93c01d0df",
       "ihu": [
         "3.0"
       ]
