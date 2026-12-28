@@ -62,55 +62,59 @@ The file `PORT-IHU30.md` in the source tells you which functions we saw in the c
 
 ## Stormbreaker for IHU 3.0 (test app)
 
-Stormbreaker gives the answers to three questions:
+Stormbreaker has three tests:
 
-- **The test picture:** can an app show a picture on the driver display, between the gauges? The app shows its own picture for 10 seconds. Then the map of your car comes back.
-- **The map test:** does your iPhone send its map for the driver display? The app counts the pictures and writes data to the log. **It does not show the map of your iPhone.**
-- **The resize test:** can CarPlay become small, and then large again, while your iPhone stays connected?
+- **The map test:** the app shows the **map from your iPhone** on the driver display, between the gauges, until you stop the test. Then the map of your car comes back. This is new in version 0.1.3.
+- **The resize test:** can CarPlay become small, and then large again, while your iPhone stays connected? In version 0.1.3, the test does all steps automatically.
+- **The test picture:** the app shows its own picture between the gauges for 10 seconds. In one car, this picture was visible.
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** The three tests have not run in a car yet. Their results come from tests on a computer. The app writes two values into the
-display chip (test picture), and it writes into the memory of the CarPlay program of your car (the other two tests). It does not change the files of your car. A restart of the head
-unit removes all changes.
+**Use it only while the car is parked, and at your own risk.** The map between the gauges and the automatic resize test did not run in a car yet. Their results come from tests on a computer.
+The app writes two values into the display chip (map and test picture). It writes into the memory of the CarPlay program of your car (map test and resize test). It does not change the files of
+your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
 
-**The log can show your position.** It contains a small picture of the map of your car and one picture of the map of your iPhone. Do not give the log to other persons.
+The log does not contain pictures of a map. But it contains times and technical data of your car.
 
 ### Before you start
 
 1. Park the car.
-2. Make sure that Nemoplay and Mjolnir are closed. Only one of these apps can operate at a time.
+2. Restart your head unit, if Mjolnir or an older version of Stormbreaker was open.
 3. Open Stormbreaker. The full view opens automatically. If it does not open, tap **Open full view**.
 
-The buttons for the tests are always available, also when your iPhone is connected. To go back to them from CarPlay, push the button for the home screen. Then open the full view again.
+Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 
-### Test 1: the test picture
+### Test 1: the map from your iPhone
 
 1. Make the map of your car visible between the gauges.
-2. Tap **Show the test picture**.
-3. Look between the gauges. The picture shows an axe, the word STORMBREAKER and four colored frames. Make a photo, if possible.
-4. Wait until the map of your car comes back.
-5. Tap **Yes** or **No**. If you tap **No**, the app tries a second method. Look between the gauges again.
+2. Tap **Show the map from your iPhone**.
+3. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
+4. Open Apple Maps in CarPlay. Start a route, if possible.
+5. Look between the gauges. Move the map or change the route.
+6. Tap **Stop test** above CarPlay. If you cannot tap it, push the button for the home screen and open the full view again. Then tap **Stop the map test**.
+7. Look between the gauges again. The map of your car must be there.
+8. Tap **Yes** or **No**.
 
-### Test 2: the map test
+If the head unit is too slow for the map, the test stops automatically and the map of your car comes back.
 
-1. Tap **Start the map test**.
-2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
-3. Open Apple Maps in CarPlay. Start a route, if possible.
-4. Look at the counter at the top right. The test stops 30 seconds after the first picture.
-
-### Test 3: the resize test
+### Test 2: the resize test
 
 1. Tap **Start the resize test**.
 2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
-3. Tap **Small size**. All of CarPlay must be in the top part of the screen, and the bottom part must be empty.
-4. Tap **Yes** or **No**. The app writes your answer to the log.
-5. Tap **Full size**. CarPlay must fill the full view again.
-6. Tap **Stop test**, or close the app.
+3. Do not touch the screen for one minute. Look at CarPlay. It must become small, large, small and large again.
+4. When the question comes, tap **Yes** or **No**.
+
+### Test 3: the test picture
+
+1. Tap **Show the test picture**. Look between the gauges.
+2. Wait until the map of your car comes back. Then tap **Yes** or **No**.
 
 The log is in `\HDD3\homebrew\logs\Stormbreaker`. The `README.md` in the source tells you what each result means.
+
+The decoder for the map is from [FFmpeg](https://ffmpeg.org) (LGPL 2.1). The method for the map comes from [Sensus-CarPlay-Core](https://github.com/nis057489/Sensus-CarPlay-Core).
+[Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus) showed first that a live map operates between the gauges of an IHU 3.0.
 
 Every version is in `packages/`, and its buildable source with the licenses in `sources/`.
 
