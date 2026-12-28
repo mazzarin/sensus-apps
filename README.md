@@ -64,18 +64,18 @@ The file `PORT-IHU30.md` in the source tells you which functions we saw in the c
 
 ## Stormbreaker for IHU 3.0 (test app)
 
-Stormbreaker has four tests:
+In the list of apps of your car, the name is **Storm Breaker**. It has four tests:
 
 - **The map test:** the app shows the **map from your iPhone** on the driver display, between the gauges, until you stop the test. Then the map of your car comes back.
-  With version 0.1.3, the map was visible in one car, but it was slow. Version 0.1.4 draws only the parts of the map that changed.
-- **The resize test:** can CarPlay become small, and then large again, while your iPhone stays connected? With version 0.1.3 in one car, CarPlay became small, and then its picture stopped.
-  Version 0.1.4 asks your iPhone for a complete picture after each change. If that does not help, it opens CarPlay again.
+  With version 0.1.4, the map was visible in one car. When the car moved, the test stopped. Version 0.1.5 has a correction for this.
+- **The resize test:** can CarPlay become small, and then large again, while your iPhone stays connected? With version 0.1.4 in one car, CarPlay became small and large two times.
+  Without an animation, the picture came back after approximately 0.3 seconds. Version 0.1.5 uses no animation.
 - **The test picture:** the app shows its own picture between the gauges for 10 seconds. In one car, this picture was visible.
-- **The video test:** can the video decoder of your head unit decode two videos at the same time? This is new in version 0.1.4. It does not use your iPhone.
+- **The video test:** can the video decoder of your head unit decode two videos at the same time? With version 0.1.4, this test had no result. Version 0.1.5 reads the pictures of the decoder in a different way. The test does not use your iPhone.
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** The changes in version 0.1.4 did not run in a car yet. These are the faster map, the new resize test and the video test. Their results come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** The changes in version 0.1.5 did not run in a car yet. These are the map while the car moves, the resize test without an animation and the corrected video test. Their results come from tests on a computer.
 The app writes two values into the display chip (map and test picture). It writes into the memory of the CarPlay program of your car (map test and resize test). The video test uses the video decoder of your car. The app does not change the files of
 your car. A restart of the head unit removes all changes.
 
