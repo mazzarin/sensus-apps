@@ -8,18 +8,33 @@ In SPAppstore, open **Repositories**, press **Add repository** and type `mazzari
 
 ## Mjolnir for IHU 3.0
 
-CarPlay in full view (748x856 instead of 748x480), decoded by the car's own hardware. FM keeps playing. Install it through the Store.
-It is a test build and has run in one car, so try it parked. Up to 0.1.13 its name was Nemoplay: the update takes its place.
+Mjolnir shows CarPlay in full view (748x856 pixels). The CarPlay view of your car is only 748x480 pixels. The hardware of your car decodes the picture. FM continues to play.
 
-- Open it, and CarPlay comes into full view by itself.
-- An iPhone that was plugged in first is connected once more by itself. If it stays silent after that, it has to be unplugged and connected
-  again. Mjolnir says so.
-- After the reversing camera CarPlay comes back by itself.
+**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.13 operated correctly in one car. Versions 0.1.14 and 0.1.15
+have not run in a car yet.
 
-New in 0.1.14, not seen in a car yet: a new name and icon, and only CarPlay: the browser, the news and the game are gone. The iPhone is asked for up to
-60 pictures a second, and the app hands them to the display on a thread of its own. If that does no good or fails, it goes back to 30 by itself.
+The name of versions 0.1.13 and earlier is Nemoplay. When you install the update, Mjolnir replaces Nemoplay.
 
-What was seen in the car and what was not is in `PORT-IHU30.md` in the source.
+1. Park your car.
+2. Open Mjolnir.
+3. Connect your iPhone. CarPlay opens in full view automatically.
+
+You can also connect your iPhone first. In most cases, your car then connects it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
+After the rear camera, CarPlay comes back automatically.
+
+New in 0.1.15:
+
+- 0.1.15 corrects small faults in the test of the new method to draw the pictures. A failure that has a different cause does not stop the new method now.
+- The texts are shorter and easier to understand.
+
+New in 0.1.14:
+
+- The new name is Mjolnir, and the app has a new icon.
+- The app contains only CarPlay. The browser, the news and the game are not in the app now.
+- Mjolnir asks your iPhone for a maximum of 60 pictures each second. A separate thread draws the pictures. If this causes a failure in the first 20 seconds, or if pictures
+  collect in the queue, Mjolnir goes back to 30.
+
+The file `PORT-IHU30.md` in the source tells you which functions we saw in the car.
 
 ## Stormbreaker for IHU 3.0 (test app)
 

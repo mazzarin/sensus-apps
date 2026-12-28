@@ -5,13 +5,13 @@
     {
       "id": "0x000000CB",
       "name": "Mjolnir",
-      "version": "0.1.14",
-      "versionCode": 15,
-      "summary": "CarPlay in full view (748x856), decoded in hardware. Formerly Nemoplay. Test build, try it parked. New in 0.1.14: only CarPlay, and up to 60 pictures a second. FM keeps playing. If the iPhone stays silent, unplug it and connect it again. kaamo5's Lysview (GPLv2) over Nemoview's hardware video path. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg. Source: sources/Mjolnir-0.1.14.zip",
+      "version": "0.1.15",
+      "versionCode": 16,
+      "summary": "CarPlay in full view (748x856). The hardware of your car decodes the picture. FM continues to play. Test build: use it only while parked. Version 0.1.15 has not run in a car yet. The earlier name is Nemoplay. If your iPhone does not send a picture, disconnect it. Then connect it again. Credits: kaamo5's Lysview (GPLv2), Nemoview, Lystic317, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg. Source: sources/Mjolnir-0.1.15.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CB-0.1.14.zip",
-      "size": 172588,
-      "sha256": "640fda190110413a274f1aa8940e01e05604848b5c67a48a6b60d318681c122d",
+      "url": "packages/0x000000CB-0.1.15.zip",
+      "size": 173078,
+      "sha256": "33af0581e38af836ca0bdacd59a04c12d749e28f3ae2a708fb91f9014b742498",
       "ihu": [
         "3.0"
       ]
