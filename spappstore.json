@@ -19,17 +19,27 @@
     {
       "id": "0x000000CC",
       "name": "Stormbreaker",
-      "version": "0.1.1",
-      "versionCode": 2,
-      "summary": "Test app. Use it only while parked. It has not run in a car yet. It does two tests: can CarPlay become small and then large again, and how does your car show its map on the driver display? It does not show the map of your iPhone there. First read the README of this repository. It includes the functions of Mjolnir 0.1.15. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU. Source: sources/Stormbreaker-0.1.1.zip",
+      "version": "0.1.2",
+      "versionCode": 3,
+      "summary": "Test app. Use it only while parked. Its tests have not run in a car yet. It does three tests: can it show a picture between the gauges, does your iPhone send its map for the driver display, and can CarPlay become small and then large again? It does not show the map of your iPhone. The log can show your position. First read the README of this repository. It includes the functions of Mjolnir 0.1.15. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU. Source: sources/Stormbreaker-0.1.2.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CC-0.1.1.zip",
-      "size": 241104,
-      "sha256": "e5fb662661458a150210b1c6a175d5cdf5fa6516e497f72132ddc6304bd7c0ad",
+      "url": "packages/0x000000CC-0.1.2.zip",
+      "size": 304004,
+      "sha256": "b9cb342cc9e08056935c7c15dd2fbfde2dd179ee7e83727a3983dfca8b28a6ac",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.1.1",
+          "versionCode": 2,
+          "url": "packages/0x000000CC-0.1.1.zip",
+          "size": 241104,
+          "sha256": "e5fb662661458a150210b1c6a175d5cdf5fa6516e497f72132ddc6304bd7c0ad",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.1.0",
           "versionCode": 1,
