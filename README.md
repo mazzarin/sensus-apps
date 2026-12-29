@@ -119,6 +119,13 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.1.13:
+
+- **Home tile.** In one car, version 0.1.12 showed CarPlay in the tile, but CarPlay did not stay there. Version 0.1.13 has a correction for this.
+- **Reversing camera.** With version 0.1.12, the CarPlay page of the car opened after the reversing camera. Now it stays closed while Stormbreaker is open and your iPhone is connected.
+- **Smooth display.** With version 0.1.12, the video chips did not draw. The app did not accept the video of the iPhone. The processor drew approximately 10 pictures each second. Version 0.1.13 accepts this video.
+- **Share your logs.** You can send the logs to the developer, or save them to a USB stick. If you sent logs, the app can show you a message.
+
 New in version 0.1.12:
 
 - **Smooth display.** The video chips of your head unit draw the driver display, not the processor. The app then asks your iPhone for 30 pictures each second. If the chips are not available, the processor continues. **Smooth display** is on at the start.
@@ -139,12 +146,12 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** The new parts of versions 0.1.9 to 0.1.12 did not run in a car yet. Their results come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test version 0.1.13 in a car. The results of its new parts come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
 
-The log does not contain pictures of a map. But it contains times and technical data of your car.
+The log does not contain pictures of a map. But it contains times and technical data of your car. Do not give the log to persons that you do not know.
 
 ### Before you start
 
@@ -187,6 +194,49 @@ If the head unit is much too slow for the map, the map of your car comes back fo
 3. Open Apple Maps in CarPlay, and move two fingers apart.
 
 If CarPlay ignores your fingers, tap **Pinch to zoom: on**. Then disconnect your iPhone and connect it again.
+
+### How to share the logs of Stormbreaker
+
+You can send the logs of Stormbreaker to its developer.
+
+1. Open Stormbreaker in full view. If CarPlay is open, tap the **Stormbreaker** icon in CarPlay.
+2. Tap **Share your logs**.
+3. Tap **Share**. The head unit must have an internet connection.
+4. The screen shows the name of your car, for example FALCON. Make a note of this name.
+5. When you write to us about the problem, tell us this name.
+
+If you do not have an internet connection, connect a USB stick. Then tap **Save to USB**. Stormbreaker writes one text file into the folder
+`Stormbreaker-logs` on the stick.
+
+Stormbreaker sends this data:
+
+* The logs of the last three runs, and the record of the last steps of Stormbreaker. They show what Stormbreaker did, when it did this, and where
+  you touched the screen.
+* Technical data of the driver display and of the home tile. For example, it shows how many pictures came, and what your iPhone answered about their size.
+  Stormbreaker removes the hardware address of your iPhone.
+* The names of the files in the data folder of Stormbreaker.
+* A code that Stormbreaker calculates from the VIN of your car (SHA-256). The code of your car is always the same. Mjolnir uses the same code, thus your car has
+  one name for the two apps. Stormbreaker does not send the VIN. But a person who has the code and tries many VINs can find the VIN of your car. If Stormbreaker cannot read the VIN, it uses a random number.
+* The versions of Stormbreaker and of the head unit, the settings of Stormbreaker, and the type of the last problem.
+
+The logs do not contain pictures, text or places from your iPhone. They contain the colors of a small number of points, to find problems with the
+picture. If you typed in CarPlay, the touches can show what you typed.
+
+Stormbreaker sends logs only when you tap **Share**. If you sent logs before, Stormbreaker asks the server for a message one time each day. It
+then sends the code, the version of Stormbreaker and the type of the last problem, but no logs.
+
+The message shows on the page of Stormbreaker. For example, it can tell you about a new version. To open Homebrew (SPAppstore) and update
+Stormbreaker, tap **Update**. To see the message again on a different day, tap **Later**. If there is a message when you open Stormbreaker, CarPlay
+opens after you tap **Later** or **OK**.
+
+Only the developer of Stormbreaker can read the data. The server is from Cloudflare. It does not keep your internet address. If you want us to
+remove your data, tell us the name of your car.
+
+The server keeps the logs for a maximum of 90 days, and one line about each report for one year. It keeps the code and the name of your
+car for one year after your last report. After that, the data stays in the backup of Cloudflare for 30 days.
+
+To send logs or to ask for a message, Stormbreaker opens the firewall of the head unit. It opens TCP port 443 for secure connections and
+UDP port 53 to find the address of its server. After that, it closes the firewall again.
 
 The log is in `\HDD3\homebrew\logs\Stormbreaker`. The `README.md` in the source tells you what each result means.
 
