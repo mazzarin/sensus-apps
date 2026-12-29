@@ -8,87 +8,61 @@ In SPAppstore, open **Repositories**, press **Add repository** and type `mazzari
 
 ## Mjolnir for IHU 3.0
 
-Mjolnir shows CarPlay in full view (748x856 pixels). The CarPlay view of your car is only 748x480 pixels. The hardware of your car decodes the picture. FM continues to play.
+Mjolnir shows CarPlay in full view. The picture is 748 x 856 pixels. The CarPlay view of your car is only 748 x 480 pixels.
+The hardware of your car decodes the picture. FM continues to play.
 
-**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.23 showed CarPlay in full view in one car. Version 0.1.25
-has not run in a car yet.
+> [!CAUTION]
+> Unofficial software can cause permanent damage to the head unit. You use Mjolnir at your own risk.
+> You are responsible for safe driving. Obey the laws of your country.
 
-The name of versions 0.1.13 and earlier is Nemoplay. When you install the update, Mjolnir replaces Nemoplay.
+Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.26 in a car.
 
-1. Park your car.
-2. Open Mjolnir.
-3. Connect your iPhone. CarPlay opens in full view automatically.
+### Open CarPlay
 
-You can also connect your iPhone first. Your car then tries to connect it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
-After the rear camera, CarPlay comes back automatically.
+1. Open Mjolnir.
+2. Connect your iPhone. CarPlay opens in full view automatically.
+3. To close CarPlay, push the home button of your car.
 
-New in 0.1.25:
+You can also connect your iPhone before you open Mjolnir. Your car then connects it again automatically. This can take 30 seconds.
 
-- **Odinforce** is the new name of Optimization. The function is the same. Gold lightning moves around the button while it is on.
+If CarPlay does not open, disconnect your iPhone. Then connect it again.
 
-New in 0.1.24:
+### High resolution
 
-- **Optimization** is the new name of Direct drawing, and it is on at first. In the test car, the screen showed approximately 55 pictures each second while we scrolled. With the standard method, it showed approximately 30. **High resolution** was equally fast.
-  If you see a picture that is not correct, park your car and tap **Optimization** to turn it off.
-- Sometimes the CarPlay view of your car opened and closed Mjolnir, immediately after you connected your iPhone. We saw this one time. This version has a correction for it.
+With High resolution, your iPhone sends a picture of 940 x 1080 pixels. The head unit makes this picture smaller for the screen.
 
-New in 0.1.23:
+Version 0.1.26 also tells your iPhone that the screen is larger. The buttons and the text must then become smaller, with more space for
+the map and the widgets. We did not test this change in a car.
 
-- **Direct drawing** is a new switch in Mjolnir. It is off at first. With it, Mjolnir puts the pictures directly into the memory of the display. In the test car, the usual method shows approximately 30 pictures each second
-  while you scroll. The new method can possibly show more, and the movement is then smoother.
-  To use it, park your car, tap the switch and open full view. You do not have to connect your iPhone again.
-- Each time that CarPlay opens, Mjolnir compares a picture from the two methods. You do not see this. If they are not the same, or if the new method fails, Mjolnir goes back to the usual method and shows a message.
-- The smoothness test is complete, and it is not in the app now.
+1. Open Mjolnir on the home screen. Do not open full view.
+2. Tap **High resolution**.
+3. Tap **Open full view**.
 
-New in 0.1.22:
+To go back, do these steps again.
 
-- While you scroll, Mjolnir shows each second picture. In the test car, the movement was approximately two to three times as even with this method. The number of pictures that you see each second is the same as before, approximately 30.
+### Odinforce
 
-New in 0.1.21:
+Odinforce makes the movement smoother when you scroll. In the test car, the screen showed approximately 55 pictures each second.
+Without Odinforce, it showed approximately 30.
 
-- If you connected your iPhone before you opened Mjolnir, the CarPlay view of your car could open and close Mjolnir. We saw this one time, with a different iPhone. This version has a correction for it.
-- **High resolution** operated correctly in the test car with a maximum of 60 pictures each second. Thus, the special test for this is not in the app now.
-- The log now also contains the size of each picture for the roughest and the smoothest seconds. It contains no pictures and no texts from your iPhone.
+Odinforce is on at the first start. While it is on, the button shows gold lightning.
 
-New in 0.1.20:
+If the picture is not correct, set Odinforce to off:
 
-- Mjolnir asks your iPhone for a maximum of 60 pictures each second again. Version 0.1.19 asked for 30, and in the test car this made the movement less smooth while you scroll.
-- **High resolution** also asks for 60 now. If the decoder of your car cannot do this, Mjolnir goes back to 30.
-- Your iPhone gets this number only when you connect it. After you install this version, disconnect your iPhone one time. Then connect it again.
-- While you scroll, Mjolnir records the times of each picture for the log. This helps us to find why the movement is not always smooth. The log contains no pictures and no texts from your iPhone.
+1. Open Mjolnir on the home screen. Do not open full view.
+2. Tap **Odinforce**.
+3. Tap **Open full view**.
 
-New in 0.1.18:
+### Changes
 
-- Earlier versions went back to the old method to draw the pictures if the display did not show more than 30 pictures each second. Mjolnir does not do this now, and it corrects this change if an earlier version made it.
-- If your iPhone already has the full size from Mjolnir or Stormbreaker, CarPlay opens immediately. Your car does not connect your iPhone again.
-- After you change **High resolution**, your car tries one time to connect your iPhone again. If this is not successful, Mjolnir asks you to disconnect your iPhone from then on. In the test car, it was not successful.
-- The texts in the app are shorter, and the app has a new icon.
+| Version | Change |
+|---|---|
+| 0.1.26 | High resolution gives more space to CarPlay. If your iPhone was connected during the update, disconnect it. Then connect it again. |
+| 0.1.25 | The Odinforce button shows gold lightning. |
+| 0.1.24 | Odinforce is on at the first start. Mjolnir stays open when your iPhone does not open CarPlay immediately. |
+| 0.1.23 | Odinforce is a new function. |
 
-New in 0.1.17:
-
-- Mjolnir did a test while you scroll: it waited for 0 to 10 milliseconds before a picture. In the test car, this did not help. Thus, 0.1.18 does not contain this test.
-- When your car connects your iPhone again, it waits for 3.5 seconds first.
-
-New in 0.1.16:
-
-- High resolution: your iPhone can send a picture of 940x1080 pixels. The head unit makes it smaller for the screen. Text can look sharper. This function operated in the test car. It is off until you tap **High resolution**
-  in Mjolnir. If it does not operate correctly, Mjolnir goes back to the standard resolution. Thank you to kaamo5 for this size and for the method that keeps touches correct.
-- Mjolnir draws its own window less frequently. In the test car, this did not change the number of pictures that the display shows.
-- When your car connects your iPhone again, it waits for 3.3 seconds first.
-
-New in 0.1.15:
-
-- 0.1.15 corrects small faults in the test of the new method to draw the pictures. A failure that has a different cause does not stop the new method now.
-- The texts are shorter and easier to understand.
-
-New in 0.1.14:
-
-- The new name is Mjolnir, and the app has a new icon.
-- The app contains only CarPlay. The browser, the news and the game are not in the app now.
-- Mjolnir asks your iPhone for a maximum of 60 pictures each second. A separate thread draws the pictures. If this causes a failure in the first 20 seconds, or if pictures
-  collect in the queue, Mjolnir goes back to 30.
-
-The file `PORT-IHU30.md` in the source tells you which functions we saw in the car.
+The file `PORT-IHU30.md` in the source tells you which functions operated in the car.
 
 ## Stormbreaker for IHU 3.0 (test app)
 
