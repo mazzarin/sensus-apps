@@ -119,6 +119,12 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.1.14:
+
+- **Odinforce.** CarPlay moves more smoothly when you scroll. This function comes from Mjolnir. It is on at the first start. If the picture is not correct, open the page of Stormbreaker and tap **Odinforce**.
+- **Reversing camera.** With version 0.1.13, the CarPlay page of the car could open after the reversing camera. This occurred on a computer, when the connection of the iPhone stopped and started again while the camera was on. Version 0.1.14 has a correction for this.
+- **Driver display.** While the video chips draw, the app asks your iPhone for 60 pictures each second, not 30. This is a measurement. Apple Maps sends fewer pictures. With earlier versions it was approximately 22 each second.
+
 New in version 0.1.13:
 
 - **Home tile.** In one car, version 0.1.12 showed CarPlay in the tile, but CarPlay did not stay there. Version 0.1.13 has a correction for this.
@@ -146,7 +152,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test version 0.1.13 in a car. The results of its new parts come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test versions 0.1.13 and 0.1.14 in a car. The results of their new parts come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
