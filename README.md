@@ -10,7 +10,7 @@ In SPAppstore, open **Repositories**, press **Add repository** and type `mazzari
 
 Mjolnir shows CarPlay in full view (748x856 pixels). The CarPlay view of your car is only 748x480 pixels. The hardware of your car decodes the picture. FM continues to play.
 
-**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.23 showed CarPlay in full view in one car. Version 0.1.24
+**This is a test build. Use it only while your car is parked, and at your own risk.** Version 0.1.23 showed CarPlay in full view in one car. Version 0.1.25
 has not run in a car yet.
 
 The name of versions 0.1.13 and earlier is Nemoplay. When you install the update, Mjolnir replaces Nemoplay.
@@ -21,6 +21,10 @@ The name of versions 0.1.13 and earlier is Nemoplay. When you install the update
 
 You can also connect your iPhone first. Your car then tries to connect it again automatically. If your iPhone does not send a picture, disconnect it. Then connect it again.
 After the rear camera, CarPlay comes back automatically.
+
+New in 0.1.25:
+
+- **Odinforce** is the new name of Optimization. The function is the same. Gold lightning moves around the button while it is on.
 
 New in 0.1.24:
 
