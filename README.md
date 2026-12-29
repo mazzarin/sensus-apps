@@ -15,7 +15,7 @@ The hardware of your car decodes the picture. FM continues to play.
 > Unofficial software can cause permanent damage to the head unit. You use Mjolnir at your own risk.
 > You are responsible for safe driving. Obey the laws of your country.
 
-Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.28 in a car.
+Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.29 in a car.
 
 ### Open CarPlay
 
@@ -29,10 +29,11 @@ If CarPlay does not open, disconnect your iPhone. Then connect it again.
 
 ### The menu
 
-Mjolnir puts its icon with the apps in CarPlay. Tap the icon to open the menu. The menu has the buttons **High resolution** and **Odinforce**.
+Mjolnir puts its icon with the apps in CarPlay. Tap the icon to open the menu. The menu has the buttons **High resolution**, **Odinforce** and
+**Share your logs**.
 To go back, tap **Open CarPlay**.
 
-Your iPhone gets the icon when it connects. If you do not see the icon, open Mjolnir on the home screen. The page there has the same buttons.
+Your iPhone gets the icon when it connects. If you do not see the icon, open Mjolnir on the home screen. The page there has the first two buttons.
 
 ### High resolution
 
@@ -60,10 +61,48 @@ If the picture is not correct, set Odinforce to off:
 2. Tap **Odinforce**.
 3. Tap **Open CarPlay**.
 
+### Share your logs
+
+You can send the logs of Mjolnir to its developer.
+
+1. In CarPlay, tap the Mjolnir icon. If CarPlay does not open, open Mjolnir in full view.
+2. Tap **Share your logs**.
+3. Tap **Share**. The head unit must have an internet connection.
+4. The screen shows the name of your car, for example FALCON. Make a note of this name.
+5. When you write to us about the problem, tell us this name.
+
+If you do not have an internet connection, connect a USB stick. Then tap **Save to USB**. Mjolnir writes one text file into the folder
+`Mjolnir-logs` on the stick.
+
+Mjolnir sends this data:
+
+* The logs of the last three runs, and the record of the last steps of Mjolnir. They show what Mjolnir did, when it did this, and where
+  you touched the screen.
+* The names of the files in the data folder of Mjolnir.
+* A code that Mjolnir calculates from the VIN of your car (SHA-256). The code of your car is always the same. Mjolnir does not send the VIN.
+  If Mjolnir cannot read the VIN, it uses a random number.
+* The versions of Mjolnir and of the head unit, the settings of Mjolnir, and the type of the last problem.
+
+The logs do not contain pictures or text from your iPhone. But if you typed in CarPlay, the touches can show what you typed.
+
+Mjolnir sends logs only when you tap **Share**. If you sent logs before, Mjolnir asks the server for a message one time each day. It
+then sends the code, the version of Mjolnir and the type of the last problem, but no logs.
+
+The message shows on the page of Mjolnir. For example, it can tell you about a new version. To open Homebrew (SPAppstore) and update
+Mjolnir, tap **Update**. To see the message again on a different day, tap **Later**. If there is a message when you open Mjolnir, CarPlay
+opens after you tap **Later** or **OK**.
+
+Only the developer of Mjolnir can read the data. The server is from Cloudflare. It does not keep your internet address. If you want us to
+remove your data, tell us the name of your car.
+
+The server keeps the logs for a maximum of 90 days, and one line about each report for one year. It keeps the code and the name of your
+car for one year after your last report. After that, the data stays in the backup of Cloudflare for 30 days.
+
 ### Changes
 
 | Version | Change |
 |---|---|
+| 0.1.29 | You can send the logs to the developer of Mjolnir or save them to a USB stick. If you sent logs, Mjolnir can show you a message, for example about a new version. |
 | 0.1.28 | If your iPhone does not answer after it connects again, Mjolnir can try a second time. If Mjolnir or the head unit stops suddenly two times in sequence while CarPlay is open, Mjolnir sets one function to off. |
 | 0.1.27 | Mjolnir puts its icon in CarPlay. Tap it to open the menu. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.26 | High resolution gives more space to CarPlay. If your iPhone was connected during the update, disconnect it. Then connect it again. |
