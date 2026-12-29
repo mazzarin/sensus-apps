@@ -75,18 +75,24 @@ The file `PORT-IHU30.md` in the source tells you which functions operated in the
 ## Stormbreaker for IHU 3.0 (test app)
 
 In the list of apps of your car, the name is **Storm Breaker**. It shows Maps from your iPhone on the **driver display** (DIM), between the gauges. When you turn this off, the map of your car comes back.
+It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. The app asks for 15.
+
+New in version 0.1.11:
+
+- **Home tile.** CarPlay continues in the tile of Stormbreaker when you push the button for the home screen. You can use CarPlay there.
+- **Pinch to zoom.** You can zoom with two fingers in Apple Maps in CarPlay. This needs iOS 26 or a later version. It operates in full view, and also with the driver display or the home tile.
 
 New in version 0.1.10:
 
 - **The menu is shorter.** The resize test, the size button, the test picture and the video test are not there. They gave their results on 28 December 2026. These results are in the `README.md` in the source.
-- **An icon in CarPlay.** While the driver display is on, CarPlay has an icon with the name **Stormbreaker**. Tap it to go back to the page of Stormbreaker. The driver display stays on.
+- **An icon in CarPlay.** While one of these functions is on, CarPlay has an icon with the name **Stormbreaker**. Tap it to go back to the page of Stormbreaker. The driver display stays on.
 - **Icon bar.** You can select the position of the bar with the app icons in CarPlay: automatic, at the bottom, or at the side of the driver.
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** The new parts of versions 0.1.9 and 0.1.10 did not run in a car yet. Their results come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** The new parts of versions 0.1.9, 0.1.10 and 0.1.11 did not run in a car yet. Their results come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
@@ -114,6 +120,24 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 9. To stop, tap **Driver display: on** on the same page. The map of your car must come back.
 
 If the head unit is much too slow for the map, the map of your car comes back for some seconds. Then the map from your iPhone is there again.
+
+### How to use the home tile
+
+1. Tap **Home tile: off**. The text changes to **Home tile: on**.
+2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically in full view.
+3. Push the button for the home screen. CarPlay continues in the tile.
+4. To go to full view, tap the resize button of your iPhone in CarPlay. If there is no resize button, tap the **Stormbreaker** icon in CarPlay.
+5. To stop, go to full view and tap the **Stormbreaker** icon in CarPlay. Then tap **Home tile: on**.
+
+**Driver display** and **Home tile** cannot be on at the same time.
+
+### How to use pinch to zoom
+
+1. Tap **Pinch to zoom: off**. The text changes to **Pinch to zoom: on**.
+2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
+3. Open Apple Maps in CarPlay, and move two fingers apart.
+
+If CarPlay ignores your fingers, tap **Pinch to zoom: on**. Then disconnect your iPhone and connect it again.
 
 The log is in `\HDD3\homebrew\logs\Stormbreaker`. The `README.md` in the source tells you what each result means.
 
