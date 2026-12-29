@@ -114,6 +114,21 @@ The decoder for the map is from [FFmpeg](https://ffmpeg.org) (LGPL 2.1). The met
 
 Every version is in `packages/`, and its buildable source with the licenses in `sources/`.
 
+## License
+
+The apps in this repository are free software. They are under the [GNU General Public License, version 2](LICENSE). There is no warranty.
+
+Some parts have a different license:
+
+* `ihu/` contains the build tools by [aaayd](https://github.com/aaayd/SPAppstore). They are under the
+  [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). You must not use them for commercial purposes.
+* `ihu/openihu/` is from [OpenIHU](https://github.com/x119/OpenIHU), under the MIT license.
+* The map decoder of Stormbreaker is from [FFmpeg](https://ffmpeg.org), under the LGPL 2.1.
+* The code for the hardware decoder (`graph30.c`) is from [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), under the GPL 3.0. The
+  [notice of Sensus-CarPlay-Core](https://github.com/nis057489/Sensus-CarPlay-Core/blob/main/NOTICE.txt) tells you that its owner permitted the use of this file there under version 2.
+
+Each file in `sources/` contains the license texts. `NOTICE.txt` in the source gives the names of the authors.
+
 ## For the maintainer
 
 `repo-tool.py` is in the `tools` folder of SPAppstore; `docs/repositories.md` there explains it.
