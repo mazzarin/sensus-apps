@@ -15,7 +15,7 @@ The hardware of your car decodes the picture. FM continues to play.
 > Unofficial software can cause permanent damage to the head unit. You use Mjolnir at your own risk.
 > You are responsible for safe driving. Obey the laws of your country.
 
-Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.26 in a car.
+Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.27 in a car.
 
 ### Open CarPlay
 
@@ -23,20 +23,27 @@ Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test
 2. Connect your iPhone. CarPlay opens in full view automatically.
 3. To close CarPlay, push the home button of your car.
 
-You can also connect your iPhone before you open Mjolnir. Your car then connects it again automatically. This can take 30 seconds.
+You can also connect your iPhone before you open Mjolnir. Mjolnir then tries to connect it again automatically. This can take 30 seconds. It is not always successful.
 
 If CarPlay does not open, disconnect your iPhone. Then connect it again.
+
+### The menu
+
+Mjolnir puts its icon with the apps in CarPlay. Tap the icon to open the menu. The menu has the buttons **High resolution** and **Odinforce**.
+To go back, tap **Open CarPlay**.
+
+Your iPhone gets the icon when it connects. If you do not see the icon, open Mjolnir on the home screen. The page there has the same buttons.
 
 ### High resolution
 
 With High resolution, your iPhone sends a picture of 940 x 1080 pixels. The head unit makes this picture smaller for the screen.
 
-Version 0.1.26 also tells your iPhone that the screen is larger. The buttons and the text must then become smaller, with more space for
+Mjolnir also tells your iPhone that the screen is larger. The buttons and the text must then become smaller, with more space for
 the map and the widgets. We did not test this change in a car.
 
-1. Open Mjolnir on the home screen. Do not open full view.
+1. In CarPlay, tap the Mjolnir icon.
 2. Tap **High resolution**.
-3. Tap **Open full view**.
+3. Tap **Open CarPlay**.
 
 To go back, do these steps again.
 
@@ -49,14 +56,15 @@ Odinforce is on at the first start. While it is on, the button shows gold lightn
 
 If the picture is not correct, set Odinforce to off:
 
-1. Open Mjolnir on the home screen. Do not open full view.
+1. In CarPlay, tap the Mjolnir icon.
 2. Tap **Odinforce**.
-3. Tap **Open full view**.
+3. Tap **Open CarPlay**.
 
 ### Changes
 
 | Version | Change |
 |---|---|
+| 0.1.27 | Mjolnir puts its icon in CarPlay. Tap it to open the menu. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.26 | High resolution gives more space to CarPlay. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.25 | The Odinforce button shows gold lightning. |
 | 0.1.24 | Odinforce is on at the first start. Mjolnir stays open when your iPhone does not open CarPlay immediately. |
