@@ -15,7 +15,7 @@ The hardware of your car decodes the picture. FM continues to play.
 > Unofficial software can cause permanent damage to the head unit. You use Mjolnir at your own risk.
 > You are responsible for safe driving. Obey the laws of your country.
 
-Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.29 in a car.
+Mjolnir is a beta. Version 0.1.28 operated correctly in one car.
 
 ### Open CarPlay
 
@@ -40,7 +40,7 @@ Your iPhone gets the icon when it connects. If you do not see the icon, open Mjo
 With High resolution, your iPhone sends a picture of 940 x 1080 pixels. The head unit makes this picture smaller for the screen.
 
 Mjolnir also tells your iPhone that the screen is larger. The buttons and the text must then become smaller, with more space for
-the map and the widgets. We did not test this change in a car.
+the map and the widgets.
 
 1. In CarPlay, tap the Mjolnir icon.
 2. Tap **High resolution**.
