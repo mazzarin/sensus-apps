@@ -19,17 +19,27 @@
     {
       "id": "0x000000CC",
       "name": "Stormbreaker",
-      "version": "0.1.6",
-      "versionCode": 7,
+      "version": "0.1.7",
+      "versionCode": 8,
       "summary": "Test app: shows the map from your iPhone between your gauges, and tests a CarPlay that changes its size. Use it only while your car is parked.",
       "author": "mazzarin",
-      "url": "packages/0x000000CC-0.1.6.zip",
-      "size": 761312,
-      "sha256": "13140818cb4cc4569baddc2cce8f0111d6994998c38ebd1437eadcb6ffec9f8e",
+      "url": "packages/0x000000CC-0.1.7.zip",
+      "size": 763489,
+      "sha256": "b631077aff8834a88c44fbcc53cfdf28c0463341cfd9a03c205be2da8d1de067",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.1.6",
+          "versionCode": 7,
+          "url": "packages/0x000000CC-0.1.6.zip",
+          "size": 761312,
+          "sha256": "13140818cb4cc4569baddc2cce8f0111d6994998c38ebd1437eadcb6ffec9f8e",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.1.5",
           "versionCode": 6,
