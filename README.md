@@ -124,8 +124,8 @@ Some parts have a different license:
   [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). You must not use them for commercial purposes.
 * `ihu/openihu/` is from [OpenIHU](https://github.com/x119/OpenIHU), under the MIT license.
 * The map decoder of Stormbreaker is from [FFmpeg](https://ffmpeg.org), under the LGPL 2.1.
-* The code for the hardware decoder (`graph30.c`) is from [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), under the GPL 3.0. The
-  [notice of Sensus-CarPlay-Core](https://github.com/nis057489/Sensus-CarPlay-Core/blob/main/NOTICE.txt) tells you that its owner permitted the use of this file there under version 2.
+* The code for the hardware decoder (`graph30.c`) is from [Android Auto+](https://github.com/aaayd/SensusAndroidAutoPlus), under the GPL 3.0.
+  aaayd, the owner of Android Auto+, permitted the use of this file in Mjolnir and Stormbreaker under version 2.
 
 Each file in `sources/` contains the license texts. `NOTICE.txt` in the source gives the names of the authors.
 
