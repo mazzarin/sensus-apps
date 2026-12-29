@@ -95,19 +95,19 @@ The file `PORT-IHU30.md` in the source tells you which functions we saw in the c
 In the list of apps of your car, the name is **Storm Breaker**. It has five tests:
 
 - **The map test:** the app shows the **map from your iPhone** on the driver display, between the gauges, until you stop the test. Then the map of your car comes back.
-  With version 0.1.7 in one car, the map was visible, also while the map of the car moved. After 108 seconds, the head unit was too slow and the test stopped.
-  Since version 0.1.8, the map continues in this case. The map also has the correct colors, and there are buttons for its scale.
+  With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. The app asks for 15.
+  New in version 0.1.9: while the map is visible, the page of Stormbreaker has buttons for the scale, the view, the arrival time and the compass. In version 0.1.8, the buttons above CarPlay were not visible in the car. There is also a larger map. From light to dark, the map changes softly.
 - **The resize test:** can CarPlay become small, and then large again, while your iPhone stays connected? With version 0.1.5 in one car, CarPlay became small and large two times.
   A complete picture came after 0.2 to 0.5 seconds.
 - **The size button:** in some cars, CarPlay has a button with two arrows that makes it smaller or larger. Can your iPhone show this button in your car, too? With version 0.1.7 in one car, the button was there and changed the size five times out of five.
   Below the small CarPlay, the app shows its own text and buttons.
 - **The test picture:** the app shows its own picture between the gauges for 10 seconds. In one car, this picture was visible.
 - **The video test:** can the video decoder of your head unit decode two videos at the same time? With version 0.1.5 in one car, the decoder decoded each video correctly.
-  But its memory was not sufficient for two separate videos. Version 0.1.8 puts the pictures of the two videos into one video, in turns. The test does not use your iPhone.
+  But its memory was not sufficient for two separate videos. Version 0.1.8 put the pictures of the two videos into one video, in turns. In one car, all 80 pictures were correct. The map does not use this method yet. The test does not use your iPhone.
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** The new parts of version 0.1.8 did not run in a car yet. Their results come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** The new parts of version 0.1.9 did not run in a car yet. Their results come from tests on a computer.
 The app writes two values into the display chip (map and test picture). It writes into the memory of the CarPlay program of your car (map test, resize test and size button). The video test uses the video decoder of your car. The app does not change the files of
 your car. A restart of the head unit removes all changes.
 
@@ -126,17 +126,19 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 ### Test 1: the map from your iPhone
 
 1. Make the map of your car visible between the gauges.
-2. Tap **Show the map from your iPhone**.
+2. Tap **Map from your iPhone**. If you want a larger map, tap **Large map: off** first. Then the text is **Large map: on**.
 3. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
 4. Open Apple Maps in CarPlay. Start a route, if possible.
 5. Look between the gauges. Move the map or change the route.
 6. If the map between the gauges shows the full route, change the view of Apple Maps on the center screen. Look if the two views change places. This is known from an Audi, but not from this car.
-7. Tap **Zoom in** and **Zoom out** above CarPlay. Look if the map between the gauges changes its scale.
-8. Tap **Stop test** above CarPlay. If you cannot tap it, push the button for the home screen and open the full view again. Then tap **Stop the map test**.
-9. Look between the gauges again. The map of your car must be there.
-10. Tap **Yes** or **No**.
+7. Push the button for the home screen. Then open the full view again. The page has the buttons for the map. Tap each one, and look between the gauges after each tap.
+8. If your car can remove its map from the driver display, do this for 10 seconds. Then show it again. The map from your iPhone must come back.
+9. Tap **Stop the map test** on the same page.
+10. Look between the gauges again. The map of your car must be there.
+11. Tap **Yes** or **No**.
 
 If the head unit is much too slow for the map, the map of your car comes back for some seconds. Then the map from your iPhone is there again.
+If you change **Large map**, your iPhone must connect again. The app tells you this.
 
 ### Test 2: the resize test
 
