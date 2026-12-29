@@ -78,7 +78,14 @@ The file `PORT-IHU30.md` in the source tells you which functions operated in the
 In the list of apps of your car, the name is **Storm Breaker**. It shows Maps from your iPhone on the **driver display** (DIM), between the gauges. When you turn this off, the map of your car comes back.
 It can also show CarPlay in its tile on the home screen.
 
-With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. The app asks for 15.
+With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
+
+New in version 0.1.12:
+
+- **Smooth display.** The video chips of your head unit draw the driver display, not the processor. The app then asks your iPhone for 30 pictures each second. If the chips are not available, the processor continues. **Smooth display** is on at the start.
+- **The app keeps your settings.** If the driver display is on when you close the app, it is on again at the next start. The app does not keep the settings of the home tile and of pinch to zoom.
+- **After the reversing camera.** The app asks your iPhone for a new picture of the map immediately.
+- **Light and dark.** The map changes softly between light and dark, also while the chips draw.
 
 New in version 0.1.11:
 
@@ -93,7 +100,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** The new parts of versions 0.1.9, 0.1.10 and 0.1.11 did not run in a car yet. Their results come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** The new parts of versions 0.1.9 to 0.1.12 did not run in a car yet. Their results come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
@@ -113,12 +120,14 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 1. Make the map of your car visible between the gauges.
 2. If you want larger streets and letters, tap **Large text: off**. The text changes to **Large text: on**.
 3. If you want a different position for the icons in CarPlay, tap **Icon bar: auto**. The text changes to **Icon bar: bottom** and then to **Icon bar: side**.
-4. Tap **Driver display: off**. The text changes to **Driver display: on**.
+4. Tap **Driver display: off**. The text changes to **Driver display: on**. If you do not want the video chips to draw, set **Smooth display** to off before this step.
 5. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
 6. Open Apple Maps in CarPlay. Start a route, if possible. Then look between the gauges.
 7. Tap the **Stormbreaker** icon in CarPlay. If you do not find it, push the button for the home screen. Then open the full view again.
 8. The page has buttons for the scale, the view, the arrival time and the compass. Tap each one, and look between the gauges after each tap.
 9. To stop, tap **Driver display: on** on the same page. The map of your car must come back.
+
+At the next start, only steps 1, 5 and 6 are necessary. Open Stormbreaker first, and connect your iPhone after that.
 
 If the head unit is much too slow for the map, the map of your car comes back for some seconds. Then the map from your iPhone is there again.
 
