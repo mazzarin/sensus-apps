@@ -15,7 +15,7 @@ The hardware of your car decodes the picture. FM continues to play.
 > Unofficial software can cause permanent damage to the head unit. You use Mjolnir at your own risk.
 > You are responsible for safe driving. Obey the laws of your country.
 
-Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.27 in a car.
+Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test version 0.1.28 in a car.
 
 ### Open CarPlay
 
@@ -23,7 +23,7 @@ Mjolnir is a beta. Version 0.1.23 operated correctly in one car. We did not test
 2. Connect your iPhone. CarPlay opens in full view automatically.
 3. To close CarPlay, push the home button of your car.
 
-You can also connect your iPhone before you open Mjolnir. Mjolnir then tries to connect it again automatically. This can take 30 seconds. It is not always successful.
+You can also connect your iPhone before you open Mjolnir. Mjolnir then tries to connect it again automatically, two times at most. This can take 30 seconds. It is not always successful.
 
 If CarPlay does not open, disconnect your iPhone. Then connect it again.
 
@@ -64,6 +64,7 @@ If the picture is not correct, set Odinforce to off:
 
 | Version | Change |
 |---|---|
+| 0.1.28 | If your iPhone does not answer after it connects again, Mjolnir can try a second time. If Mjolnir or the head unit stops suddenly two times in sequence while CarPlay is open, Mjolnir sets one function to off. |
 | 0.1.27 | Mjolnir puts its icon in CarPlay. Tap it to open the menu. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.26 | High resolution gives more space to CarPlay. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.25 | The Odinforce button shows gold lightning. |
