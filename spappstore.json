@@ -21,7 +21,7 @@
       "name": "Stormbreaker",
       "version": "0.2.0",
       "versionCode": 18,
-      "summary": "Test app: shows Maps from your iPhone on the driver display, and CarPlay on the home screen. Use it only while your car is parked.",
+      "summary": "Maps from your iPhone on the driver display, and CarPlay in full view or in the home tile. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Source: sources/Stormbreaker-0.2.0.zip",
       "author": "mazzarin",
       "url": "packages/0x000000CC-0.2.0.zip",
       "size": 1492616,

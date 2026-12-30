@@ -116,7 +116,7 @@ car for one year after your last report. After that, the data stays in the backu
 
 The file `PORT-IHU30.md` in the source tells you which functions operated in the car.
 
-## Stormbreaker for IHU 3.0 (test app)
+## Stormbreaker for IHU 3.0 (beta)
 
 In the list of apps of your car, the name is **Storm Breaker**. It shows Maps from your iPhone on the **driver display** (DIM), between the gauges. When you turn this off, the map of your car comes back.
 It can also show CarPlay in its tile on the home screen.
