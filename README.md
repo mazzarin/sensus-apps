@@ -123,6 +123,16 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.3.0:
+
+- **Faster DIM (test).** The map on the driver display can move more smoothly. To turn it on, open **Settings**. The app measures if your head unit accepts it. If it does not, the app uses the usual method again automatically. This switch replaces **Smooth display**: the video chips now always draw the driver display if they can.
+- **Home tile.** CarPlay now fills all of the tile. You can also move your finger in CarPlay there.
+- **Pinch to zoom at any time.** You can change it while the driver display or the home tile is on. If your iPhone must connect again, that occurs automatically. The app keeps your choice for the next start.
+- **After a phone call.** CarPlay comes back automatically, in full view or in the tile.
+- **High resolution with the driver display.** If your iPhone does not send a map, the app asks for a smaller one the next time.
+- **Music on the closed tile.** The title of the song stays there.
+- **A new look for Your car.** Open doors and a tire with low pressure are gold in the picture of your car. The page also shows the climate for the driver. In **Driving**, you see the speed, the slope, the turn rate and the G-force.
+
 New in version 0.2.0:
 
 - **Driver display and home tile together.** You can turn on the two functions at the same time. The map from your iPhone stays on the driver display while CarPlay is in the tile.
@@ -180,7 +190,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** Version 0.1.16 ran in more than ten cars. The results of the new parts of version 0.2.0 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and version 0.2.0 ran in one car. The results of the new parts of version 0.3.0 come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
@@ -200,7 +210,7 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 1. Make the map of your car visible between the gauges.
 2. If you want larger streets and letters, tap **Settings**. Set **Large text** to on. Then tap **Back**.
 3. If you want a different position for the icons in CarPlay, tap **Settings**. Then tap **Icon bar**. The text changes from **Auto** to **Bottom** and then to **Side**. Then tap **Back**.
-4. Set **Driver display** to on. If you do not want the video chips to draw, set **Smooth display** in **Settings** to off before this step.
+4. Set **Driver display** to on. If you want the map to move more smoothly, set **Faster DIM (test)** in **Settings** to on. You can do this at any time while CarPlay is closed.
 5. If your iPhone is not connected, connect it. If it is already connected, it connects again automatically. Keep the cable connected. This can take 30 seconds. CarPlay opens automatically. If the page tells you to disconnect your iPhone, disconnect it. Then connect it again. Your iPhone gets the settings from steps 2 and 3 only when it connects.
 6. Open Apple Maps in CarPlay. Start a route, if possible. Then look between the gauges.
 7. Tap the **Stormbreaker** icon in CarPlay. If you do not find it, push the button for the home screen. Then open the full view again.
@@ -224,7 +234,7 @@ If the head unit is much too slow for the map, the map of your car comes back fo
 ### How to use pinch to zoom
 
 1. Tap **Settings**. Set **Pinch to zoom** to on. Then tap **Back**.
-2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
+2. If your iPhone is not connected, connect it. If it is already connected, it connects again automatically. Keep the cable connected. CarPlay opens automatically. If the page tells you to disconnect your iPhone, disconnect it. Then connect it again.
 3. Open Apple Maps in CarPlay, and move two fingers apart.
 
 If CarPlay ignores your fingers, set **Pinch to zoom** in **Settings** to off. Then disconnect your iPhone and connect it again.
