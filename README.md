@@ -121,6 +121,12 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.1.16:
+
+- **More cars.** There are different versions of the CarPlay program in IHU 3.0 head units. Stormbreaker now also knows the version from July 2018. With this version, earlier versions of Stormbreaker did not open CarPlay. A comparison of the two programs shows that all parts it uses are the same. It did not operate in a car with this version yet.
+- **Full view.** If your head unit does not open the full view immediately, the app asks for it again, two times at most. This comes from Mjolnir.
+- **Log.** A line that was too long could stop a part of the app. This is corrected.
+
 New in version 0.1.15:
 
 - **Driver display without the cable.** If your iPhone was connected before you turned on the driver display, the app now connects it again automatically. Keep the cable connected. This is not always successful. If it is not, the page tells you to disconnect your iPhone and connect it again.
@@ -161,7 +167,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test versions 0.1.13, 0.1.14 and 0.1.15 in a car. The results of their new parts come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test versions 0.1.13 to 0.1.16 in a car. The results of their new parts come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
