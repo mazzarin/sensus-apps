@@ -102,6 +102,8 @@ car for one year after your last report. After that, the data stays in the backu
 
 | Version | Change |
 |---|---|
+| 0.1.31 | Mjolnir also recognizes the CarPlay program of July 2018. If full view does not open, Mjolnir tries again automatically. |
+| 0.1.30 | After the reversing camera or a call, Mjolnir stays open, also when it does not show CarPlay. |
 | 0.1.29 | You can send the logs to the developer of Mjolnir or save them to a USB stick. If you sent logs, Mjolnir can show you a message, for example about a new version. |
 | 0.1.28 | If your iPhone does not answer after it connects again, Mjolnir can try a second time. If Mjolnir or the head unit stops suddenly two times in sequence while CarPlay is open, Mjolnir sets one function to off. |
 | 0.1.27 | Mjolnir puts its icon in CarPlay. Tap it to open the menu. If your iPhone was connected during the update, disconnect it. Then connect it again. |

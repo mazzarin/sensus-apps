@@ -5,13 +5,13 @@
     {
       "id": "0x000000CB",
       "name": "Mjolnir",
-      "version": "0.1.30",
-      "versionCode": 31,
-      "summary": "CarPlay in full view (748x856). The hardware of your car decodes the picture. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Credits: kaamo5's Lysview (GPLv2), Nemoview, Lystic317, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg, BearSSL. Source: sources/Mjolnir-0.1.30.zip",
+      "version": "0.1.31",
+      "versionCode": 32,
+      "summary": "CarPlay in full view (748x856). The hardware of your car decodes the picture. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Credits: kaamo5's Lysview (GPLv2), Nemoview, Lystic317, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg, BearSSL. Source: sources/Mjolnir-0.1.31.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CB-0.1.30.zip",
-      "size": 728084,
-      "sha256": "31fc19288a722c55a65c906c6fa4152eaa4e5904dd24d43f2b3727d88d9cfc9c",
+      "url": "packages/0x000000CB-0.1.31.zip",
+      "size": 728553,
+      "sha256": "9d0b245a393a721559a3d641d4feef47a56e32e04f6784541795657da1a442fe",
       "ihu": [
         "3.0"
       ]
