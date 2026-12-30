@@ -1,0 +1,167 @@
+diff --git a/src/mjolnir/tests/graph30_test.c b/src/mjolnir/tests/graph30_test.c
+index af61ad4..f341efc 100644
+--- a/src/mjolnir/tests/graph30_test.c
++++ b/src/mjolnir/tests/graph30_test.c
+@@ -22,6 +22,7 @@ void log_line(int level, const char *f, ...)
+   va_start(a, f); vsnprintf(t, sizeof t, f, a); va_end(a);
+   if (strlen(said) + strlen(t) + 2 < sizeof said) { strcat(said, t); strcat(said, "\n"); }
+ }
++static volatile int the_mode = 2, comes_at_step;
+ static size_t synced;                                 /* how much of `said` was on the disk */
+ void log_sync(void) { synced = strlen(said); }
+ static volatile int uneven;                             /* ways.c has said so, so often */
+@@ -36,6 +37,7 @@ void box_step(const char *f, ...)                      /* on the disk when it re
+   va_start(ap, f); vsnprintf(t, sizeof t, f, ap); va_end(ap);
+   log_line(LOG_INFO, "[step] %s", t);
+   log_sync();
++  if (comes_at_step) { comes_at_step = 0; the_mode = 7; }
+ }
+ int fmt(char *out, int cap, const char *f, ...) { va_list a; va_start(a, f); int n = vsnprintf(out, (size_t)cap, f, a); va_end(a); return n; }
+ static int blocks;
+@@ -76,7 +78,7 @@ BOOL ihu_file_exists(LPCWSTR path) { (void)path; return file_there; }
+ void *ihu_read_file(LPCWSTR path, DWORD *size) { int *v = ihu_alloc(4); (void)path; *v = file_word; *size = 4; return v; }
+ 
+ /* ---- the display ---- */
+-static volatile int the_mode = 2, surfaces;
++static volatile int surfaces;
+ static void *d_make(void *o) { return o; }
+ static void d_end(void *o) { (void)o; }
+ /* the camera comes in the worst moments: right before our picture goes up, and right after the old mode has been put back */
+@@ -595,6 +597,16 @@ static void carplay(void)
+   check("the picture is on the plane", until_state(G30_PICTURE, 3000) && the_mode == 12 && W.address == picture_address && !W.order_bad && W.dest[2] == 748 && W.dest[3] == 856);
+   check("each step was on the disk before it was taken", !W.unsynced && strstr(said, "[step] ending the unit's own player") && strstr(said, "[step] the first picture goes into the decoder"));
+   check("closes, and all is given back", graph30_close() && !refs() && !W.com && the_mode == 2 && !file_there && !graph30_alone());
++  DWORD soonest = 1000;
++  for (int i = 0; i < 5; i++) {
++    fresh(); PLACE(); CARPLAY(); graph30_give(stream, (u32)n);
++    DWORD t = GetTickCount(); picture(1); int up = until(&the_mode, 12, 1000); t = GetTickCount() - t; if (up && t < soonest) soonest = t;
++    graph30_close();
++  }
++  check("a whole picture and a place are there: it is up after one look at the display, which is each 100 ms, and not after two", soonest < 150);
++  fresh(); PLACE(); CARPLAY(); comes_at_step = 1; graph30_give(stream, (u32)n); picture(1); until(&comes_at_step, 0, 1000); Sleep(300);
++  check("the camera comes while that is written to the disk: the picture does not go up, and nothing runs", !comes_at_step && untouched() && the_mode == 7 && !W.got && !strstr(calls, "run"));
++  the_mode = 2; check("and does when the camera has gone", until_state(G30_PICTURE, 2000) && !W.order_bad); graph30_close();
+   fresh(); memset(&K, 0, sizeof K); CARPLAY(); graph30_close(); check("no picture was up: none is kept, and an older one stays", !K.n && !K.drops);
+   CARPLAY(); graph30_place(10, 56, 748, 856); n = settings_of(748, 856); graph30_give(stream, (u32)n); picture(1);
+   for (int i = 0; i < TRIED_AFTER; i++) { picture(0); until((volatile int *)&I.drawn, i + 2, 500); }     /* not so fast that some are left out */
+diff --git a/src/mjolnir/tests/test_unit.py b/src/mjolnir/tests/test_unit.py
+index 57c9c69..3c28923 100644
+--- a/src/mjolnir/tests/test_unit.py
++++ b/src/mjolnir/tests/test_unit.py
+@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
+ 
+ # of kaamo5's stories those that fit: not his decoder in software (soft, hurt, lag), the ways to draw its pictures (quick, steady), further sizes (chosen), the log on a stick (again)
+ STORIES = [s + "@3.0" for s in ("wishes_at_once", "wishes_wait", "wishes_in_vain", "wishes_camera", "wishes_camera_careful", "wishes_home", "wishes_pulled", "wishes_rejoin", "show", "small", "menu", "jam", "silent", "nothing", "gone", "stale", "other", "closed", "refused", "back", "busy", "leave", "own", "faster", "clock", "swipes", "broken", "early",
+-                                "rejoin", "rejoincall", "rejoinlost", "rejoinself", "rejoinpulled", "rejoinend", "rejoinyank", "rejoinlate", "rejointired", "rejoinmark", "rejoinmend", "camerahome", "camerahomecall", "cameraagain", "cameraquick", "stays", "staysaway", "staystheirs", "staysopen", "staysmessage", "staysmessagejoin", "staysclosed", "staysdeaf", "stayspulled", "staysconnects", "camerasessionlater", "cameragap", "cameragaplong", "cameraflaps", "cameraplug", "staysgap", "staysgaplong", "staysflaps", "staysplug", "stayssessiontheirs", "stayssessionjust", "staysdeaftheirs", "staysdeafqueue", "cameradeaftheirs", "cameradeafqueue", "theirsquick", "theirslater", "theirsopen", "theirssession", "theirsgap", "theirsstart", "staysstart", "staysstale", "staysmessagesoon", "staysanswered", "staysradio", "staysshort", "stayscall", "staysnoinput", "stayssessionend", "staysodd", "staysdenied", "staysclosejust", "cameragap80", "cameragap170", "cameragap400", "staysgap80", "staysgap250", "cameragone", "staysgone", "cameraother2", "staysother", "stayssessionaway", "staysunit", "staysmessageshort", "staysbetween", "staysjustover", "stayssession", "stayssessionclosed", "rejoinpause2", "rejoinpause3", "rejoinpause4", "rejoinpause5", "rejoinpause6", "rejoinpause7", "rejoinpause8", "rejoinpausebad", "rejoinvain", "rejoinvain3", "rejoinvainever", "rejoinvainnot", "rejoinvainoursnot", "rejoinvaincall", "rejoinvainhome", "rejoinvainstuck", "rejoinvaindipo", "rejoinvainours", "rejoinlatestream", "rejoinvainpulled", "rejoinpause0127", "rejoinpauseodd", "crashonce", "crashtwice", "crashtwicehigh", "crashtwicelast", "crashended", "crashnopicture", "crashpower", "crashalone", "crashclock", "crashcareful", "crashstep", "crashopening", "crasholdbox", "crashtrial", "crashversion", "crashnote", "crashfirstrun", "crashreal", "slept", "sleptticks", "sleptset", "sleptback", "sleptcamera", "sleptcovered", "sleptnone", "rejoinpausethis", "rejoinpausethissilent", "rejoinpauselonger", "rejoinpauselist", "redraws", "rejoinpausemixed", "drawforgiven", "drawtold", "drawnoted30", "highkeptfiner", "higholder", "higholdertold", "higholderoff", "highsister", "highsisterother", "highsisterstale", "highours", "highoursnot", "highourscar", "highoursstart", "hightapnote", "hightapnotenot", "rejoinunanswered", "rejoinanswered", "highfailsnot", "highdiednot", "highnotefalse", "highpulled", "highoursonce", "highheld", "rejoinasked", "rejoinasked2", "rejoinnostream", "rejoinaskedboth", "cableslow", "rejoinpause9", "rejoinpausewoken", "rejoinpauseold", "fpscamera", "fpstold", "drawwell", "drawproven", "drawcalm", "drawpile", "drawfails", "drawfailssoon", "drawfailslater", "drawdied", "drawnoted", "drawleft", "drawended", "drawturn", "drawearly", "drawearlyok", "drawstill", "drawfew", "drawnomark", "drawfewagain", "drawboth", "drawnogiveup", "drawdiednomark", "drawcapture", "high", "highreplug", "hightap", "highfails", "highjoin", "highcapture", "highpile", "highdied", "highwell", "highmark", "highkept", "highkeptother", "highkeptold", "highcrash", "highcamera", "highcareful", "highcable", "highleft", "highstuck", "highnolist", "highlater", "highwidth", "highcrashsoon", "highunknown", "highodd", "highstillthere", "highwidthfails", "highnophone", "queuefull", "openanew", "openanewfails", "drawstuck", "drawjoin", "drawold", "rejoinshown", "rejoinshowngood", "earlytap", "earlyowner", "earlyhome", "earlynot", "earlystays", "earlycall", "earlyshown", "earlyend", "earlylate", "camerahomeback", "camerahomeend", "camerahomeother", "camerahomeunplug", "camerahomesoon", "cameraunheard", "camerasession", "rejoinunheard", "camerarejoin", "lockleft", "ringlockleft", "still", "stillnot", "stillmark", "hold", "holdbad", "fps", "fpsold", "covered", "coveredlong", "rejoinjam", "beginjam", "beginlost", "crossed", "justnow", "rival", "owner", "playerless", "stillfull", "notfull", "rejoinpause", "rejoinsilent", "rejoinmute", "rejoinmuteend", "rejoinmutecall", "rejoingapcable", "rejoingapend", "cameraback", "camerapage", "cameraend", "cameraslow", "camerafast", "cameraother", "camerastale", "camerastaleend", "rejoinstuck", "replug", "away", "strange", "handed", "nolist", "late", "slow", "race", "race2", "race3", "race4", "race5", "race6", "race7", "rejoinendslow", "overtaken", "fills", "fills2", "camerashort", "cameracall", "cameraleave", "cameraleave2", "cameraleft", "cameratired", "cameratiredback", "camerastalled", "cameradeaf", "rejoinagain", "rejointakes", "rejointakesagain", "rejointakescamera", "rejointakescall", "rejointakesmenu", "rejointakesnew", "rejointakesend", "rejointakeslate", "noyes", "noyessoon", "noyeslate", "noyesnever", "noyesafter", "noyescamera", "noyescall", "noyesmenu", "noyesend", "noyesnew", "noyescovered", "direct", "directoff", "directlive", "directsoon", "directrefused", "directrefusedlater", "directslow", "directpile", "directdied", "directdiedwell", "directfirst", "directmark", "directcamera", "directleft", "directfails", "directfailslater", "directturn", "directhigh", "directhighfirst", "directtidy", "directupgrade", "directupgradeoff", "directupgradecut", "directupgradeold", "directupgradetry", "directupgradenote", "directdiednote", "directrefusednote", "dueahead", "hightidy", "rejoinagain2", "rejoinflaps", "refuses")]
++                                "rejoin", "rejoincall", "rejoinlost", "rejoinself", "rejoinpulled", "rejoinend", "rejoinyank", "rejoinlate", "rejointired", "rejoinmark", "rejoinmend", "camerahome", "camerahomecall", "cameraagain", "cameraquick", "stays", "staysaway", "staystheirs", "staysopen", "staysmessage", "staysmessagejoin", "staysclosed", "staysdeaf", "stayspulled", "staysconnects", "camerasessionlater", "cameragap", "cameragaplong", "cameraflaps", "cameraplug", "staysgap", "staysgaplong", "staysflaps", "staysplug", "stayssessiontheirs", "stayssessionjust", "staysdeaftheirs", "staysdeafqueue", "cameradeaftheirs", "cameradeafqueue", "theirsquick", "theirslater", "theirsopen", "theirssession", "theirsgap", "theirsstart", "staysstart", "staysstale", "staysmessagesoon", "staysanswered", "staysradio", "staysshort", "stayscall", "staysnoinput", "stayssessionend", "staysodd", "staysdenied", "staysclosejust", "cameragap80", "cameragap170", "cameragap400", "staysgap80", "staysgap250", "cameragone", "staysgone", "cameraother2", "staysother", "stayssessionaway", "staysunit", "staysmessageshort", "staysbetween", "staysjustover", "stayssession", "stayssessionclosed", "rejoinpause2", "rejoinpause3", "rejoinpause4", "rejoinpause5", "rejoinpause6", "rejoinpause7", "rejoinpause8", "rejoinpausebad", "rejoinvain", "rejoinvain3", "rejoinvainever", "rejoinvainnot", "rejoinvainoursnot", "rejoinvaincall", "rejoinvainhome", "rejoinvainstuck", "rejoinvaindipo", "rejoinvainours", "rejoinlatestream", "rejoinvainpulled", "rejoinpause0127", "rejoinpauseodd", "crashonce", "crashtwice", "crashtwicehigh", "crashtwicelast", "crashended", "crashnopicture", "crashpower", "crashalone", "crashclock", "crashcareful", "crashstep", "crashopening", "crasholdbox", "crashtrial", "crashversion", "crashnote", "crashfirstrun", "crashreal", "slept", "sleptticks", "sleptset", "sleptback", "sleptcamera", "sleptcovered", "sleptnone", "rejoinpausethis", "rejoinpausethissilent", "rejoinpauselonger", "rejoinpauselist", "redraws", "rejoinpausemixed", "drawforgiven", "drawtold", "drawnoted30", "highkeptfiner", "higholder", "higholdertold", "higholderoff", "highsister", "highsisterother", "highsisterstale", "highours", "highoursnot", "highourscar", "highoursstart", "hightapnote", "hightapnotenot", "rejoinunanswered", "rejoinanswered", "highfailsnot", "highdiednot", "highnotefalse", "highpulled", "highoursonce", "highheld", "rejoinasked", "rejoinasked2", "rejoinnostream", "rejoinaskedboth", "cableslow", "rejoinpause9", "rejoinpausewoken", "rejoinpauseold", "fpscamera", "fpstold", "drawwell", "drawproven", "drawcalm", "drawpile", "drawfails", "drawfailssoon", "drawfailslater", "drawdied", "drawnoted", "drawleft", "drawended", "drawturn", "drawearly", "drawearlyok", "drawstill", "drawfew", "drawnomark", "drawfewagain", "drawboth", "drawnogiveup", "drawdiednomark", "drawcapture", "high", "highreplug", "hightap", "highfails", "highjoin", "highcapture", "highpile", "highdied", "highwell", "highmark", "highkept", "highkeptother", "highkeptold", "highcrash", "highcamera", "highcareful", "highcable", "highleft", "highstuck", "highnolist", "highlater", "highwidth", "highcrashsoon", "highunknown", "highodd", "highstillthere", "highwidthfails", "highnophone", "queuefull", "queuekeeps", "openanew", "openanewfails", "drawstuck", "drawjoin", "drawold", "rejoinshown", "rejoinshowngood", "earlytap", "earlyowner", "earlyhome", "earlynot", "earlystays", "earlycall", "earlyshown", "earlyend", "earlylate", "camerahomeback", "camerahomeend", "camerahomeother", "camerahomeunplug", "camerahomesoon", "cameraunheard", "camerasession", "rejoinunheard", "camerarejoin", "lockleft", "ringlockleft", "still", "stillnot", "stillmark", "hold", "holdbad", "fps", "fpsold", "covered", "coveredlong", "rejoinjam", "beginjam", "beginlost", "crossed", "justnow", "rival", "owner", "playerless", "stillfull", "notfull", "rejoinpause", "rejoinsilent", "rejoinmute", "rejoinmuteend", "rejoinmutecall", "rejoingapcable", "rejoingapend", "cameraback", "camerapage", "cameraend", "cameraslow", "camerafast", "cameraother", "camerastale", "camerastaleend", "rejoinstuck", "replug", "away", "strange", "handed", "nolist", "late", "slow", "race", "race2", "race3", "race4", "race5", "race6", "race7", "rejoinendslow", "overtaken", "fills", "fills2", "camerashort", "cameracall", "cameraleave", "cameraleave2", "cameraleft", "cameratired", "cameratiredback", "camerastalled", "cameradeaf", "rejoinagain", "rejointakes", "rejointakesagain", "rejointakescamera", "rejointakescall", "rejointakesmenu", "rejointakesnew", "rejointakesend", "rejointakeslate", "noyes", "noyessoon", "noyeslate", "noyesnever", "noyesafter", "noyescamera", "noyescall", "noyesmenu", "noyesend", "noyesnew", "noyescovered", "direct", "directoff", "directlive", "directsoon", "directrefused", "directrefusedlater", "directslow", "directpile", "directdied", "directdiedwell", "directfirst", "directmark", "directcamera", "directleft", "directfails", "directfailslater", "directturn", "directhigh", "directhighfirst", "directtidy", "directupgrade", "directupgradeoff", "directupgradecut", "directupgradeold", "directupgradetry", "directupgradenote", "directdiednote", "directrefusednote", "dueahead", "hightidy", "rejoinagain2", "rejoinflaps", "refuses")]
+ ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "icon_stories.py")          # the stories of the icon in CarPlay, with the car's own library
+ def has_library():
+     """the car's own files are not in the repository, see tests/desk/xs.py"""
+@@ -808,7 +808,10 @@ class Car:
+             if c.get(t + 0x100) == finger:
+                 c.tell_phone(down, x - ax, y - ay)
+                 if not down: c.put(t + 0x100, 0)
+-            else: end = c.get(t + 0x10C); c.put(end, finger, int(now) & 0xFFFF, down, x, y); c.put(t + 0x10C, end + 20)
++            else:
++                at, end = c.get(t + 0x108), c.get(t + 0x10C)
++                if (end - at) // 20 > 59: c.mem[at:end - 20] = c.mem[at + 20:end]; end -= 20      # as in DiPO.exe 0x32DDC: it keeps 60, the oldest one goes
++                c.put(end, finger, int(now) & 0xFFFF, down, x, y); c.put(t + 0x10C, end + 20)
+         for i, (x, y) in enumerate(points): soon_done.append((now + 10 * i, lambda x=x, y=y, d=int(i < len(points) - 1): one(x, y, d)))
+ 
+     def name_finger(n, finger, since):
+@@ -3232,6 +3235,14 @@ def queuefull():
+     check("no picture has changed while it was read", Graph.get(Graph.TORN) == 0, Graph.get(Graph.TORN)); Graph.set(Graph.GIVE_MS, 0); check("and all is well after it", until(lambda: props["live"] == 2, 9000), props); closes()
+ 
+ 
++def queuekeeps():
++    """pictures come and go for long, and none waits: the app needs no more memory for that"""
++    drawing(); check("it opens", until(lambda: props["live"] == 2, 9000), props); advance(1000); n, held = len(Car.sent), sum(sizes.values()); advance(20000)
++    check("a thousand pictures later it holds what it held", len(Car.sent) - n > 1000 and sum(sizes.values()) - held < 500000, (len(Car.sent) - n, sum(sizes.values()) - held))
++    Graph.set(Graph.GIVE_MS, 90); advance(40); Car.size, Car.anew = (704, 856), True; check("a stream of another size begins while a picture is read", until(lambda: Graph.get(Graph.W) == 704, 9000)); advance(1500)
++    check("that picture has not changed", Graph.get(Graph.TORN) == 0, Graph.get(Graph.TORN)); Graph.set(Graph.GIVE_MS, 0); check("and all is well after it", until(lambda: props["live"] == 2, 9000), props); closes()
++
++
+ def openanew():
+     """a new stream while the decoder is still being opened for the old one"""
+     Graph.set(Graph.OPEN_MS, 3000); drawing(); check("the opening has begun", until(lambda: "the decoder" in the_log() and Car.stream, 9000)); advance(1000)
+@@ -3477,6 +3488,18 @@ def swipes():
+     advance(5000); press(3, 1); advance(1000)
+     check("and those are not passed on later", named() == 1, Car.touches)
+     check("then a tap as ever", tap())
++    outside = [(700, 20 + 5 * i) for i in range(140)]; Car.touches.clear(); Car.touch(1, *outside); advance(2000)
++    check("nor a long one from outside", named() == 2 and not Car.touches, Car.touches)
++    Car.touch(1, *way); advance(1000)
++    check("the next one on the picture arrives whole", Car.touches == [(int(i < 39), x - 10, y - 56) for i, (x, y) in enumerate(way)] and named() == 3, Car.touches)
++    Car.touch(1, *outside); advance(2000); Car.touches.clear(); Car.touch(1, *[(300, 400)] * 110); press(3, 1); advance(100); Car.touch(2, *[(600 - 3 * i, 500) for i in range(130)]); advance(2000)
++    check("and that of a second finger, while the first one rests on the picture", Car.fingers[3:] == [1, 2], Car.fingers)
++    Car.touch(1, *outside); advance(2000); Car.touches.clear(); advance(70000)
++    check("nor does the long one arrive a minute later, when the unit's touch times are the same again", not Car.touches, len(Car.touches))
++    Car.put(Car.INPUT + 8, 0); Car.put(Car.THREAD + 0x108, Car.LIST, Car.LIST); Car.touch(1, *[(600 - 5 * i, 500) for i in range(60)]); advance(650); Car.put(Car.INPUT + 8, Car.THREAD); advance(300)
++    check("one on the picture arrives, even if nobody looked while it was made", len(Car.touches) == 60, len(Car.touches))
++    Car.touch(1, *outside); advance(2000); tap(); advance(63600); Car.touches.clear(); Car.touch(1, *way); advance(1000)
++    check("and one that comes 65 seconds after the long one, with a tap in between", len(Car.touches) == 40, len(Car.touches))
+ 
+ 
+ def broken():
+diff --git a/src/mjolnir/view/carplay.c b/src/mjolnir/view/carplay.c
+index d6e8d1b..7a6139d 100644
+--- a/src/mjolnir/view/carplay.c
++++ b/src/mjolnir/view/carplay.c
+@@ -1934,8 +1934,8 @@ static DWORD fingers(void *unused)
+ {
+   static touch t[64];
+   int (*name_finger)(BYTE, const u32 *, u32) = 0;
+-  int done = 0, waits = 0, named = 0, tried = 0;
+-  u32 before = 0, named_at = 0;
++  int done = 0, waits = 0, named = 0, tried = 0, outside = 0;
++  u32 before = 0, named_at = 0, through = 0;
+   (void)unused;
+   touch_stack(4);
+   for (;; Sleep(carplay_live == LIVE_YES ? 8 : 200)) {
+@@ -1958,8 +1958,10 @@ static DWORD fingers(void *unused)
+     if (from >= 0 && !pressed && now - named_at > 100) {       /* until then DiPO.exe may still have what was just passed on */
+       const touch *f = &t[from];
+       for (i = from + 1; i < n; i++) if (t[i].down && apart(t[i].x, f->x) + apart(t[i].y, f->y) > 24) swipe = 1;
+-      /* what is outside the picture is kept as "up, in its corner": this one came in from there */
+-      if (from && !f[-1].down && f[-1].x == (u32)carplay_x && f[-1].y == (u32)carplay_y && whole(f->time) - whole(f[-1].time) < 60) swipe = 0;
++      /* what is outside the picture is kept as "up, in its corner": this one came in from there. DiPO.exe keeps 60: after that it is remembered, for as long as the oldest one is still of what was seen then */
++      if (from && !f[-1].down && f[-1].x == (u32)carplay_x && f[-1].y == (u32)carplay_y && whole(f->time) - whole(f[-1].time) < 60) outside = 1;
++      else if (from || (u16)(through - f->time) > 1500) outside = 0;
++      if (outside) { through = t[n - 1].time; swipe = 0; }
+     }
+     if (from < 0 || (!pressed && !swipe)) {
+       if (pressed && ++waits > 50) {
+@@ -1968,7 +1970,7 @@ static DWORD fingers(void *unused)
+       }
+       continue;
+     }
+-    before = whole(t[n - 1].time); named_at = now; done = presses; waits = 0;
++    before = whole(t[n - 1].time); named_at = now; done = presses; waits = outside = 0;
+     if (!named++) box_step("the first touch is passed on");
+     /* shortcut: of a touch during which the 16 bits begin anew, what came after that and before this call is left out; matters once in thousands */
+     int e = name_finger(1, &t[from].finger, t[from].time);
+diff --git a/src/mjolnir/view/graph30.c b/src/mjolnir/view/graph30.c
+index 916c62c..f1df28b 100644
+--- a/src/mjolnir/view/graph30.c
++++ b/src/mjolnir/view/graph30.c
+@@ -1167,7 +1167,7 @@ static void guard(void)
+   }
+   waits = -2; aside = 0;
+   if (need_key || away) return;                        /* and the gate stays closed: nothing may reach the renderer before its plane is up */
+-  if (!I.plane_told) { I.plane_told = 1; STEP("the plane comes up"); return; }     /* that took time: the mode is read anew before anything is shown */
++  if (!I.plane_told) { I.plane_told = 1; STEP("the plane comes up"); looked = t - 100; SetEvent(qev); return; }     /* that took time: the mode is read anew, at once, before anything is shown */
+   gate = 1; FENCE();
+   show(m);
+   if (!want_w) hide();
+diff --git a/src/mjolnir/view/video.c b/src/mjolnir/view/video.c
+index 672233b..66a1eb8 100644
+--- a/src/mjolnir/view/video.c
++++ b/src/mjolnir/view/video.c
+@@ -58,6 +58,7 @@ void video_push(const u8 *p, u32 n, u32 ts, u32 due, int config)
+     lock_out(&lk);
+     return;
+   }
++  if (slot_in == slot_out && in_use < 0) slot_in = slot_out = 0;
+   u32 i = slot_in % SLOTS;
+   if (slot[i].cap < n) {
+     u32 cap = (n + SLOT_STEP) & ~(SLOT_STEP - 1);
