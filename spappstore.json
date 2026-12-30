@@ -19,17 +19,27 @@
     {
       "id": "0x000000CC",
       "name": "Stormbreaker",
-      "version": "0.1.14",
-      "versionCode": 15,
+      "version": "0.1.15",
+      "versionCode": 16,
       "summary": "Test app: shows Maps from your iPhone on the driver display, and CarPlay on the home screen. Use it only while your car is parked.",
       "author": "mazzarin",
-      "url": "packages/0x000000CC-0.1.14.zip",
-      "size": 1211318,
-      "sha256": "de5bf5758668b05cd2c079be5f1d923e1194cb7032b52cc7a39f7d7092f0e6d1",
+      "url": "packages/0x000000CC-0.1.15.zip",
+      "size": 1221990,
+      "sha256": "58e884bc1b308bf3cf9aed8ddbf4b50e0007afe4ffdab7845a8718825eebd6fd",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.1.14",
+          "versionCode": 15,
+          "url": "packages/0x000000CC-0.1.14.zip",
+          "size": 1211318,
+          "sha256": "de5bf5758668b05cd2c079be5f1d923e1194cb7032b52cc7a39f7d7092f0e6d1",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.1.13",
           "versionCode": 14,
@@ -136,16 +146,6 @@
           "url": "packages/0x000000CC-0.1.3.zip",
           "size": 620516,
           "sha256": "7ee2933abb3f23bb05237ca2d7839431adbb7ae387602a32d6864791309345aa",
-          "ihu": [
-            "3.0"
-          ]
-        },
-        {
-          "version": "0.1.2",
-          "versionCode": 3,
-          "url": "packages/0x000000CC-0.1.2.zip",
-          "size": 304004,
-          "sha256": "b9cb342cc9e08056935c7c15dd2fbfde2dd179ee7e83727a3983dfca8b28a6ac",
           "ihu": [
             "3.0"
           ]

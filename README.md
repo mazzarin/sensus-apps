@@ -121,6 +121,13 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.1.15:
+
+- **Driver display without the cable.** If your iPhone was connected before you turned on the driver display, the app now connects it again automatically. Keep the cable connected. This is not always successful. If it is not, the page tells you to disconnect your iPhone and connect it again.
+- **CarPlay opens when your car starts.** This is a new function, and it is off at the first start. To turn it on, tap **Open when your car starts: off** on the page of Stormbreaker. If two starts in a row are not successful, it turns off automatically.
+- **A page for problems.** If the app cannot show its usual page, a small page tells you how to install the latest version.
+- **Logs.** The log tells us more about an iPhone that does not answer after it connects again.
+
 New in version 0.1.14:
 
 - **Odinforce.** CarPlay moves more smoothly when you scroll. This function comes from Mjolnir. It is on at the first start. If the picture is not correct, open the page of Stormbreaker and tap **Odinforce**.
@@ -154,7 +161,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test versions 0.1.13 and 0.1.14 in a car. The results of their new parts come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test versions 0.1.13, 0.1.14 and 0.1.15 in a car. The results of their new parts come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
@@ -175,7 +182,7 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 2. If you want larger streets and letters, tap **Large text: off**. The text changes to **Large text: on**.
 3. If you want a different position for the icons in CarPlay, tap **Icon bar: auto**. The text changes to **Icon bar: bottom** and then to **Icon bar: side**.
 4. Tap **Driver display: off**. The text changes to **Driver display: on**. If you do not want the video chips to draw, set **Smooth display** to off before this step.
-5. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
+5. If your iPhone is not connected, connect it. If it is already connected, it connects again automatically. Keep the cable connected. This can take 30 seconds. CarPlay opens automatically. If the page tells you to disconnect your iPhone, disconnect it. Then connect it again. Your iPhone gets the settings from steps 2 and 3 only when it connects.
 6. Open Apple Maps in CarPlay. Start a route, if possible. Then look between the gauges.
 7. Tap the **Stormbreaker** icon in CarPlay. If you do not find it, push the button for the home screen. Then open the full view again.
 8. The page has buttons for the scale, the view, the arrival time and the compass. Tap each one, and look between the gauges after each tap.
