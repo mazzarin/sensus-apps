@@ -123,6 +123,17 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.2.0:
+
+- **Driver display and home tile together.** You can turn on the two functions at the same time. The map from your iPhone stays on the driver display while CarPlay is in the tile.
+- **A new menu.** The buttons are larger. The page **Settings** has all options. Move your finger up to see all of them.
+- **CarPlay comes back.** If CarPlay was open when you left it, it opens again automatically. This is also so after a different app, and after you connect your iPhone again.
+- **High resolution.** Your iPhone sends a larger picture. CarPlay is sharper, and its letters are smaller. This function comes from Mjolnir. It is off at the first start. You find it in **Settings**.
+- **Your car.** This new page shows data of your car: range, fuel use, doors, tires and climate. It also shows speed, slope, G-force and height.
+- **Music on the closed tile.** While Stormbreaker is closed, its tile shows the title and the artist of the music from your iPhone.
+- **Icon in CarPlay.** The **Stormbreaker** icon is always in CarPlay, also when all other functions are off.
+- **Corrections.** The processor draws the map on the driver display faster. In one car, Stormbreaker closed when the iPhone connected. This is corrected.
+
 New in version 0.1.16:
 
 - **More cars.** There are different versions of the CarPlay program in IHU 3.0 head units. Stormbreaker now also knows the version from July 2018. With this version, earlier versions of Stormbreaker did not open CarPlay. A comparison of the two programs shows that all parts it uses are the same. It did not operate in a car with this version yet.
@@ -169,7 +180,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**Use it only while the car is parked, and at your own risk.** Version 0.1.12 ran in one car. We did not test versions 0.1.13 to 0.1.16 in a car. The results of their new parts come from tests on a computer.
+**Use it only while the car is parked, and at your own risk.** Version 0.1.16 ran in more than ten cars. The results of the new parts of version 0.2.0 come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
@@ -187,14 +198,14 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 ### How to use the driver display
 
 1. Make the map of your car visible between the gauges.
-2. If you want larger streets and letters, tap **Large text: off**. The text changes to **Large text: on**.
-3. If you want a different position for the icons in CarPlay, tap **Icon bar: auto**. The text changes to **Icon bar: bottom** and then to **Icon bar: side**.
-4. Tap **Driver display: off**. The text changes to **Driver display: on**. If you do not want the video chips to draw, set **Smooth display** to off before this step.
+2. If you want larger streets and letters, tap **Settings**. Set **Large text** to on. Then tap **Back**.
+3. If you want a different position for the icons in CarPlay, tap **Settings**. Then tap **Icon bar**. The text changes from **Auto** to **Bottom** and then to **Side**. Then tap **Back**.
+4. Set **Driver display** to on. If you do not want the video chips to draw, set **Smooth display** in **Settings** to off before this step.
 5. If your iPhone is not connected, connect it. If it is already connected, it connects again automatically. Keep the cable connected. This can take 30 seconds. CarPlay opens automatically. If the page tells you to disconnect your iPhone, disconnect it. Then connect it again. Your iPhone gets the settings from steps 2 and 3 only when it connects.
 6. Open Apple Maps in CarPlay. Start a route, if possible. Then look between the gauges.
 7. Tap the **Stormbreaker** icon in CarPlay. If you do not find it, push the button for the home screen. Then open the full view again.
 8. The page has buttons for the scale, the view, the arrival time and the compass. Tap each one, and look between the gauges after each tap.
-9. To stop, tap **Driver display: on** on the same page. The map of your car must come back.
+9. To stop, set **Driver display** to off on the same page. The map of your car must come back.
 
 At the next start, only steps 1, 5 and 6 are necessary. Open Stormbreaker first, and connect your iPhone after that.
 
@@ -202,28 +213,28 @@ If the head unit is much too slow for the map, the map of your car comes back fo
 
 ### How to use the home tile
 
-1. Tap **Home tile: off**. The text changes to **Home tile: on**.
-2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically in full view.
+1. Set **Home tile** to on.
+2. If your iPhone is not connected, connect it. If it is already connected, it connects again automatically. Keep the cable connected. This can take 30 seconds. CarPlay opens automatically in full view. If the page tells you to disconnect your iPhone, disconnect it. Then connect it again.
 3. Push the button for the home screen. CarPlay continues in the tile.
 4. To go to full view, tap the resize button of your iPhone in CarPlay. If there is no resize button, tap the **Stormbreaker** icon in CarPlay.
-5. To stop, go to full view and tap the **Stormbreaker** icon in CarPlay. Then tap **Home tile: on**.
+5. To stop, go to full view and tap the **Stormbreaker** icon in CarPlay. Then set **Home tile** to off.
 
-**Driver display** and **Home tile** cannot be on at the same time.
+**Driver display** and **Home tile** can be on at the same time. If you turn on the second one later, your iPhone connects again one time.
 
 ### How to use pinch to zoom
 
-1. Tap **Pinch to zoom: off**. The text changes to **Pinch to zoom: on**.
+1. Tap **Settings**. Set **Pinch to zoom** to on. Then tap **Back**.
 2. Disconnect your iPhone, if it is connected. Then connect it. CarPlay opens automatically.
 3. Open Apple Maps in CarPlay, and move two fingers apart.
 
-If CarPlay ignores your fingers, tap **Pinch to zoom: on**. Then disconnect your iPhone and connect it again.
+If CarPlay ignores your fingers, set **Pinch to zoom** in **Settings** to off. Then disconnect your iPhone and connect it again.
 
 ### How to share the logs of Stormbreaker
 
 You can send the logs of Stormbreaker to its developer.
 
 1. Open Stormbreaker in full view. If CarPlay is open, tap the **Stormbreaker** icon in CarPlay.
-2. Tap **Share your logs**.
+2. Tap **Settings**. Then tap **Share your logs**.
 3. Tap **Share**. The head unit must have an internet connection.
 4. The screen shows the name of your car, for example FALCON. Make a note of this name.
 5. When you write to us about the problem, tell us this name.
