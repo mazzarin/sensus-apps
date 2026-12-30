@@ -102,6 +102,7 @@ car for one year after your last report. After that, the data stays in the backu
 
 | Version | Change |
 |---|---|
+| 0.1.33 | If you use a wireless adapter for CarPlay, the CarPlay page of your car could close Mjolnir. Mjolnir now tries to prevent this. |
 | 0.1.32 | CarPlay opens 0.1 seconds faster. Mjolnir uses less memory. If a swipe starts outside CarPlay, CarPlay does not move. These changes are from dkholode. |
 | 0.1.31 | Mjolnir also recognizes the CarPlay program of July 2018. If full view does not open, Mjolnir tries again automatically. |
 | 0.1.30 | After the reversing camera or a call, Mjolnir stays open, also when it does not show CarPlay. |
