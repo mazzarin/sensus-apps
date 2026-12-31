@@ -123,17 +123,30 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.3.2:
+
+- **Black screen after the reversing camera.** In some cars, CarPlay stayed black for up to 17 seconds, or the CarPlay page of the car opened. The app now keeps the picture, or asks your iPhone at the correct time.
+- **Swipe in the tile (test).** This is a new switch in **Settings**, and it is off at the first start. When it is on, you can move your finger to the left and right in CarPlay in the home tile. The home screen of your car then does not change its page. If you use a different app, or swipe outside the open tile, the home screen operates as before. If your head unit does not accept this, the switch goes off automatically.
+- **Home tile.** CarPlay now also covers the small gray strip below the tile.
+- **CarPlay becomes smaller and larger.** When you go to the home tile, CarPlay now becomes smaller on the screen until it is in the tile. When you go back, it becomes larger. The first time after each start, CarPlay goes to the tile in one step. This function is on if **Odinforce** is on.
+- **Pinch to zoom is always on.** You can zoom with two fingers in Maps, and there is no switch for it now. Your iPhone gets the data the next time that it connects.
+- **Driver display.** In one car, the driver display changed between the two maps again and again. This is corrected. The map also moves smoothly again sooner after the reversing camera.
+- **Faster DIM (test).** We have one report of a head unit that restarted while this switch was on. We do not know the cause yet. If your head unit restarts while the switch is on, the app now sets it to off. The driver display continues with the usual method.
+- **Full view.** If your head unit does not open the full view, the app asks for it again after half a second.
+- **Odinforce for DIM.** If your head unit does not accept the pictures of the app, the app uses only the pictures from your iPhone. The log now shows which picture your head unit did not accept.
+- **Log.** If CarPlay does not move when you touch it, the log shows this. If this occurs, disconnect your iPhone and connect it again. Then use **Share your logs**. The log also shows more data about the video chips.
+
+Known problems:
+
+- When you move your finger to the side in the home tile, the home screen of your car can change its page. The new switch **Swipe in the tile (test)** is for this. A tap operates correctly.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.3.1:
 
 - **Driver display after the reversing camera.** The video chips now also draw the map when CarPlay is not on the middle display. Before, the map was slow there.
 - **Smoother driver display.** The app waits less, and it does not discard good pictures.
 - **Odinforce for DIM.** This is a new switch in **Settings**, and it is off at the first start. The app makes its own pictures between the pictures from your iPhone. Thus the map can move more smoothly. If the map is late, set the switch to off.
 - **Home tile.** The picture of CarPlay stays on the screen while CarPlay goes into the tile and back. After the reversing camera, CarPlay comes into the tile faster.
-
-Known problems:
-
-- When you move your finger to the side in the home tile, the home screen of your car can change its page, too. A tap operates correctly.
-- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 
 New in version 0.3.0:
 
@@ -202,8 +215,8 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and version 0.3.0 ran in one car. The results of the new parts of version 0.3.1 come from tests on a computer.
-The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and versions 0.3.0 and 0.3.1 ran in some cars. The results of the new parts of version 0.3.2 come from tests on a computer.
+The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. If **Swipe in the tile (test)** is on, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
 

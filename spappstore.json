@@ -19,17 +19,27 @@
     {
       "id": "0x000000CC",
       "name": "Stormbreaker",
-      "version": "0.3.1",
-      "versionCode": 20,
-      "summary": "Maps from your iPhone on the driver display, and CarPlay in full view or in the home tile. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Source: sources/Stormbreaker-0.3.1.zip",
+      "version": "0.3.2",
+      "versionCode": 21,
+      "summary": "Maps from your iPhone on the driver display, and CarPlay in full view or in the home tile. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Source: sources/Stormbreaker-0.3.2.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CC-0.3.1.zip",
-      "size": 1757405,
-      "sha256": "f4897e1f8c95e8569f14cc117d616240eab6e2c1be92bf92a7481e837d42a291",
+      "url": "packages/0x000000CC-0.3.2.zip",
+      "size": 1778413,
+      "sha256": "0f3cdb41d115a0520894b295da965f2104730415b457d2c9faf827d38cb803a1",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.3.1",
+          "versionCode": 20,
+          "url": "packages/0x000000CC-0.3.1.zip",
+          "size": 1757405,
+          "sha256": "f4897e1f8c95e8569f14cc117d616240eab6e2c1be92bf92a7481e837d42a291",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.3.0",
           "versionCode": 19,
@@ -136,16 +146,6 @@
           "url": "packages/0x000000CC-0.1.8.zip",
           "size": 852194,
           "sha256": "a82af86ea881a761039312c3293cd808c4b321a2bfcfced74061df18dc2bf7a9",
-          "ihu": [
-            "3.0"
-          ]
-        },
-        {
-          "version": "0.1.7",
-          "versionCode": 8,
-          "url": "packages/0x000000CC-0.1.7.zip",
-          "size": 763489,
-          "sha256": "b631077aff8834a88c44fbcc53cfdf28c0463341cfd9a03c205be2da8d1de067",
           "ihu": [
             "3.0"
           ]
