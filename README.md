@@ -126,17 +126,24 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.3.5:
+
+- **CarPlay becomes smaller and larger.** In one car with version 0.3.4, the change was visible, but CarPlay became black for a short time. The app now keeps CarPlay above the home screen for one second after the move. The reversing camera and calls always come first.
+- **CarPlay keeps its shape.** On the way to the tile, the app does not press CarPlay together. Only the upper edge of CarPlay moves.
+- **Swipe in the tile.** In one car with version 0.3.4, this operated correctly. You can move your finger to the side in CarPlay, and the home screen keeps its page. This is now always on, and there is no switch for it.
+- **Log.** The log shows what was on the display while the size changed.
+
+Known problems:
+
+- If the home screen changes its page when you move your finger in the tile, your head unit did not accept the function. Use **Share your logs** to send the log.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.3.4:
 
 - **CarPlay becomes smaller and larger.** In one car with version 0.3.3, you saw CarPlay for less than 0.2 seconds of the change. Then the home screen covered it. The app now keeps CarPlay above the home screen until the change is complete, for a maximum of 1.5 seconds. The reversing camera and calls always come first.
 - **Odinforce for DIM.** In one car, the map changed only approximately 14 times each second, and the iPhone sent most pictures two times. Version 0.3.3 made almost no pictures of its own. The app now puts its own pictures between the changes. When you drive slowly, the map moves only a little, and the app cannot add pictures. The map is approximately 0.1 seconds later than without this function. This switch is off at the first start.
 - **Swipe in the tile (test).** You can move your finger to the side in CarPlay, and the home screen keeps its page. In one car, the head unit did not accept the method of version 0.3.3. Version 0.3.4 uses a different method. This switch is off at the first start. To try it, open **Settings**, and set **Swipe in the tile (test)** to on.
 - **Log.** The log shows how often the map changes, and how far it moves.
-
-Known problems:
-
-- If **Swipe in the tile (test)** goes off again, your head unit did not accept it. Use **Share your logs** to send the log.
-- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 
 New in version 0.3.3:
 
@@ -233,8 +240,8 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and version 0.3.3 ran in one car. The results of the new parts of version 0.3.4 come from tests on a computer.
-The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. If **Swipe in the tile (test)** is on, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3 and 0.3.4 ran in one car. The results of the new parts of version 0.3.5 come from tests on a computer.
+The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
 
