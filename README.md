@@ -15,58 +15,55 @@ The hardware of your car decodes the picture. FM continues to play.
 > Unofficial software can cause permanent damage to the head unit. You use Mjolnir at your own risk.
 > You are responsible for safe driving. Obey the laws of your country.
 
-Mjolnir is a beta. Version 0.1.28 operated correctly in one car.
+Mjolnir is a beta.
 
 ### Open CarPlay
 
 1. Open Mjolnir.
 2. Connect your iPhone. CarPlay opens in full view automatically.
-3. To close CarPlay, push the home button of your car.
+3. To go to the home screen, push the home button of your car. This closes CarPlay. To open it again, open Mjolnir.
 
-You can also connect your iPhone before you open Mjolnir. Mjolnir then tries to connect it again automatically, two times at most. This can take 30 seconds. It is not always successful.
+You can also connect your iPhone before you open Mjolnir. Mjolnir then connects it again automatically. This can take 30 seconds.
 
 If CarPlay does not open, disconnect your iPhone. Then connect it again.
 
-### The menu
+If Mjolnir was open when you stopped your car, CarPlay opens at the next start when your iPhone connects. If CarPlay is not
+on the screen after the start, open Mjolnir.
 
-Mjolnir puts its icon with the apps in CarPlay. Tap the icon to open the menu. The menu has the buttons **High resolution**, **Odinforce** and
-**Share your logs**.
-To go back, tap **Open CarPlay**.
+In Apple Maps on iOS 26 or later, you can use two fingers to change the zoom. The closed tile of Mjolnir shows the title and the artist of
+your music.
 
-Your iPhone gets the icon when it connects. If you do not see the icon, open Mjolnir on the home screen. The page there has the first two buttons.
+### Settings
+
+It is not necessary to change the settings. To open them, tap the Mjolnir icon in CarPlay. Then tap **Settings**. To go back, tap **Back**
+and **Open CarPlay**. Mjolnir keeps your settings for the next start.
+
+Your iPhone gets the icon when it connects. If you do not see the icon, open Mjolnir in full view and tap **Settings** there.
 
 ### High resolution
 
 With High resolution, your iPhone sends a picture of 940 x 1080 pixels. The head unit makes this picture smaller for the screen.
 
-Mjolnir also tells your iPhone that the screen is larger. The buttons and the text must then become smaller, with more space for
+Mjolnir also tells your iPhone that the screen is larger. The buttons and the text are then smaller, with more space for
 the map and the widgets.
 
-1. In CarPlay, tap the Mjolnir icon.
+1. In CarPlay, tap the Mjolnir icon. Then tap **Settings**.
 2. Tap **High resolution**.
-3. Tap **Open CarPlay**.
+3. Tap **Back**. Then tap **Open CarPlay**.
 
 To go back, do these steps again.
 
 ### Odinforce
 
-Odinforce makes the movement smoother when you scroll. In the test car, the screen showed approximately 55 pictures each second.
-Without Odinforce, it showed approximately 30.
-
-Odinforce is on at the first start. While it is on, the button shows gold lightning.
-
-If the picture is not correct, set Odinforce to off:
-
-1. In CarPlay, tap the Mjolnir icon.
-2. Tap **Odinforce**.
-3. Tap **Open CarPlay**.
+Odinforce makes the movement smoother when you scroll. It is always on. We measured approximately 55 pictures each second with Odinforce, and
+approximately 30 without it.
 
 ### Share your logs
 
 You can send the logs of Mjolnir to its developer.
 
 1. In CarPlay, tap the Mjolnir icon. If CarPlay does not open, open Mjolnir in full view.
-2. Tap **Share your logs**.
+2. Tap **Settings**. Then tap **Share your logs**.
 3. Tap **Share**. The head unit must have an internet connection.
 4. The screen shows the name of your car, for example FALCON. Make a note of this name.
 5. When you write to us about the problem, tell us this name.
@@ -90,7 +87,12 @@ then sends the code, the version of Mjolnir and the type of the last problem, bu
 
 The message shows on the page of Mjolnir. For example, it can tell you about a new version. To open Homebrew (SPAppstore) and update
 Mjolnir, tap **Update**. To see the message again on a different day, tap **Later**. If there is a message when you open Mjolnir, CarPlay
-opens after you tap **Later** or **OK**.
+opens after you tap **Later** or **OK**. If you do not tap a button for 10 seconds, CarPlay opens, and you see the message again on a
+different day.
+
+If Mjolnir does not know the CarPlay version of your car, it shows the button **Help us add your car**. Tap it and then **Share** to send
+your logs. If the logs do not have all the necessary data, Mjolnir also sends a copy of the CarPlay software of your car. The page tells
+you this before you tap **Share**. This software does not contain data about you or your iPhone.
 
 Only the developer of Mjolnir can read the data. The server is from Cloudflare. It does not keep your internet address. If you want us to
 remove your data, tell us the name of your car.
@@ -102,19 +104,20 @@ car for one year after your last report. After that, the data stays in the backu
 
 | Version | Change |
 |---|---|
-| 0.1.33 | If you use a wireless adapter for CarPlay, the CarPlay page of your car could close Mjolnir. Mjolnir now tries to prevent this. |
+| 0.3.0 | CarPlay can open automatically when your car starts. You can use two fingers in Apple Maps. After the reversing camera, CarPlay could stay black. This is corrected. Odinforce is always on. The main page has only the buttons **Open CarPlay** and **Settings**, and Mjolnir keeps your settings. The closed tile shows your music. You can make a rescue USB stick. If the CarPlay page of your car stays on half of the screen, Mjolnir removes it. If Mjolnir does not know your car, you can help us add it. If your iPhone was connected during the update, disconnect it. Then connect it again. |
+| 0.1.33 | If you use a wireless adapter for CarPlay, the CarPlay page of your car could close Mjolnir. This is corrected. |
 | 0.1.32 | CarPlay opens 0.1 seconds faster. Mjolnir uses less memory. If a swipe starts outside CarPlay, CarPlay does not move. These changes are from dkholode. |
 | 0.1.31 | Mjolnir also recognizes the CarPlay program of July 2018. If full view does not open, Mjolnir tries again automatically. |
 | 0.1.30 | After the reversing camera or a call, Mjolnir stays open, also when it does not show CarPlay. |
 | 0.1.29 | You can send the logs to the developer of Mjolnir or save them to a USB stick. If you sent logs, Mjolnir can show you a message, for example about a new version. |
-| 0.1.28 | If your iPhone does not answer after it connects again, Mjolnir can try a second time. If Mjolnir or the head unit stops suddenly two times in sequence while CarPlay is open, Mjolnir sets one function to off. |
+| 0.1.28 | If your iPhone does not answer after it connects again, Mjolnir connects it a second time. |
 | 0.1.27 | Mjolnir puts its icon in CarPlay. Tap it to open the menu. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.26 | High resolution gives more space to CarPlay. If your iPhone was connected during the update, disconnect it. Then connect it again. |
 | 0.1.25 | The Odinforce button shows gold lightning. |
 | 0.1.24 | Odinforce is on at the first start. Mjolnir stays open when your iPhone does not open CarPlay immediately. |
 | 0.1.23 | Odinforce is a new function. |
 
-The file `PORT-IHU30.md` in the source tells you which functions operated in the car.
+The file `PORT-IHU30.md` in the source gives the technical data.
 
 ## Stormbreaker for IHU 3.0 (beta)
 
