@@ -123,10 +123,22 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.3.1:
+
+- **Driver display after the reversing camera.** The video chips now also draw the map when CarPlay is not on the middle display. Before, the map was slow there.
+- **Smoother driver display.** The app waits less, and it does not discard good pictures.
+- **Odinforce for DIM.** This is a new switch in **Settings**, and it is off at the first start. The app makes its own pictures between the pictures from your iPhone. Thus the map can move more smoothly. If the map is late, set the switch to off.
+- **Home tile.** The picture of CarPlay stays on the screen while CarPlay goes into the tile and back. After the reversing camera, CarPlay comes into the tile faster.
+
+Known problems:
+
+- When you move your finger to the side in the home tile, the home screen of your car can change its page, too. A tap operates correctly.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.3.0:
 
 - **Faster DIM (test).** The map on the driver display can move more smoothly. To turn it on, open **Settings**. The app measures if your head unit accepts it. If it does not, the app uses the usual method again automatically. This switch replaces **Smooth display**: the video chips now always draw the driver display if they can.
-- **Home tile.** CarPlay now fills all of the tile. You can also move your finger in CarPlay there.
+- **Home tile.** CarPlay now fills all of the tile.
 - **Pinch to zoom at any time.** You can change it while the driver display or the home tile is on. If your iPhone must connect again, that occurs automatically. The app keeps your choice for the next start.
 - **After a phone call.** CarPlay comes back automatically, in full view or in the tile.
 - **High resolution with the driver display.** If your iPhone does not send a map, the app asks for a smaller one the next time.
@@ -190,7 +202,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and version 0.2.0 ran in one car. The results of the new parts of version 0.3.0 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and version 0.3.0 ran in one car. The results of the new parts of version 0.3.1 come from tests on a computer.
 The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
