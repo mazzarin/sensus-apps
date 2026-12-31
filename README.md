@@ -126,6 +126,19 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.3.3:
+
+- **CarPlay becomes smaller and larger.** You can now see this. With version 0.3.2, the home screen of your car put a cover on CarPlay during the change. The app now shows CarPlay above the home screen for this time, for a maximum of 1.5 seconds. The reversing camera and calls always come first. This function is on if **Odinforce** is on.
+- **Closed tile.** A tap on the closed tile now opens CarPlay where it was last: in the home tile, or in full view.
+- **Odinforce for DIM.** In one car, the map did not move more smoothly with version 0.3.2. The video chips did not accept many of the pictures, and the app did not show all pictures from your iPhone. The app now makes its pictures in a different way, and shows each picture at the time that your iPhone gives. This switch is off at the first start.
+- **Share your logs.** The page now tells you that Stormbreaker is sending your logs.
+- **Log.** The log shows more data about the change of the size and about the pictures on the driver display.
+
+Known problems:
+
+- When you move your finger to the side in the home tile, the home screen of your car can change its page. In one car, the head unit did not accept the switch **Swipe in the tile (test)**. We look for a different method. A tap operates correctly.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.3.2:
 
 - **Black screen after the reversing camera.** In some cars, CarPlay stayed black for up to 17 seconds, or the CarPlay page of the car opened. The app now keeps the picture, or asks your iPhone at the correct time.
@@ -138,11 +151,6 @@ New in version 0.3.2:
 - **Full view.** If your head unit does not open the full view, the app asks for it again after half a second.
 - **Odinforce for DIM.** If your head unit does not accept the pictures of the app, the app uses only the pictures from your iPhone. The log now shows which picture your head unit did not accept.
 - **Log.** If CarPlay does not move when you touch it, the log shows this. If this occurs, disconnect your iPhone and connect it again. Then use **Share your logs**. The log also shows more data about the video chips.
-
-Known problems:
-
-- When you move your finger to the side in the home tile, the home screen of your car can change its page. The new switch **Swipe in the tile (test)** is for this. A tap operates correctly.
-- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 
 New in version 0.3.1:
 
@@ -218,8 +226,8 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and versions 0.3.0 and 0.3.1 ran in some cars. The results of the new parts of version 0.3.2 come from tests on a computer.
-The app writes two values into the display chip. It also writes into the memory of the CarPlay program of your car. If **Swipe in the tile (test)** is on, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, and versions 0.3.0 to 0.3.2 ran in some cars. The results of the new parts of version 0.3.3 come from tests on a computer.
+The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. If **Swipe in the tile (test)** is on, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
 
