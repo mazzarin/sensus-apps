@@ -126,17 +126,17 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
-New in version 0.4.9:
+New in version 0.4.10:
 
-- **Song below the map.** The artist is now in the first line. The title is in the second line.
+- **CarPlay when your car starts.** Sometimes your iPhone connected at the same time as the app started. The app then disconnected your iPhone without a reason, and CarPlay did not open. We corrected this.
 
-- **The text of the car came back.** Sometimes the bar showed the text of the car again while music played. The app now writes the song again every 3 seconds. If the text of the car stays for a longer time, send your log.
+- **The cable.** If your iPhone sends no picture after a new connection, the page now tells you to disconnect it after the first try. Before, the app tried a second time, and that took too long.
 
-- **Changes and the cable.** Some changes start only when your iPhone connects again: **Map colors**, **Text size**, **Smaller turn box** and **High resolution**. The page now tells you to disconnect your iPhone and connect it again. The app does not try this automatically, because it took too long. The same applies if you turn on **Driver display** or **Home tile** after CarPlay was open.
+- **Text on the page.** The page said that your iPhone sent no picture, and also that it sent many pictures. We corrected this.
 
-- **Booster.** Some pictures on the driver display had small squares with parts of letters. We think that Booster made them. The app now examines its additional pictures. It does not show a picture that is incorrect. If you see the squares again, send your log.
+- **Home button.** When you close the home tile, the large logo does not come for a moment any more.
 
-- **Position in the log.** This switch is for tests. The log now has more data about turns. Keep the switch off if you do not do a test.
+- **Your car.** The page **Driving** showed a turn rate that was too small. We measured the correct value in a car. The page now shows that value.
 
 Known problems:
 
@@ -148,6 +148,18 @@ Known problems:
 - Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
 - We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause.
 - While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
+New in version 0.4.9:
+
+- **Song below the map.** The artist is now in the first line. The title is in the second line.
+
+- **The text of the car came back.** Sometimes the bar showed the text of the car again while music played. The app now writes the song again every 3 seconds. If the text of the car stays for a longer time, send your log.
+
+- **Changes and the cable.** Some changes start only when your iPhone connects again: **Map colors**, **Text size**, **Smaller turn box** and **High resolution**. The page now tells you to disconnect your iPhone and connect it again. The app does not try this automatically, because it took too long. The same applies if you turn on **Driver display** or **Home tile** after CarPlay was open.
+
+- **Booster.** Some pictures on the driver display had small squares with parts of letters. We think that Booster made them. The app now examines its additional pictures. It does not show a picture that is incorrect. If you see the squares again, send your log.
+
+- **Position in the log.** This switch is for tests. The log now has more data about turns. Keep the switch off if you do not do a test.
 
 New in version 0.4.8:
 
@@ -335,7 +347,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.4.9 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.4.10 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
