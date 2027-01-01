@@ -126,20 +126,29 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.4.4:
+
+- **Long names in parts.** This is a new switch in **Settings**, below **Song below the map**. It is off at the start. If a title or an artist is too long for the bar, the bar shows it in parts, one time for each song. Then the start of the name stays.
+- **Better logs for a dark map.** Some drivers tell us that the map on the driver display is always dark. The log now shows if your car tells the iPhone that it is night. If you have this problem, drive in daylight, and then use **Share your logs**.
+- **Position in the log.** This is a new switch in **Settings**, below **Help**. It is for tests only and is off at the start. If the arrow in the map points in the wrong direction when you start to drive, set this switch to on. Your log then shows where your car is. After the drive, use **Share your logs**, and set the switch to off.
+- **The log shows if your iPhone asks for the position of your car.** This line does not contain the position.
+- **One more check.** The app writes a song below the map only if the program of the driver display is in its usual place.
+
+Known problems:
+
+- The app starts a new part after 12 letters. This number is possibly not correct for all names.
+- Google Maps ignores the switch **Smaller turn box**.
+- The map on the driver display can stop for a short time when CarPlay opens, closes or changes its size.
+- Some wireless adapters disconnect when the app connects the iPhone again. If CarPlay does not open, open the app first. Then connect the adapter.
+- Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
+- We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.4.3:
 
 - **Song below the map without a wait.** Before, the song came only after you drove on a new street. Now the app shows it some seconds after the start, also in a parked car. If your car does not accept this, the song comes with the next street, as before.
 - **The street is there for a shorter time.** When your car writes a new street, the song comes back immediately.
 - **Directions come first.** If the navigation of your car shows directions, the song goes away. The app has more checks for this.
-
-Known problems:
-
-- Long names of songs and artists do not fit below the map. Your car shows only the first letters.
-- Google Maps ignores the switch **Smaller turn box**.
-- The map on the driver display can stop for a short time when CarPlay opens, closes or changes its size.
-- We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause.
-- Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
-- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 
 New in version 0.4.2:
 
@@ -285,7 +294,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 and 0.4.3 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2, 0.4.3 and 0.4.4 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
