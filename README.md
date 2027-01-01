@@ -126,9 +126,15 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
-New in version 0.4.6:
+New in version 0.4.7:
 
-- **More data in the log about songs.** If your iPhone plays a song and the app does not show it, the log now gives the cause. The log does not contain the name of the song.
+- **Siri with a short press.** In some conditions, the app did not see that you pushed the voice button. Then the voice control of your car started. This version also finds the push in those conditions. If Siri does not start, send your log.
+
+- **GPS of your iPhone only.** This new switch in **Settings** is off at the start. When the car stands or moves backward, its GPS can give an incorrect direction. Then the arrow on the map can point the wrong way. Set the switch to on, and your iPhone uses its own GPS. It continues to get the speed from your car.
+
+- **Map colors.** This new setting in **Settings** is for the map on the driver display. Select **Auto**, **Light** or **Dark**. **Auto** is the setting from before. Your iPhone connects again when you go back from **Settings**. Some map apps possibly do not use this setting.
+
+- **Song below the map.** After an update in a parked car, the song did not show until your car wrote a new street. Now it shows after some seconds.
 
 Known problems:
 
@@ -139,6 +145,10 @@ Known problems:
 - Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
 - We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause.
 - While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
+New in version 0.4.6:
+
+- **More data in the log about songs.** If your iPhone plays a song and the app does not show it, the log now gives the cause. The log does not contain the name of the song.
 
 New in version 0.4.5:
 
@@ -302,7 +312,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.4.6 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.4.7 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
