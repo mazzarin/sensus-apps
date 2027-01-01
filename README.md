@@ -126,17 +126,28 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.3.6:
+
+- **Text size.** You can now make the streets and letters on the driver display smaller or larger. In **Settings**, move the slider to one of the five steps. With smaller letters, you see a larger area. **Smallest** operates only when **High resolution** is on. The slider replaces **Large text**.
+- **Driver display.** The faster method is now always on. There is no switch for it. If your head unit restarts during its operation, the app uses the usual method until the next version.
+- **Stops of the map.** In one car, the map on the driver display stopped again and again for approximately 0.2 seconds. The app now gets and draws the pictures of the map with a higher priority. This can make the stops shorter. The reversing camera and calls always come first.
+- **Home tile.** You can see the gap below the icon bar again. From version 0.3.2 to 0.3.5, the home screen was in front of it.
+- **Booster.** This is the new name of **Odinforce for DIM**. It operates only when **Text size** is **Normal**. It is off at the first start.
+- **Wireless adapters.** The app now tells your iPhone which type of screen the driver display is. Some wireless adapters for CarPlay can need this.
+- **Log.** The log shows where a stop of the map starts.
+
+Known problems:
+
+- We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause yet.
+- Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.3.5:
 
 - **CarPlay becomes smaller and larger.** In one car with version 0.3.4, the change was visible, but CarPlay became black for a short time. The app now keeps CarPlay above the home screen for one second after the move. The reversing camera and calls always come first.
 - **CarPlay keeps its shape.** On the way to the tile, the app does not press CarPlay together. Only the upper edge of CarPlay moves.
 - **Swipe in the tile.** In one car with version 0.3.4, this operated correctly. You can move your finger to the side in CarPlay, and the home screen keeps its page. This is now always on, and there is no switch for it.
 - **Log.** The log shows what was on the display while the size changed.
-
-Known problems:
-
-- If the home screen changes its page when you move your finger in the tile, your head unit did not accept the function. Use **Share your logs** to send the log.
-- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 
 New in version 0.3.4:
 
@@ -240,7 +251,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3 and 0.3.4 ran in one car. The results of the new parts of version 0.3.5 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3 and 0.3.4 ran in one car. The results of the new parts of versions 0.3.5 and 0.3.6 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
@@ -258,9 +269,9 @@ Only one of the apps Stormbreaker and Mjolnir can operate at a time.
 ### How to use the driver display
 
 1. Make the map of your car visible between the gauges.
-2. If you want larger streets and letters, tap **Settings**. Set **Large text** to on. Then tap **Back**.
+2. If you want smaller or larger streets and letters, tap **Settings**. Move the slider **Text size**. Then tap **Back**.
 3. If you want a different position for the icons in CarPlay, tap **Settings**. Then tap **Icon bar**. The text changes from **Auto** to **Bottom** and then to **Side**. Then tap **Back**.
-4. Set **Driver display** to on. If you want the map to move more smoothly, set **Faster DIM (test)** in **Settings** to on. You can do this at any time while CarPlay is closed.
+4. Set **Driver display** to on.
 5. If your iPhone is not connected, connect it. If it is already connected, it connects again automatically. Keep the cable connected. This can take 30 seconds. CarPlay opens automatically. If the page tells you to disconnect your iPhone, disconnect it. Then connect it again. Your iPhone gets the settings from steps 2 and 3 only when it connects.
 6. Open Apple Maps in CarPlay. Start a route, if possible. Then look between the gauges.
 7. Tap the **Stormbreaker** icon in CarPlay. If you do not find it, push the button for the home screen. Then open the full view again.
