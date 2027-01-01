@@ -126,19 +126,26 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
+New in version 0.4.2:
+
+- **Smooth driver display after an update.** After you installed a new version, the map on the driver display could be slow while CarPlay was not on the screen. This is corrected.
+- **Full view comes back.** If you used CarPlay in full view, it opens in full view again. Before, the home button changed this to the home tile. To select the home tile, use the size button in CarPlay, or touch CarPlay in the tile.
+- **New page in the open tile.** The page uses all of the tile and has larger buttons.
+- **Siri with a short press.** This is a new switch in **Settings**. It is off at the start. Set it to on, and then push the voice button on your steering wheel for a short time to start Siri. A long press operates as before.
+
+Known problems:
+
+- With **Song below the map**, the song comes only after you drive on a new street. When your car writes a new street, you can see the street for a short time.
+- Google Maps ignores the switch **Smaller turn box**.
+- The map on the driver display can stop for a short time when CarPlay opens, closes or changes its size.
+- We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause.
+- Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
+- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
+
 New in version 0.4.1:
 
 - **Song below the map.** In version 0.4.0, this switch had no effect in the first car. The app did not know the version of the display program in that car, so it did nothing. Now the app knows this version.
 - **Smaller turn box.** In one car with version 0.4.0, Google Maps ignored this switch. To get smaller text in Google Maps, use **Text size**.
-
-Known problems:
-
-- When your car writes a new street, you can see the street for a short time. Then the song comes back.
-- In a parked car, the song can come only after you drive on a new street.
-- The map on the driver display can stop for a short time, for example when you move your finger in CarPlay.
-- We have one report of a head unit that restarted while the faster method for the driver display was on. We do not know the cause.
-- Some wireless adapters cannot show the driver display. If CarPlay does not open with your adapter, set **Driver display** to off.
-- While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 
 New in version 0.4.0:
 
@@ -272,7 +279,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6 and 0.4.0 ran in one car. The results of the new parts of version 0.4.1 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of version 0.4.2 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
