@@ -126,9 +126,9 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
-New in version 0.4.16:
+New in version 0.4.17:
 
-- **Internal tests.** This version changes only the tests that help us to develop the app. All other functions are the same as in version 0.4.15.
+- **Internal tests.** This version changes only the tests that help us to develop the app. All other functions are the same as in version 0.4.16.
 
 Known problems:
 
@@ -142,6 +142,10 @@ Known problems:
 - While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 - **Turn data for your iPhone** does not operate with some head units. Then the row tells you. Keep the switch off.
 - We have one report of a head unit that restarted after the page of the app stopped. We do not know the cause. The log now shows where the page stopped.
+
+New in version 0.4.16:
+
+- **Internal tests.** This version changes only the tests that help us to develop the app. All other functions are the same as in version 0.4.15.
 
 New in version 0.4.15:
 
@@ -376,7 +380,7 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.4.16 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.4.17 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
