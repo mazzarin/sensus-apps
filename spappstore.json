@@ -19,17 +19,27 @@
     {
       "id": "0x000000CC",
       "name": "Stormbreaker",
-      "version": "0.4.15",
-      "versionCode": 42,
-      "summary": "Maps from your iPhone on the driver display, and CarPlay in full view or in the home tile. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Source: sources/Stormbreaker-0.4.15.zip",
+      "version": "0.4.16",
+      "versionCode": 43,
+      "summary": "Maps from your iPhone on the driver display, and CarPlay in full view or in the home tile. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Source: sources/Stormbreaker-0.4.16.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CC-0.4.15.zip",
-      "size": 1830122,
-      "sha256": "acbda35e740914ced7113ae3eb341a0c81c293e2ea7f385b0ac81bd007eec5de",
+      "url": "packages/0x000000CC-0.4.16.zip",
+      "size": 1829630,
+      "sha256": "f4f351a2c5f36a96aa4aadd3d275c92f464589e66c2dbb41d09d07e983bb6ba6",
       "ihu": [
         "3.0"
       ],
       "versions": [
+        {
+          "version": "0.4.15",
+          "versionCode": 42,
+          "url": "packages/0x000000CC-0.4.15.zip",
+          "size": 1830122,
+          "sha256": "acbda35e740914ced7113ae3eb341a0c81c293e2ea7f385b0ac81bd007eec5de",
+          "ihu": [
+            "3.0"
+          ]
+        },
         {
           "version": "0.4.14",
           "versionCode": 41,
@@ -136,16 +146,6 @@
           "url": "packages/0x000000CC-0.4.4.zip",
           "size": 1811029,
           "sha256": "46450fecddd918408fa1272b49631d4f95f041a84f2e19d0edaae1856232b4de",
-          "ihu": [
-            "3.0"
-          ]
-        },
-        {
-          "version": "0.4.3",
-          "versionCode": 30,
-          "url": "packages/0x000000CC-0.4.3.zip",
-          "size": 1804614,
-          "sha256": "ad55271213d0df7903211bd8af2f599cd3699a165046fd6b67063465c2d5d27e",
           "ihu": [
             "3.0"
           ]
