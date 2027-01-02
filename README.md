@@ -126,11 +126,13 @@ It can also show CarPlay in its tile on the home screen.
 
 With version 0.1.8 in one car, the map was visible for 64 seconds, with 14 to 15 pictures each second. That version asked for 15.
 
-New in version 0.5.1:
+New in version 0.5.2:
 
-- **Map colors.** When you change this setting, the map on the driver display changes immediately. You do not connect your iPhone again. With **Auto**, the map changes when your car changes between day and night. Some map apps can ignore this.
-- **CarPlay.** The app gives each picture to the video decoder sooner.
-- **Wireless adapters.** Some adapters show a page of their own before CarPlay opens. The app no longer closes when that page ends.
+- **Text size.** When you change this setting, the map on the driver display changes immediately. You do not connect your iPhone again. This operates also while **Settings** is open.
+- Some changes still need a new connection. An example is the change from **Largest** to **Normal**. Then the row tells you what to do.
+- If your iPhone does not accept the new method, the app uses the old method again. Then you connect your iPhone again for each new size. It is possible that you must do this one time after the update.
+- **Smaller turn box** and **High resolution** still need a new connection.
+- **Wireless adapters.** The log now contains the model and the version that your adapter or your iPhone tells. This helps us to correct problems with adapters. The log does not contain the name of your iPhone.
 
 Known problems:
 
@@ -144,6 +146,13 @@ Known problems:
 - While the video chips draw only the driver display, a video from a USB stick can possibly not start. If this occurs, set **Driver display** to off.
 - **Turn data for your iPhone** does not operate with some head units. Then the row tells you. Keep the switch off.
 - We have one report of a head unit that restarted after the page of the app stopped. We do not know the cause. The log now shows where the page stopped.
+- **Booster on the graphics chip** does not operate with some head units. Then the app uses the usual **Booster** automatically.
+
+New in version 0.5.1:
+
+- **Map colors.** When you change this setting, the map on the driver display changes immediately. You do not connect your iPhone again. With **Auto**, the map changes when your car changes between day and night. Some map apps can ignore this.
+- **CarPlay.** The app gives each picture to the video decoder sooner.
+- **Wireless adapters.** Some adapters show a page of their own before CarPlay opens. The app no longer closes when that page ends.
 
 New in version 0.5.0:
 
@@ -391,12 +400,12 @@ New in version 0.1.10:
 
 All other functions come from Mjolnir 0.1.15.
 
-**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.5.1 come from tests on a computer.
+**This is a beta. Use it at your own risk.** Version 0.1.16 ran in more than ten cars, versions 0.3.0 to 0.3.2 ran in some cars, and versions 0.3.3, 0.3.4, 0.3.6, 0.4.0 and 0.4.1 ran in one car. The results of the new parts of versions 0.4.2 to 0.5.2 come from tests on a computer.
 The app writes some values into the display chip. One of them is the order of the pictures on the middle display. It also writes into the memory of the CarPlay program of your car. While CarPlay is in the open tile, it also writes into the memory of the home screen program. The app does not change the files of your car. A restart of the head unit removes all changes.
 
 If a problem occurs, close the app. Then disconnect your iPhone and restart your head unit.
 
-The log does not contain pictures of a map. But it contains times and technical data of your car. Do not give the log to persons that you do not know.
+The log does not contain pictures of a map. But it contains times and technical data of your car. It also contains the model and the software version of your iPhone or your wireless adapter. Do not give the log to persons that you do not know.
 
 ### Before you start
 
@@ -459,12 +468,13 @@ Stormbreaker sends this data:
   you touched the screen.
 * Technical data of the driver display and of the home tile. For example, it shows how many pictures came, and what your iPhone answered about their size.
   Stormbreaker removes the hardware address of your iPhone.
+* The model and the software version that your iPhone or your wireless adapter tells. Stormbreaker does not send the name of your iPhone.
 * The names of the files in the data folder of Stormbreaker.
 * A code that Stormbreaker calculates from the VIN of your car (SHA-256). The code of your car is always the same. Mjolnir uses the same code, thus your car has
   one name for the two apps. Stormbreaker does not send the VIN. But a person who has the code and tries many VINs can find the VIN of your car. If Stormbreaker cannot read the VIN, it uses a random number.
 * The versions of Stormbreaker and of the head unit, the settings of Stormbreaker, and the type of the last problem.
 
-The logs do not contain pictures, text or places from your iPhone. They contain the colors of a small number of points, to find problems with the
+Apart from this data, the logs do not contain pictures, text or places from your iPhone. They contain the colors of a small number of points, to find problems with the
 picture. If you typed in CarPlay, the touches can show what you typed.
 
 Stormbreaker sends logs only when you tap **Share**. If you sent logs before, Stormbreaker asks the server for a message one time each day. It
